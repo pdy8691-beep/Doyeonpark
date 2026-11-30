@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pdy8691-beep.github.io/Doyeonpark/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-main.jpg</image:loc>
+      <image:title>노무법인 이산 산재보상센터 박도연 공인노무사</image:title>
+      <image:caption>박도연 공인노무사(노무법인 이산 산재보상센터 이사·센터장) 프로필 사진</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-front.jpg</image:loc>
+      <image:title>박도연 공인노무사 프로필</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-column.jpg</image:loc>
+      <image:title>박도연 공인노무사 칼럼 집필</image:title>
+    </image:image>
+  </url>
+</urlset>
