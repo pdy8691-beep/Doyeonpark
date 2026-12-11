@@ -20,4 +20,40 @@
       <image:title>박도연 공인노무사 칼럼 집필</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://pdy8691-beep.github.io/Doyeonpark/guides/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pdy8691-beep.github.io/Doyeonpark/guides/lung-cancer.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdy8691-beep.github.io/Doyeonpark/guides/knee-joint.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdy8691-beep.github.io/Doyeonpark/guides/back-disc.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdy8691-beep.github.io/Doyeonpark/guides/shoulder.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
