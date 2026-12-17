@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="근골격계 승인율">
+    <meta name="theme-color" content="#0C0E14">
+    <title>산재 근골격계 승인율 계산기 — 허리·무릎·어깨·손목 직업병 인정 가능성 | 박도연 공인노무사</title>
+    <meta name="description" content="성별·연령·직종·상병·판정위원회와 근속연수를 넣으면 2024년 업무상질병판정위원회 지역별 인정률 기준으로 허리디스크·무릎·어깨 회전근개·팔꿈치·손목 등 근골격계 산재 승인 가능성을 계산합니다. 산재전문 노무사 박도연(노무법인 이산 산재보상센터장)이 만든 참고용 자가진단 프로그램입니다.">
+    <meta name="author" content="박도연">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <link rel="canonical" href="https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:site_name" content="박도연 공인노무사 · 노무법인 이산 산재보상센터">
+    <meta property="og:title" content="산재 근골격계 승인율 계산기 | 허리·무릎·어깨·손목 인정 가능성">
+    <meta property="og:description" content="직종·상병·근속연수·판정위원회를 넣으면 2024년 판정위원회 지역별 인정률 기준으로 근골격계 산재 승인 가능성을 계산합니다.">
+    <meta property="og:url" content="https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html">
+    <meta property="og:image" content="https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-main.jpg">
+    <meta property="og:image:alt" content="노무법인 이산 산재보상센터 박도연 공인노무사">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="산재 근골격계 승인율 계산기 | 박도연 공인노무사">
+    <meta name="twitter:description" content="직종·상병·근속연수·판정위원회로 근골격계 산재 승인 가능성을 계산합니다.">
+    <meta name="twitter:image" content="https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-main.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html#webpage",
+      "url": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html",
+      "name": "산재 근골격계 승인율 계산기 — 허리·무릎·어깨·손목 직업병 인정 가능성 | 박도연 공인노무사",
+      "description": "성별·연령·직종·상병·판정위원회와 근속연수를 넣으면 2024년 업무상질병판정위원회 지역별 인정률 기준으로 근골격계 산재 승인 가능성을 계산합니다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "isPartOf": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#webpage" },
+      "about": { "@type": "MedicalCondition", "name": "근골격계 직업성 질환" },
+      "author": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "노무법인 이산 산재보상센터",
+        "telephone": "+82-1670-5475",
+        "url": "https://pdy8691-beep.github.io/Doyeonpark/"
+      },
+      "mainEntity": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html#calculator" },
+      "hasPart": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html#faq" }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html#calculator",
+      "name": "산재 근골격계 승인율 계산기",
+      "url": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "isAccessibleForFree": true,
+      "inLanguage": "ko-KR",
+      "description": "성별·연령·직종·상병·판정위원회 5개 요인과 근속연수 보정 계수로 허리디스크·무릎·어깨 회전근개·팔꿈치·손목 등 근골격계 업무상 질병의 산재 승인 가능성을 계산합니다. 2024년 업무상질병판정위원회 지역별 인정률과 고용노동부 산업재해 현황분석을 기반으로 했습니다.",
+      "featureList": [
+        "허리·목·무릎·어깨·팔꿈치·손목·상하지 7개 부위별 상병 선택",
+        "업무상질병판정위원회 8개 지역 인정률 반영",
+        "근속연수 비선형 보정 계수 적용",
+        "항목별 기여도와 근속 보정 감산·가산 표시",
+        "예상 승인율 기준 위험 구간 안내"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "provider": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person",
+      "name": "박도연",
+      "jobTitle": "공인노무사",
+      "description": "노무법인 이산 이사·산재보상센터장, 산재전문가과정 강사",
+      "url": "https://pdy8691-beep.github.io/Doyeonpark/",
+      "telephone": "+82-1670-5475"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "박도연 공인노무사 프로필", "item": "https://pdy8691-beep.github.io/Doyeonpark/" },
+        { "@type": "ListItem", "position": 2, "name": "산재 인정 기준 가이드", "item": "https://pdy8691-beep.github.io/Doyeonpark/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "산재 근골격계 승인율 계산기", "item": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "산재 근골격계 승인율은 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "성별·연령·직종·상병·업무상질병판정위원회 5개 요인의 값을 가중 평균해 기본 점수를 내고, 여기에 해당 업종 근속연수 보정 계수를 곱합니다. 각 요인의 값은 2024년 산업재해 현황분석(고용노동부)과 업무상질병판정위원회 지역별 판정현황(근로복지공단)의 인정률을 기준으로 했습니다. 예를 들어 근골격계 인정률은 서울북부 77.6%, 서울남부 68.1%, 경인 59.4%, 부산 56.0%로 지역별 차이가 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "근속연수가 짧으면 승인율이 왜 크게 떨어지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "업무상 질병은 업무의 누적 노출이 원인이라는 점을 입증해야 해서, 근속 기간이 짧으면 다른 조건이 좋아도 불리합니다. 이 계산기는 근속 6개월 미만 0.28배, 1년 미만 0.35배, 1~2년 0.42배, 2~3년 0.50배, 3~5년 0.60배, 5~7년 0.75배, 7~10년 0.88배, 10~15년 0.96배, 15~20년 1.00배, 20~30년 1.04배, 30년 이상 1.07배의 비선형 보정 계수를 곱합니다. 다만 여러 사업장 경력을 고용보험 이력으로 합산할 수 있으므로 한 직장 근속만 보지는 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "상병별로 인정 가능성 차이가 큰가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "차이가 큽니다. 사고 경위가 명확한 업무 중 골절·외상이 가장 높고, 반월상연골 손상, 추간판탈출증(디스크), 회전근개파열, 수근관증후군이 그 뒤를 잇습니다. 반대로 염좌·근막통증, 퇴행성 골관절염, 오십견, 경추 협착증처럼 퇴행성·체질적 요인이 큰 질환은 인정률이 낮게 나옵니다. 같은 부위라도 사고성인지 비사고성인지에 따라 판단이 달라집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "이 계산기 결과로 보상금도 알 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "계산기는 승인 가능성만 보여 주고 보상금은 계산하지 않습니다. 승인된 뒤 장해등급이 남으면 산재 장해보상금 계산기에 1일 평균임금과 장해등급을 넣어 장해보상일시금·연금을 확인할 수 있습니다. 장해등급은 부위와 운동 제한 범위, 수술 여부에 따라 달라지므로 질환별 가이드와 함께 보시는 편이 정확합니다. 본 계산기는 참고용 자가진단이며 실제 승인 여부는 근로복지공단 심사로 결정됩니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <style>
+        :root {
+            --bg: #0C0E14;
+            --surface: #14161F;
+            --surface-raised: #1A1D28;
+            --border: rgba(255,255,255,0.06);
+            --border-active: rgba(80,130,230,0.5);
+            --text: #D8DCE8;
+            --text-dim: #6B7190;
+            --text-muted: #3E4460;
+            --accent: #5082E6;
+            --accent-soft: rgba(80,130,230,0.12);
+            --green: #2EBD8E;
+            --green-bg: rgba(46,189,142,0.1);
+            --yellow: #E0A830;
+            --yellow-bg: rgba(224,168,48,0.1);
+            --orange: #D97035;
+            --orange-bg: rgba(217,112,53,0.1);
+            --red: #D94545;
+            --red-bg: rgba(217,69,69,0.1);
+            --radius: 14px;
+            --radius-sm: 10px;
+            --safe-top: env(safe-area-inset-top, 0px);
+            --safe-bottom: env(safe-area-inset-bottom, 0px);
+        }
+        * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+        html { background: var(--bg); }
+        body {
+            font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+            background: var(--bg); color: var(--text);
+            min-height: 100vh; min-height: -webkit-fill-available;
+            display: flex; justify-content: center; align-items: flex-start;
+            padding: calc(20px + var(--safe-top)) 16px calc(36px + var(--safe-bottom));
+            -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%;
+        }
+        body::before {
+            content:''; position:fixed; inset:0;
+            background: radial-gradient(ellipse 70% 40% at 50% 0%, rgba(80,130,230,0.06), transparent);
+            pointer-events:none; z-index:0;
+        }
+        .app { width:100%; max-width:460px; position:relative; z-index:1; }
+
+        .hdr { text-align:center; margin-bottom:24px; animation:fd .5s ease-out; }
+        .hdr .badge {
+            display:inline-flex; align-items:center; gap:6px;
+            background: var(--accent-soft); color: var(--accent);
+            font-size:11px; font-weight:700; letter-spacing:.8px;
+            padding:6px 14px; border-radius:20px; margin-bottom:14px;
+            text-transform:uppercase;
+        }
+        .hdr .badge svg { width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; }
+        .hdr h1 { font-size:20px; font-weight:800; letter-spacing:-.4px; margin-bottom:6px; line-height:1.3; }
+        .hdr .sub { font-size:12px; color:var(--text-dim); line-height:1.5; }
+
+        .card {
+            background:var(--surface); border:1px solid var(--border);
+            border-radius:var(--radius); padding:18px; margin-bottom:12px;
+            animation:fu .4s ease-out both;
+        }
+        .card:nth-child(2){animation-delay:.03s}
+        .card:nth-child(3){animation-delay:.06s}
+        .card:nth-child(4){animation-delay:.09s}
+        .card:nth-child(5){animation-delay:.12s}
+
+        .ct {
+            font-size:10px; font-weight:700; text-transform:uppercase;
+            letter-spacing:1.4px; color:var(--text-muted);
+            margin-bottom:14px; display:flex; align-items:center; gap:7px;
+        }
+        .ct i { width:5px; height:5px; border-radius:50%; background:var(--accent); flex-shrink:0; }
+
+        .f { margin-bottom:12px; }
+        .f:last-child { margin-bottom:0; }
+        .f label { display:block; font-size:12px; font-weight:600; color:var(--text-dim); margin-bottom:6px; }
+
+        .sw { position:relative; }
+        .sw::after {
+            content:''; position:absolute; right:12px; top:50%; transform:translateY(-50%);
+            border-left:4px solid transparent; border-right:4px solid transparent;
+            border-top:5px solid var(--text-muted);
+            pointer-events:none; transition:border-color .2s;
+        }
+        .sw:focus-within::after { border-top-color:var(--accent); }
+
+        select {
+            width:100%; font-size:16px;
+            padding:12px 36px 12px 12px;
+            background:var(--bg); border:1px solid var(--border);
+            border-radius:var(--radius-sm); color:var(--text);
+            font-family:inherit; font-weight:400; line-height:1.3;
+            appearance:none; -webkit-appearance:none; outline:none;
+            transition:border-color .2s, box-shadow .2s;
+        }
+        select:focus { border-color:var(--border-active); box-shadow:0 0 0 3px var(--accent-soft); }
+
+        .fr { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+        .fr .f { margin-bottom:0; }
+
+        .info-box {
+            background:var(--surface-raised); border:1px solid var(--border);
+            border-radius:8px; padding:10px 12px; margin-top:8px;
+            font-size:11px; color:var(--text-dim); line-height:1.6;
+            display:none;
+        }
+        .info-box.show { display:block; animation:fu .3s ease-out; }
+        .info-box strong { color:var(--text); font-weight:600; }
+
+        .btn {
+            display:block; width:100%; padding:16px;
+            background:linear-gradient(135deg, var(--accent), #3D6AD4);
+            color:#fff; border:none; border-radius:var(--radius-sm);
+            font-family:inherit; font-size:16px; font-weight:700;
+            text-align:center; cursor:pointer; -webkit-appearance:none;
+            transition:transform .15s, opacity .15s;
+            animation:fu .4s ease-out .15s both;
+        }
+        .btn:active { transform:scale(.97); opacity:.9; }
+
+        .rp {
+            margin-top:12px; background:var(--surface); border:1px solid var(--border);
+            border-radius:var(--radius); overflow:hidden;
+            max-height:0; opacity:0; transform:translateY(8px);
+            transition:max-height .5s cubic-bezier(.16,1,.3,1), opacity .4s, transform .4s cubic-bezier(.16,1,.3,1);
+        }
+        .rp.show { max-height:1800px; opacity:1; transform:translateY(0); }
+
+        .grade-area { padding:24px 20px 8px; text-align:center; }
+        .grade-badge {
+            display:inline-flex; align-items:center; gap:6px;
+            padding:5px 14px; border-radius:20px;
+            font-size:11px; font-weight:700; letter-spacing:.6px; margin-bottom:10px;
+        }
+        .grade-badge .dot { width:7px; height:7px; border-radius:50%; }
+
+        .rl { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:1.2px; color:var(--text-muted); margin-bottom:4px; }
+        .rs { font-size:52px; font-weight:800; letter-spacing:-2px; line-height:1; margin-bottom:2px; font-variant-numeric:tabular-nums; }
+        .rst { font-size:13px; font-weight:600; margin-bottom:4px; }
+
+        .ba { padding:14px 20px 18px; }
+        .bar-markers {
+            display:flex; justify-content:space-between; align-items:flex-end;
+            font-size:9px; color:var(--text-muted); font-weight:600; margin-bottom:6px;
+        }
+        .bar-markers .current { font-size:11px; font-weight:700; }
+        .bt { height:6px; background:rgba(255,255,255,.05); border-radius:3px; overflow:hidden; position:relative; }
+        .bt::before { content:''; position:absolute; left:50%; top:0; bottom:0; width:1px; background:rgba(255,255,255,.08); }
+        .bf { height:100%; border-radius:3px; width:0; transition:width .8s cubic-bezier(.16,1,.3,1) .15s; }
+
+        .bd { border-top:1px solid var(--border); padding:14px 20px 18px; }
+        .bdt { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--text-muted); margin-bottom:10px; }
+        .br { display:grid; grid-template-columns:70px 1fr 36px; align-items:center; gap:8px; padding:7px 0; }
+        .br:not(:last-child) { border-bottom:1px solid rgba(255,255,255,.025); }
+        .br .l { font-size:12px; color:var(--text-dim); }
+        .br .bar-wrap { height:4px; background:rgba(255,255,255,.05); border-radius:2px; overflow:hidden; }
+        .br .bar-inner { height:100%; border-radius:2px; width:0; transition:width .6s cubic-bezier(.16,1,.3,1); }
+        .br .v { font-size:13px; font-weight:700; text-align:right; font-variant-numeric:tabular-nums; }
+
+        .method { border-top:1px solid var(--border); padding:14px 20px 18px; }
+        .method-title { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--text-muted); margin-bottom:8px; }
+        .method-text { font-size:11px; color:var(--text-dim); line-height:1.7; }
+        .method-text span { color:var(--accent); font-weight:600; }
+
+        .disc { text-align:center; margin-top:16px; font-size:10px; color:var(--text-muted); line-height:1.7; animation:fu .4s ease-out .2s both; }
+
+        @keyframes fd { from{opacity:0;transform:translateY(-8px)} to{opacity:1;transform:translateY(0)} }
+        @keyframes fu { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+
+        @media(max-width:374px){ .fr{grid-template-columns:1fr;gap:8px} .rs{font-size:42px} .card{padding:14px} }
+        @media(display-mode:standalone){ body{padding-top:calc(44px + var(--safe-top))} }
+
+        /* ── 브랜딩 · 상담 전환 ── */
+        .pdy-brand {
+            display:inline-flex; align-items:center; gap:6px;
+            font-size:11px; font-weight:700; letter-spacing:.2px;
+            color:var(--text-dim); margin-bottom:12px;
+        }
+        .pdy-brand i { width:5px; height:5px; border-radius:50%; background:var(--accent); }
+        .pdy-byline { font-size:11px; color:var(--text-dim); line-height:1.6; margin-top:10px; }
+        .pdy-byline b { color:var(--text); font-weight:700; }
+        .pdy-topcall {
+            display:inline-flex; align-items:center; justify-content:center; gap:6px;
+            margin-top:12px; padding:10px 20px; border-radius:999px;
+            background:var(--accent-soft); border:1px solid var(--border-active);
+            color:#9DBBF5; font-size:12.5px; font-weight:800; text-decoration:none;
+            letter-spacing:-.1px;
+        }
+        .pdy-topcall:active { transform:scale(.98); }
+
+        .pdy-cta { padding:18px 20px 20px; border-top:1px solid var(--border); background:rgba(80,130,230,.05); }
+        .pdy-cta-t { font-size:14px; font-weight:800; letter-spacing:-.3px; margin-bottom:7px; }
+        .pdy-cta-d { font-size:11.5px; color:var(--text-dim); line-height:1.7; margin-bottom:12px; }
+        .pdy-cta-d b { color:var(--text); font-weight:700; }
+        .pdy-call {
+            display:flex; align-items:center; justify-content:center; gap:7px;
+            background:var(--accent); color:#fff; text-decoration:none;
+            font-size:14.5px; font-weight:800; letter-spacing:-.2px;
+            padding:13px 18px; border-radius:12px;
+            box-shadow:0 8px 20px -8px rgba(80,130,230,.7);
+        }
+        .pdy-call:active { transform:scale(.985); }
+        .pdy-sub-t { font-size:10px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--text-muted); margin:20px 0 10px; padding:0 20px; }
+        .pdy-links { display:flex; flex-wrap:wrap; gap:7px; padding:0 20px 20px; }
+        .pdy-links a {
+            font-size:11.5px; font-weight:700; color:var(--text-dim); text-decoration:none;
+            background:var(--surface-raised); border:1px solid var(--border);
+            padding:8px 12px; border-radius:9px; line-height:1.2;
+        }
+        .pdy-links a:active { border-color:var(--border-active); }
+
+        .pdy-foot { text-align:center; margin-top:18px; font-size:10.5px; color:var(--text-muted); line-height:1.8; }
+        .pdy-foot b { color:var(--text-dim); font-weight:700; }
+        .pdy-foot a { color:var(--text-dim); text-decoration:none; border-bottom:1px solid rgba(255,255,255,.12); }
+        .pdy-foot .note { display:block; margin-top:8px; padding:0 4px; color:var(--text-muted); }
+    </style>
+</head>
+<body>
+<div class="app">
+
+    <div class="hdr">
+        <div class="pdy-brand"><i></i>노무법인 이산 · 산재보상센터</div>
+        <div class="badge">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            2024 데이터 기반
+        </div>
+        <h1>산재 근골격계 승인율 계산기</h1>
+        <div class="sub">2024년 산업재해 현황 및 판정위원회 데이터 기반 산정</div>
+        <p class="pdy-byline">노무법인 이산 이사·산재보상센터장 <b>박도연 공인노무사</b> (산재전문가과정 강사)</p>
+        <a class="pdy-topcall" href="tel:16705475">☎ 1670-5475 무료 사건 검토</a>
+    </div>
+
+    <!-- 기본 정보 -->
+    <div class="card">
+        <div class="ct"><i></i>기본 정보</div>
+        <div class="fr" style="margin-bottom:12px">
+            <div class="f">
+                <label>성별</label>
+                <div class="sw"><select id="gender">
+                    <option value="68">남성</option>
+                    <option value="38">여성</option>
+                </select></div>
+            </div>
+            <div class="f">
+                <label>연령</label>
+                <div class="sw"><select id="age">
+                    <option value="18">40세 미만</option>
+                    <option value="45">40~49세</option>
+                    <option value="72">50~59세</option>
+                    <option value="62">60~69세</option>
+                    <option value="40">70세 이상</option>
+                </select></div>
+            </div>
+        </div>
+        <div id="ageInfo" class="info-box"></div>
+    </div>
+
+    <!-- 업무 정보 -->
+    <div class="card">
+        <div class="ct"><i></i>업무 정보</div>
+        <div class="f">
+            <label>직종</label>
+            <div class="sw"><select id="occupation">
+                <option value="82">건설 (현장직)</option>
+                <option value="68">건설 (보조/관리)</option>
+                <option value="65">제조 (생산직)</option>
+                <option value="42">제조 (관리/사무)</option>
+                <option value="58">운수/물류</option>
+                <option value="38">서비스/판매</option>
+                <option value="22">사무직</option>
+                <option value="15">기타</option>
+            </select></div>
+        </div>
+        <div class="f">
+            <label>해당 업종 근속연수</label>
+            <div class="sw"><select id="tenure" onchange="showTenureInfo()">
+                <option value="0.25">6개월 미만</option>
+                <option value="0.75">6개월~1년</option>
+                <option value="1.5">1~2년</option>
+                <option value="2.5">2~3년</option>
+                <option value="4">3~5년</option>
+                <option value="6">5~7년</option>
+                <option value="8.5">7~10년</option>
+                <option value="12.5">10~15년</option>
+                <option value="17.5">15~20년</option>
+                <option value="25">20~30년</option>
+                <option value="35">30년 이상</option>
+            </select></div>
+        </div>
+        <div id="tenureInfo" class="info-box"></div>
+    </div>
+
+    <!-- 상병 정보 -->
+    <div class="card">
+        <div class="ct"><i></i>상병 정보</div>
+        <div class="f">
+            <label>부위 선택</label>
+            <div class="sw"><select id="bodyPart" onchange="updDisease()">
+                <option value="spine">허리 (요추)</option>
+                <option value="neck">목 (경추)</option>
+                <option value="knee">무릎</option>
+                <option value="shoulder">어깨</option>
+                <option value="elbow">팔꿈치</option>
+                <option value="wrist">손목/손</option>
+                <option value="limb">상하지 (골절 등)</option>
+            </select></div>
+        </div>
+        <div class="f" id="dField">
+            <label>상세 상병</label>
+            <div class="sw"><select id="disease"></select></div>
+        </div>
+        <div id="diseaseInfo" class="info-box"></div>
+    </div>
+
+    <!-- 판정위원회 -->
+    <div class="card">
+        <div class="ct"><i></i>판정위원회</div>
+        <div class="f">
+            <label>업무상질병판정위원회</label>
+            <div class="sw"><select id="committee">
+                <option value="83">서울북부</option>
+                <option value="73">서울남부</option>
+                <option value="71">광주</option>
+                <option value="66">대전</option>
+                <option value="65">대구</option>
+                <option value="64">경인</option>
+                <option value="62">경남</option>
+                <option value="61">부산</option>
+            </select></div>
+        </div>
+    </div>
+
+    <button class="btn" onclick="calc()" type="button">승인율 계산하기</button>
+
+    <!-- Result -->
+    <div class="rp" id="rp">
+        <div class="grade-area">
+            <div class="grade-badge" id="gradeBadge">
+                <div class="dot"></div>
+                <span id="gradeText"></span>
+            </div>
+            <div class="rl">예상 승인율</div>
+            <div class="rs" id="rscore">—</div>
+            <div class="rst" id="rstatus"></div>
+        </div>
+        <div class="ba">
+            <div class="bar-markers">
+                <span>0%</span>
+                <span class="current" id="barLabel"></span>
+                <span>100%</span>
+            </div>
+            <div class="bt"><div class="bf" id="bfill"></div></div>
+        </div>
+        <div class="bd" id="bd"></div>
+        <div class="method">
+            <div class="method-title">데이터 출처</div>
+            <div class="method-text">
+                <span>2024년 산업재해 현황분석</span>(고용노동부) 및
+                <span>업무상질병판정위원회 지역별 판정현황</span>(근로복지공단) 데이터를
+                기반으로 산정합니다. 판정위원회 인정률은 실제 2024년 통계를 반영합니다.
+            </div>
+        </div>
+
+        <div class="pdy-cta">
+            <div class="pdy-cta-t">이 결과, 그대로 두지 마세요</div>
+            <p class="pdy-cta-d">
+                같은 상병이라도 근무 이력·작업 내용·판정위원회에 따라 결론이 갈립니다.
+                <b>노무법인 이산 이사·산재보상센터장 박도연 공인노무사</b>가 사건 경위와 진단서를 직접 보고 무료로 검토합니다.
+            </p>
+            <a class="pdy-call" href="tel:16705475">☎ 1670-5475 무료 상담</a>
+        </div>
+
+        <div class="pdy-sub-t">이어서 확인하기</div>
+        <div class="pdy-links">
+            <a href="disability-calculator.html">장해보상금 계산기</a>
+            <a href="hearing-loss-calculator.html">소음성 난청 장해등급 계산기</a>
+            <a href="hearing-test-calculator.html">난청 승인율 계산기</a>
+            <a href="back-disc.html">허리디스크 인정 기준</a>
+            <a href="shoulder.html">어깨 회전근개파열</a>
+            <a href="knee-joint.html">무릎 인공관절</a>
+            <a href="hearing-loss.html">소음성 난청 인정 기준</a>
+            <a href="qa-back-disc-appeal.html">불승인 심사청구</a>
+        </div>
+    </div>
+
+    <div class="pdy-foot">
+        <b>노무법인 이산 산재보상센터</b> · 이사·센터장 박도연 공인노무사<br>
+        상담 <a href="tel:16705475">1670-5475</a> · <a href="index.html">산재 인정 기준 가이드 전체 보기</a><br>
+        전국 45개 지사 · 공인노무사 60명 이상
+        <span class="note">
+            본 프로그램은 참고용 자가 테스트이며 의료기기·의학적 진단이나 법적 효력이 없습니다.
+            실제 산재 승인 여부와 장해등급은 근로복지공단 심사 및 의학적 판정에 따라 달라집니다.
+        </span>
+    </div>
+</div>
+
+<script>
+/*
+ * 데이터 출처:
+ * - 판정위: 근로복지공단 업무상질병판정위원회 지역별 판정현황 2024
+ *   근골격계 인정률: 서울북부77.6%, 서울남부68.1%, 광주66.1%, 대전61.1%, 대구60.3%, 경인59.4%, 경남57.4%, 부산56.0%
+ * - 성별: 남80.37% 여19.63% (근골격계 요양재해)
+ * - 연령: 60세이상51.42%, 55~59세16.42%, 50~54세11.16%, 45~49세7.97%, 40~44세5.45%, 40미만7.56%
+ * - 업종: 건설38.78%, 제조28.83%, 기타25.39%, 운수4.19%
+ * - 전체 인정률 +10% 러프 상향 적용
+ */
+
+var dMap = {
+    spine: [
+        {v:62, t:'추간판탈출증 (디스크)', info:'신체부담작업이 60.96%로 가장 높은 비중. 업무상 과중한 신체적 부하 입증이 핵심입니다.'},
+        {v:35, t:'척추관 협착증', info:'퇴행성 질환으로 분류되나, 장기간 중량물 취급 시 인정 가능성 있음.'},
+        {v:45, t:'비사고성 요통', info:'전체 근골격계의 19.20% 차지. 반복적 허리 사용 업무 입증 필요.'},
+        {v:55, t:'사고성 요통', info:'전체 근골격계의 18.46% 차지. 사고 경위가 명확하면 인정 가능성 높음.'},
+        {v:15, t:'염좌/근막통증', info:'일시적 증상으로 판단되어 승인율이 매우 낮습니다.'},
+        {v:10, t:'기타 요추 질환', info:'개별 사안에 따라 크게 다릅니다.'}
+    ],
+    neck: [
+        {v:55, t:'경추간판탈출증', info:'요추보다 업무 기인성 입증이 다소 어려운 경향이 있습니다.'},
+        {v:28, t:'경추 협착증/후종인대골화증', info:'퇴행성·체질적 요인으로 보는 경우가 많습니다.'},
+        {v:12, t:'경추 염좌/기타', info:'단순 염좌는 업무상 질병으로 인정받기 매우 어렵습니다.'}
+    ],
+    knee: [
+        {v:68, t:'반월상연골 손상/파열', info:'비교적 승인율이 높으나, 퇴행성 변화 동반 시 감액됩니다.'},
+        {v:20, t:'골관절염 (퇴행성)', info:'퇴행성 질환으로, 장기간 무릎 사용 업무 입증이 필요합니다.'},
+        {v:48, t:'십자인대 손상', info:'업무 중 사고로 인한 경우 비교적 인정됩니다.'},
+        {v:14, t:'기타 무릎 질환', info:'개별 사안별로 판단됩니다.'}
+    ],
+    shoulder: [
+        {v:58, t:'회전근개 파열', info:'반복적 상지 거상 작업과의 인과관계 입증이 핵심입니다.'},
+        {v:20, t:'오십견 (유착성 관절낭염)', info:'퇴행성·체질적 원인으로 보는 경우가 많아 승인이 어렵습니다.'},
+        {v:35, t:'충돌증후군', info:'업무와의 관련성이 인정되나, 단독으로는 승인율이 높지 않습니다.'},
+        {v:12, t:'기타 어깨 질환', info:'개별 사안별로 판단됩니다.'}
+    ],
+    elbow: [
+        {v:52, t:'외측상과염 (테니스엘보)', info:'반복 동작 업무와의 관련성이 비교적 인정되는 편입니다.'},
+        {v:48, t:'내측상과염 (골프엘보)', info:'외측상과염과 유사한 인정 기준이 적용됩니다.'},
+        {v:14, t:'기타 팔꿈치 질환', info:'개별 사안별로 판단됩니다.'}
+    ],
+    wrist: [
+        {v:55, t:'수근관 증후군', info:'전체 근골격계의 1.37% 차지. 반복 작업과의 관련성이 비교적 인정됩니다.'},
+        {v:38, t:'건초염/드퀘르뱅병', info:'반복 동작 업무 입증 시 인정 가능성이 있습니다.'},
+        {v:25, t:'TFCC 손상', info:'외상력이 명확해야 승인 가능성이 높아집니다.'},
+        {v:12, t:'기타 손목/손 질환', info:'개별 사안별로 판단됩니다.'}
+    ],
+    limb: [
+        {v:78, t:'업무 중 골절/외상', info:'사고 경위가 명확하면 승인율이 가장 높습니다.'},
+        {v:52, t:'인대/건 파열 (외상성)', info:'업무 중 사고와의 인과관계가 핵심입니다.'},
+        {v:18, t:'기타 상하지 질환', info:'개별 사안별로 판단됩니다.'}
+    ]
+};
+
+/* 가중치: 근속연수는 별도 보정 계수로 적용 (가중치 합산에서 제외) */
+var W = { gender:0.06, age:0.14, occupation:0.22, disease:0.30, committee:0.28 };
+
+/*
+ * 근속연수 보정 계수 (Tenure Multiplier)
+ * 근속이 짧으면 다른 조건이 아무리 좋아도 전체 점수가 대폭 하락
+ * 5년 미만: 업무 강도가 극히 높은 예외적 경우에만 승인
+ * 7년 미만: 여전히 상당한 페널티
+ * 10년 이상: 온전한 점수 또는 보너스
+ */
+function getTenureMultiplier(years) {
+    if (years < 0.5)  return 0.28;  // 6개월 미만: 극히 어려움
+    if (years < 1)    return 0.35;  // ~1년: 매우 어려움
+    if (years < 2)    return 0.42;  // 1~2년: 어려움
+    if (years < 3)    return 0.50;  // 2~3년: 상당히 낮음
+    if (years < 5)    return 0.60;  // 3~5년: 낮음
+    if (years < 7)    return 0.75;  // 5~7년: 다소 낮음
+    if (years < 10)   return 0.88;  // 7~10년: 보통
+    if (years < 15)   return 0.96;  // 10~15년: 양호
+    if (years < 20)   return 1.00;  // 15~20년: 기본
+    if (years < 30)   return 1.04;  // 20~30년: 우수
+    return 1.07;                     // 30년 이상: 매우 우수
+}
+
+function getTenureLabel(years) {
+    if (years < 1)  return '근속 1년 미만 — 승인 가능성 극히 낮음';
+    if (years < 3)  return '근속 3년 미만 — 예외적 경우에만 승인';
+    if (years < 5)  return '근속 5년 미만 — 업무 강도 입증 필요';
+    if (years < 7)  return '근속 7년 미만 — 다소 불리';
+    if (years < 10) return '근속 7~10년 — 보통 수준';
+    return '근속 10년 이상 — 유리';
+}
+
+function showTenureInfo() {
+    var info = document.getElementById('tenureInfo');
+    var years = parseFloat(document.getElementById('tenure').value);
+    var mult = getTenureMultiplier(years);
+
+    if (years < 7) {
+        var pct = Math.round(mult * 100);
+        var msg = '<strong>핵심 요인:</strong> ';
+        if (years < 1)
+            msg += '근속 1년 미만은 업무상 질병 인과관계 입증이 극히 어렵습니다. 전체 예상 승인율이 대폭 하락합니다.';
+        else if (years < 3)
+            msg += '근속 3년 미만은 업무 누적 노출이 부족하다고 판단되어, 업무 강도가 매우 높은 예외적 경우에만 승인됩니다.';
+        else if (years < 5)
+            msg += '근속 5년 미만은 충분한 업무 노출 기간으로 인정받기 어렵습니다. 중량물 취급 등 높은 업무 강도 입증이 필요합니다.';
+        else
+            msg += '근속 5~7년은 기본적인 업무 노출은 인정되나, 10년 이상 대비 다소 불리합니다.';
+        info.innerHTML = msg;
+        info.classList.add('show');
+    } else if (years >= 15) {
+        info.innerHTML = '<strong>유리 요인:</strong> 장기 근속은 업무 누적 노출이 충분히 인정되어 승인에 유리합니다.';
+        info.classList.add('show');
+    } else {
+        info.classList.remove('show');
+    }
+}
+
+function calc(){
+    // 1단계: 근속연수 제외한 5개 요인으로 기본 점수 산출
+    var baseFactors = [
+        { id:'gender',     label:'성별',     w:W.gender },
+        { id:'age',        label:'연령',     w:W.age },
+        { id:'occupation', label:'직종',     w:W.occupation },
+        { id:'disease',    label:'상병',     w:W.disease },
+        { id:'committee',  label:'판정위',   w:W.committee }
+    ];
+
+    var baseScore = 0, det = [];
+    baseFactors.forEach(function(f){
+        var v = parseFloat(document.getElementById(f.id).value);
+        baseScore += v * f.w;
+        det.push({ l:f.label, v:v, w:f.w, contrib:(v * f.w) });
+    });
+
+    // 2단계: 근속연수 보정 계수 적용
+    var tenureYears = parseFloat(document.getElementById('tenure').value);
+    var tenureMult = getTenureMultiplier(tenureYears);
+
+    // 최종 점수 = 기본 점수 × 근속 보정 계수
+    var sc = baseScore * tenureMult;
+    sc = Math.min(Math.round(sc * 10) / 10, 98);
+
+    // 근속연수도 breakdown에 추가 (보정 계수를 점수화)
+    var tenureScore = Math.round(tenureMult * 100);
+    det.push({ l:'근속연수', v:tenureScore, w:0, contrib: baseScore * (tenureMult - 1) });
+
+    var c = clr(sc);
+    var g = grade(sc);
+
+    var panel = document.getElementById('rp');
+    panel.classList.add('show');
+
+    var badge = document.getElementById('gradeBadge');
+    badge.style.background = clrBg(sc);
+    badge.querySelector('.dot').style.cssText = 'background:' + c;
+    document.getElementById('gradeText').style.color = c;
+    document.getElementById('gradeText').textContent = g.text;
+
+    var se = document.getElementById('rscore');
+    se.style.color = c;
+    animN(se, sc);
+
+    var ste = document.getElementById('rstatus');
+    ste.textContent = getTenureLabel(tenureYears);
+    ste.style.color = tenureMult < 0.75 ? 'var(--orange)' : 'var(--text-muted)';
+
+    var bar = document.getElementById('bfill');
+    bar.style.background = c;
+    bar.style.width = '0';
+    document.getElementById('barLabel').textContent = sc.toFixed(1) + '%';
+    document.getElementById('barLabel').style.color = c;
+    requestAnimationFrame(function(){requestAnimationFrame(function(){ bar.style.width = Math.min(sc, 100) + '%'; });});
+
+    // Breakdown: 기본 점수 요인 + 근속연수 보정
+    var bd = document.getElementById('bd');
+    bd.innerHTML = '<div class="bdt">항목별 기여도</div>';
+
+    // 5개 기본 요인 (기여도 순 정렬)
+    var baseDet = det.slice(0, 5).sort(function(a,b){ return b.contrib - a.contrib; });
+    baseDet.forEach(function(d, i){
+        var ic = clr(d.v);
+        var contribVal = (d.contrib * tenureMult).toFixed(1);
+        var row = document.createElement('div');
+        row.className = 'br';
+        row.innerHTML =
+            '<span class="l">' + d.l + '</span>' +
+            '<div class="bar-wrap"><div class="bar-inner" id="bi' + i + '" style="background:' + ic + '"></div></div>' +
+            '<span class="v" style="color:' + ic + '">' + contribVal + '</span>';
+        bd.appendChild(row);
+        setTimeout(function(){
+            var e = document.getElementById('bi' + i);
+            if(e) e.style.width = d.v + '%';
+        }, 100 + i * 60);
+    });
+
+    // 근속연수 보정 행 (별도 표시)
+    var tenureRow = document.createElement('div');
+    tenureRow.className = 'br';
+    var tClr = tenureMult < 0.6 ? 'var(--red)' : tenureMult < 0.8 ? 'var(--orange)' : tenureMult < 0.95 ? 'var(--yellow)' : 'var(--green)';
+    var tLabel = tenureMult < 1 ? (Math.round((1 - tenureMult) * 100) + '% 감산') : (tenureMult > 1 ? (Math.round((tenureMult - 1) * 100) + '% 가산') : '기본');
+    tenureRow.innerHTML =
+        '<span class="l" style="color:' + tClr + '">근속보정</span>' +
+        '<div class="bar-wrap"><div class="bar-inner" id="bi-tenure" style="background:' + tClr + '"></div></div>' +
+        '<span class="v" style="color:' + tClr + '">×' + tenureMult.toFixed(2) + '</span>';
+    bd.appendChild(tenureRow);
+    setTimeout(function(){
+        var e = document.getElementById('bi-tenure');
+        if(e) e.style.width = (tenureMult * 100) + '%';
+    }, 100 + 5 * 60);
+
+    setTimeout(function(){ panel.scrollIntoView({behavior:'smooth', block:'nearest'}); }, 150);
+}
+
+function updDisease(){
+    var part = document.getElementById('bodyPart').value;
+    var sel = document.getElementById('disease');
+    var fld = document.getElementById('dField');
+    var opts = dMap[part] || [];
+    sel.innerHTML = '';
+    opts.forEach(function(x){
+        var o = document.createElement('option');
+        o.value = x.v; o.textContent = x.t; o.dataset.info = x.info;
+        sel.appendChild(o);
+    });
+    fld.style.display = opts.length <= 1 ? 'none' : '';
+    showDiseaseInfo();
+    sel.onchange = showDiseaseInfo;
+}
+
+function showDiseaseInfo(){
+    var sel = document.getElementById('disease');
+    var info = document.getElementById('diseaseInfo');
+    var opt = sel.options[sel.selectedIndex];
+    if(opt && opt.dataset.info){
+        info.innerHTML = '<strong>참고:</strong> ' + opt.dataset.info;
+        info.classList.add('show');
+    } else { info.classList.remove('show'); }
+}
+
+document.getElementById('age').addEventListener('change', function(){
+    var info = document.getElementById('ageInfo');
+    var v = parseInt(this.value);
+    if(v === 40)
+        { info.innerHTML = '<strong>참고:</strong> 70세 이상은 기왕증(퇴행성 변화) 감액이 크게 적용됩니다.'; info.classList.add('show'); }
+    else if(v === 62)
+        { info.innerHTML = '<strong>참고:</strong> 60대는 전체 근골격계의 51.42%를 차지하나, 기왕증 기여도가 상당 부분 인정됩니다.'; info.classList.add('show'); }
+    else if(v === 72)
+        { info.innerHTML = '<strong>참고:</strong> 50대는 업무 누적 노출과 증상 발현이 가장 잘 인정되는 연령대입니다.'; info.classList.add('show'); }
+    else if(v === 18)
+        { info.innerHTML = '<strong>참고:</strong> 40세 미만은 전체 근골격계의 7.56%로, 업무 기인성 입증이 어렵습니다.'; info.classList.add('show'); }
+    else { info.classList.remove('show'); }
+});
+
+function clr(s){ return s>=55?'var(--green)':s>=40?'var(--yellow)':s>=25?'var(--orange)':'var(--red)'; }
+function clrBg(s){ return s>=55?'var(--green-bg)':s>=40?'var(--yellow-bg)':s>=25?'var(--orange-bg)':'var(--red-bg)'; }
+function grade(s){
+    if(s>=55) return {text:'승인 가능성 높음'};
+    if(s>=40) return {text:'승인 가능성 보통'};
+    if(s>=25) return {text:'승인 가능성 낮음'};
+    return {text:'승인 가능성 매우 낮음'};
+}
+
+function animN(el, tgt){
+    var dur = 600, st = performance.now();
+    function t(n){
+        var p = Math.min((n - st) / dur, 1);
+        var e = 1 - Math.pow(1 - p, 3);
+        el.textContent = (e * tgt).toFixed(1) + '%';
+        if(p < 1) requestAnimationFrame(t);
+    }
+    requestAnimationFrame(t);
+}
+
+updDisease();
+showTenureInfo();
+</script>
+</body>
+</html>

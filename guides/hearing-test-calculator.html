@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>산재 소음성 난청 승인율 계산기 — 간이 청력검사·장해등급 자가진단 | 박도연 공인노무사</title>
+<meta name="description" content="헤드폰으로 4~7분 만에 좌·우 귀 순음청력을 확인하고, 병원 6분법 수치를 넣으면 예상 장해등급(4·6·7·9·10·11·14급)까지 추정하는 산재 소음성 난청 승인율 계산기입니다. 85dB·3년·40dB 법정 4요건 체크와 예상 승인 가능성을 함께 보여 줍니다. 노무법인 이산 산재보상센터장 박도연 공인노무사.">
+<meta name="author" content="박도연">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="박도연 공인노무사 · 노무법인 이산 산재보상센터">
+<meta property="og:title" content="산재 소음성 난청 승인율 계산기 | 간이 청력검사·장해등급 자가진단">
+<meta property="og:description" content="간이 청력검사와 7가지 질문으로 소음성 난청 산재 승인 가능성과 예상 장해등급을 확인합니다.">
+<meta property="og:url" content="https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html">
+<meta property="og:image" content="https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-main.jpg">
+<meta property="og:image:alt" content="노무법인 이산 산재보상센터 박도연 공인노무사">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="산재 소음성 난청 승인율 계산기 | 박도연 공인노무사">
+<meta name="twitter:description" content="간이 청력검사로 6분법 평균과 예상 장해등급, 산재 승인 가능성을 확인합니다.">
+<meta name="twitter:image" content="https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-main.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html#webpage",
+      "url": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html",
+      "name": "산재 소음성 난청 승인율 계산기 — 간이 청력검사·장해등급 자가진단 | 박도연 공인노무사",
+      "description": "헤드폰으로 4~7분 만에 좌·우 귀 순음청력을 확인하고, 병원 6분법 수치를 넣으면 예상 장해등급까지 추정하는 산재 소음성 난청 승인율 계산기입니다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "isPartOf": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#webpage" },
+      "about": { "@type": "MedicalCondition", "name": "소음성 난청" },
+      "author": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "노무법인 이산 산재보상센터",
+        "telephone": "+82-1670-5475",
+        "url": "https://pdy8691-beep.github.io/Doyeonpark/"
+      },
+      "mainEntity": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html#calculator" },
+      "hasPart": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html#faq" }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html#calculator",
+      "name": "산재 소음성 난청 승인율 계산기",
+      "url": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web",
+      "isAccessibleForFree": true,
+      "inLanguage": "ko-KR",
+      "description": "브라우저의 Web Audio로 좌·우 귀의 순음청력 역치를 간이 측정하고 6분법 [(500+2×1000+2×2000+4000)÷6] 평균 청력손실을 계산합니다. 병원 검사 결과를 직접 넣을 수도 있으며, 산업재해보상보험법 시행규칙 별표 5 기준 예상 장해등급과 법정 4요건 충족 여부, 2024년 소음성 난청 인정률 56.9%를 기준으로 한 예상 승인 가능성을 보여 줍니다.",
+      "featureList": [
+        "간이 순음청력검사(정밀 7주파수·빠른 4주파수)",
+        "좌·우 귀 6분법 평균 청력손실 계산",
+        "소음성 노치·고음역 하강 판정",
+        "병원 검사 결과 직접 입력",
+        "별표 5 기준 예상 장해등급(4·6·7·9·10·11·14급)",
+        "법정 4요건 체크리스트와 예상 승인 가능성"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "provider": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person",
+      "name": "박도연",
+      "jobTitle": "공인노무사",
+      "description": "노무법인 이산 이사·산재보상센터장, 산재전문가과정 강사",
+      "url": "https://pdy8691-beep.github.io/Doyeonpark/",
+      "telephone": "+82-1670-5475"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "박도연 공인노무사 프로필", "item": "https://pdy8691-beep.github.io/Doyeonpark/" },
+        { "@type": "ListItem", "position": 2, "name": "산재 인정 기준 가이드", "item": "https://pdy8691-beep.github.io/Doyeonpark/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "산재 소음성 난청 승인율 계산기", "item": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "간이 청력 체크 결과를 산재 판정 자료로 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 이 계산기의 간이 청력 체크는 브라우저와 사용하는 이어폰·헤드폰에 따라 기기 보정 상태가 달라 참고용 자가 테스트이며, 의료기기나 진단이 아닙니다. 실제 산재 판정에는 24시간 이상 소음 작업을 중단한 뒤 지정 의료기관에서 ISO 기준 순음청력계로 실시한 순음청력검사가 48시간 이상 간격으로 3회 이상 필요합니다. 간이 결과가 40dB 경계로 나왔다면 병원 검사에서 기준을 넘을 수 있으므로 정식 검사를 받아 보세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "소음성 난청 산재 인정 요건 4가지는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "산업재해보상보험법 시행령 별표 3 제7호차목이 정한 요건은 ① 85dB(A) 이상 연속음에 3년 이상 노출됐을 것 ② 한 귀의 청력손실이 40dB 이상일 것 ③ 감각신경성 난청이면서 내이염·약물중독·돌발성 난청·머리 외상·유전성 등 다른 원인이 없고 고막·중이에 뚜렷한 손상이 없을 것 ④ 기도와 골도의 차이가 크지 않고 청력장해가 저음역보다 고음역에서 클 것입니다. 이 계산기는 이 4가지를 항목별로 표시합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "6분법 평균 청력손실은 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "500Hz·1,000Hz·2,000Hz·4,000Hz의 기도청력역치를 (500 + 2×1,000 + 2×2,000 + 4,000) ÷ 6으로 평균합니다. 1,000Hz와 2,000Hz에 두 배의 가중치를 두는 방식입니다. 예를 들어 네 주파수가 40·45·50·70dB이면 (40 + 90 + 100 + 70) ÷ 6 = 50dB입니다. 산재 장해등급(시행규칙 별표 5)은 100dB 이상은 100dB로, 0dB 이하는 0dB로 보고 소수점을 버린 뒤 두 귀를 함께 비교해 정합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "소음성 난청 산재는 결정까지 얼마나 걸리나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2024년 소음성 난청 평균 처리기간은 317.2일, 2025년 1~6월은 377.5일이었습니다. 2026년 7월 근로복지공단이 청력검사 특진의료기관 83개소를 인증하고 전담 TF를 운영하면서 단축이 기대됩니다. 신청 건수는 2023년 17,182건에서 2024년 21,247건, 2025년 28,652건으로 빠르게 늘고 있어 준비 서류를 미리 갖추는 편이 유리합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#EEF2EF; --card:#FFFFFF; --ink:#0F2A2C; --muted:#5F7072; --line:#DCE3DF;
+    --pine:#0F3F3E; --pine-2:#166058;
+    --jade:#12896C; --jade-soft:#DDF3EA;
+    --persimmon:#D4572E; --persimmon-soft:#FBE6DD;
+    --amber:#D99A17; --amber-soft:#FBF0D5;
+    --blue:#3E7BC4;
+    --chip:#F0F4F1; --chip-on:#0F2A2C; --chip-on-ink:#FFFFFF;
+    --shadow:0 1px 2px rgba(15,42,44,.05), 0 10px 28px -14px rgba(15,42,44,.16);
+    --r:18px;
+    --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0D1718; --card:#142224; --ink:#E8EEEC; --muted:#93A5A4; --line:#223436;
+      --jade:#3DBF9C; --jade-soft:#173B33; --persimmon:#EE8A66; --persimmon-soft:#3D2418; --amber:#E7B94D; --amber-soft:#3A2E12;
+      --blue:#7AA9DC;
+      --chip:#1B2A2C; --chip-on:#E8EEEC; --chip-on-ink:#0D1718; --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 28px -14px rgba(0,0,0,.5); }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  button,input{font-family:inherit}
+  .wrap{max-width:660px;margin:0 auto;padding:0 16px 104px}
+  .masthead{padding:26px 0 18px}
+  .brand{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+  .brand i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--jade)}
+  .masthead h1{margin:8px 0 6px;font-size:27px;line-height:1.2;letter-spacing:-.02em;font-weight:800}
+  .lede{margin:0;color:var(--muted);font-size:14.5px;max-width:52ch}
+  .form{display:flex;flex-direction:column;gap:12px}
+  .q{background:var(--card);border-radius:var(--r);padding:18px 18px 16px;box-shadow:var(--shadow);position:relative}
+  .q fieldset{border:0;margin:0;padding:0;min-width:0}
+  .q legend{padding:0;width:100%}
+  .lg{display:flex;align-items:flex-start;gap:12px}
+  .num{flex:none;width:26px;height:26px;border-radius:50%;background:var(--jade-soft);color:var(--jade);font-size:12.5px;font-weight:800;display:grid;place-items:center;margin-top:1px;font-variant-numeric:tabular-nums}
+  .qt{font-weight:700;font-size:16px;line-height:1.35;letter-spacing:-.01em}
+  .help{margin:3px 0 0;font-size:13px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .chips label{position:relative}
+  .chips input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+  .chips span{display:inline-flex;align-items:center;gap:6px;padding:10px 14px;border-radius:12px;background:var(--chip);font-size:14.5px;font-weight:500;line-height:1.2;cursor:pointer;border:1.5px solid transparent;user-select:none;transition:background .15s,color .15s,transform .08s}
+  .chips span:active{transform:scale(.97)}
+  .chips input:checked + span{background:var(--chip-on);color:var(--chip-on-ink);font-weight:600}
+  .chips input:checked + span::before{content:"✓";font-size:12px;opacity:.9}
+  .chips input:focus-visible + span{outline:3px solid var(--jade);outline-offset:2px}
+  .chips.grid2{display:grid;grid-template-columns:1fr 1fr}
+  .chips.grid2 span{display:flex;justify-content:center;padding:12px}
+  .effect{margin:12px 0 0;font-size:13.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:22px}
+  .tag{display:inline-flex;align-items:center;gap:4px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--muted);font-variant-numeric:tabular-nums;font-size:12.5px}
+  .tag.up{background:var(--jade-soft);color:var(--jade)}
+  .tag.down{background:var(--persimmon-soft);color:var(--persimmon)}
+  .why{color:var(--muted)}
+  .hidden{display:none !important}
+
+  /* STEP 1 청력 체크 메인 카드 */
+  .main-test{background:linear-gradient(150deg,var(--pine) 0%,var(--pine-2) 100%);color:#fff;border-radius:var(--r);padding:20px 18px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .main-test::after{content:"";position:absolute;right:-70px;top:-80px;width:230px;height:230px;border-radius:50%;background:rgba(255,255,255,.07)}
+  .mt-step{font-size:12px;font-weight:800;letter-spacing:.06em;opacity:.75}
+  .main-test h2{margin:6px 0 4px;font-size:20px;letter-spacing:-.01em}
+  .main-test .mt-desc{margin:0 0 14px;font-size:13.5px;opacity:.85;line-height:1.55}
+  .mt-actions{display:flex;gap:8px;position:relative;z-index:1;flex-wrap:wrap}
+  .mt-btn{flex:1;min-width:150px;appearance:none;border:0;border-radius:13px;padding:13px 14px;font-size:14.5px;font-weight:800;cursor:pointer;transition:transform .08s;text-align:left;display:flex;align-items:center;gap:10px}
+  .mt-btn:active{transform:scale(.98)}
+  .mt-btn.solid{background:#fff;color:var(--pine)}
+  .mt-btn.ghost{background:rgba(255,255,255,.13);color:#fff}
+  .mt-btn .ic{font-size:19px}
+  .mt-btn small{display:block;font-size:11.5px;font-weight:500;opacity:.7}
+  .mt-note{position:relative;z-index:1;margin:12px 0 0;font-size:11.5px;opacity:.65}
+
+  /* 검사 결과 상주 카드 */
+  .hear-card{background:var(--card);border-radius:var(--r);padding:18px;box-shadow:var(--shadow)}
+  .hc-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .hc-title{font-size:15px;font-weight:800}
+  .badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--chip);color:var(--muted)}
+  .badge.ok{background:var(--jade-soft);color:var(--jade)}
+  .badge.warn{background:var(--amber-soft);color:var(--amber)}
+  .badge.bad{background:var(--persimmon-soft);color:var(--persimmon)}
+  .badge.info{background:var(--chip);color:var(--ink)}
+  .hc-badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .audiogram{width:100%;height:auto;display:block;margin-top:10px}
+  .audiogram text{font-family:var(--font);font-size:12px;fill:var(--muted)}
+  .audiogram .grid{stroke:var(--line);stroke-width:1}
+  .audiogram .band6{fill:var(--jade);opacity:.06}
+  .audiogram .lim{stroke:var(--persimmon);stroke-width:1.5;stroke-dasharray:5 4;opacity:.8}
+  .audiogram .ln-R{stroke:var(--persimmon);stroke-width:2;fill:none}
+  .audiogram .ln-L{stroke:var(--blue);stroke-width:2;fill:none}
+  .audiogram .pt-R{fill:var(--card);stroke:var(--persimmon);stroke-width:2}
+  .audiogram .pt-L{stroke:var(--blue);stroke-width:2;fill:none}
+  .ag-legend{display:flex;gap:14px;font-size:12.5px;color:var(--muted);margin-top:6px;justify-content:center;flex-wrap:wrap}
+  .ag-legend .R{color:var(--persimmon);font-weight:700} .ag-legend .L{color:var(--blue);font-weight:700}
+  .thr-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:12.5px;font-variant-numeric:tabular-nums}
+  .thr-table th,.thr-table td{padding:6px 4px;text-align:center;border-bottom:1px solid var(--line)}
+  .thr-table th{color:var(--muted);font-weight:600;font-size:11.5px}
+  .thr-table td:first-child,.thr-table th:first-child{text-align:left;font-weight:700}
+  .thr-table .core{background:var(--jade-soft)}
+  .res-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+  .res-box{padding:12px;border-radius:12px;background:var(--chip);text-align:center}
+  .res-box small{display:block;font-size:12px;color:var(--muted)}
+  .res-box b{font-size:24px;font-variant-numeric:tabular-nums}
+  .res-box .u{font-size:12px;color:var(--muted);font-weight:600}
+  .res-box .sub{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+  .grade-box{margin-top:10px;padding:13px 14px;border-radius:12px;background:var(--chip);display:flex;gap:12px;align-items:center}
+  .grade-num{flex:none;min-width:60px;text-align:center;font-size:19px;font-weight:800;color:var(--jade)}
+  .grade-num small{display:block;font-size:10.5px;color:var(--muted);font-weight:600}
+  .grade-desc{font-size:12.5px;color:var(--muted);line-height:1.5}
+  .grade-desc b{color:var(--ink)}
+  .hc-fine{font-size:11.5px;color:var(--muted);margin:10px 0 0;line-height:1.5}
+
+  /* 수동 입력 */
+  .manual{margin-top:12px;padding:14px;border-radius:14px;background:var(--chip)}
+  .manual .row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+  .manual label b{display:block;font-size:12.5px;margin-bottom:4px}
+  .manual input[type=number]{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:11px;background:var(--card);color:var(--ink);font-size:15px;font-variant-numeric:tabular-nums}
+  .manual .chips{margin-top:10px}
+  .manual .chips span{background:var(--card)}
+  .manual .chips input:checked + span{background:var(--chip-on);color:var(--chip-on-ink)}
+
+  /* result */
+  .result{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+  .hero{border-radius:var(--r);padding:22px 20px 18px;color:#fff;background:linear-gradient(160deg,var(--pine) 0%,var(--pine-2) 100%);box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-60px;top:-70px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.06)}
+  .hero-label{font-size:13px;font-weight:600;opacity:.8;letter-spacing:.02em}
+  .big{display:flex;align-items:baseline;gap:6px;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+  .big .approx{font-size:16px;font-weight:600;opacity:.75}
+  .big .num-big{font-size:68px;line-height:1;font-weight:800;letter-spacing:-.04em}
+  .big .pct{font-size:26px;font-weight:700;opacity:.85}
+  .band{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff}
+  .band i{width:7px;height:7px;border-radius:50%;background:var(--jade);box-shadow:0 0 0 3px rgba(255,255,255,.15)}
+  .band.mid i{background:var(--amber)} .band.low i{background:var(--persimmon)}
+  .band-text{font-size:13.5px;opacity:.85;margin:8px 0 30px}
+  .gauge{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,#E8734B 0%,#E9B44C 45%,#3ED0A4 100%);opacity:.95}
+  .gauge .avg{position:absolute;top:-6px;bottom:-6px;width:2px;background:rgba(255,255,255,.8);transform:translateX(-50%)}
+  .gauge .avg::after{content:attr(data-label);position:absolute;top:-20px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:11px;font-weight:600;color:rgba(255,255,255,.85)}
+  .gauge .knob{position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.35);transform:translate(-50%,-50%);transition:left .5s cubic-bezier(.2,.8,.2,1);display:grid;place-items:center}
+  .gauge .knob::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--pine)}
+  @media (prefers-reduced-motion: reduce){ .gauge .knob{transition:none} }
+  .gauge-scale{display:flex;justify-content:space-between;font-size:11px;opacity:.6;margin-top:22px;font-variant-numeric:tabular-nums}
+  .narrative{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.1);font-size:14px;line-height:1.6}
+  .card{background:var(--card);border-radius:var(--r);padding:18px;box-shadow:var(--shadow)}
+  .section-title{font-size:12.5px;font-weight:800;color:var(--muted);letter-spacing:.04em;margin:0 0 10px}
+  .divider{height:1px;background:var(--line);margin:16px 0}
+  .req{list-style:none;margin:0;padding:0}
+  .req li{display:flex;gap:11px;align-items:flex-start;padding:8px 0}
+  .req .st{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;margin-top:1px}
+  .req .st.ok{background:var(--jade-soft);color:var(--jade)}
+  .req .st.no{background:var(--persimmon-soft);color:var(--persimmon)}
+  .req .st.uk{background:var(--chip);color:var(--muted)}
+  .req b{display:block;font-size:14px}
+  .req span{display:block;font-size:12.5px;color:var(--muted);line-height:1.45}
+  .factors{list-style:none;margin:0;padding:0}
+  .factors li{display:grid;grid-template-columns:1fr 84px 58px;gap:10px;align-items:center;font-size:13.5px;padding:6px 0}
+  .fl{min-width:0}
+  .fl b{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .fl span{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  .barwrap{position:relative;height:10px;background:var(--chip);border-radius:5px}
+  .barwrap::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--line)}
+  .barfill{position:absolute;top:0;bottom:0;border-radius:5px}
+  .barfill.up{left:50%;background:var(--jade)}
+  .barfill.down{right:50%;background:var(--persimmon)}
+  .fx{font-weight:800;text-align:right;font-size:13.5px;font-variant-numeric:tabular-nums}
+  .fx.up{color:var(--jade)} .fx.down{color:var(--persimmon)} .fx.zero{color:var(--muted)}
+  .kv{display:flex;justify-content:space-between;gap:12px;font-size:14px;align-items:baseline}
+  .kv b{font-weight:700}
+  .kv .muted{color:var(--muted);font-size:13px}
+  .actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .btn{flex:1;min-width:120px;appearance:none;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;font-weight:700;padding:12px;border-radius:12px;cursor:pointer;transition:transform .08s}
+  .btn:active{transform:scale(.98)}
+  .btn.primary{background:var(--jade);color:#fff;border-color:var(--jade)}
+  .btn:focus-visible{outline:3px solid var(--jade);outline-offset:2px}
+  .fine{font-size:12px;color:var(--muted);margin:12px 0 0;line-height:1.55}
+  .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:40;box-shadow:var(--shadow)}
+  .toast.show{opacity:1}
+  .bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));background:var(--pine);color:#fff;border-radius:16px;padding:10px 12px 10px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;z-index:10;box-shadow:0 12px 30px -10px rgba(15,42,44,.5)}
+  .bar-num{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em;display:flex;align-items:baseline;gap:4px}
+  .bar-num em{font-style:normal;font-size:12px;font-weight:600;opacity:.75}
+  .bar-sub{font-size:12px;opacity:.8;max-width:56vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bar a{font-size:13px;font-weight:700;text-decoration:none;color:var(--pine);padding:10px 14px;border-radius:11px;background:#fff;flex:none}
+  footer{margin-top:28px;font-size:12px;color:var(--muted);line-height:1.6;text-align:center}
+
+  /* 검사 오버레이 */
+  .ov{position:fixed;inset:0;background:var(--bg);z-index:30;overflow-y:auto;display:none}
+  .ov.open{display:block}
+  .ov-wrap{max-width:520px;margin:0 auto;padding:18px 16px calc(28px + env(safe-area-inset-bottom))}
+  .ov-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+  .ov-title{font-size:17px;font-weight:800}
+  .x{appearance:none;border:0;background:var(--chip);color:var(--ink);width:36px;height:36px;border-radius:50%;font-size:16px;cursor:pointer}
+  .step-card{background:var(--card);border-radius:var(--r);padding:20px 18px;box-shadow:var(--shadow)}
+  .step-card h3{margin:0 0 6px;font-size:17px;letter-spacing:-.01em}
+  .step-card p{margin:6px 0;font-size:14px;color:var(--muted);line-height:1.6}
+  .step-card .big-ico{font-size:34px;margin-bottom:6px}
+  .prep-list{margin:10px 0 0;padding:0;list-style:none;font-size:14px}
+  .prep-list li{position:relative;padding:7px 0 7px 26px}
+  .prep-list li::before{content:"✓";position:absolute;left:2px;color:var(--jade);font-weight:800}
+  .mode-pick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+  .mode-pick label{position:relative}
+  .mode-pick input{position:absolute;opacity:0;width:1px;height:1px}
+  .mode-pick span{display:block;padding:12px 13px;border-radius:13px;background:var(--chip);border:1.5px solid transparent;cursor:pointer;font-size:13.5px}
+  .mode-pick b{display:block;font-size:14.5px}
+  .mode-pick small{color:var(--muted);font-size:12px}
+  .mode-pick input:checked + span{border-color:var(--jade);background:var(--jade-soft)}
+  .noise-meter{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--chip);font-size:13.5px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .noise-meter b{font-variant-numeric:tabular-nums;text-align:right}
+  .lr-row{display:flex;gap:10px;margin-top:12px}
+  .lr-row .btn{flex:1}
+  .t-stage{text-align:center;padding:8px 0 0}
+  .t-ear{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;background:var(--chip)}
+  .t-ear.L{color:var(--blue)} .t-ear.R{color:var(--persimmon)}
+  .t-freq{font-size:30px;font-weight:800;margin:12px 0 2px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .t-freq small{font-size:15px;color:var(--muted);font-weight:600}
+  .t-sub{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .hearbtn{width:160px;height:160px;border-radius:50%;border:0;background:radial-gradient(circle at 34% 30%, var(--pine-2), var(--pine));color:#fff;font-size:21px;font-weight:800;cursor:pointer;box-shadow:0 14px 34px -10px rgba(15,63,62,.55);transition:transform .08s;margin:4px 0 6px;position:relative}
+  .hearbtn:active{transform:scale(.95)}
+  .hearbtn.playing::after{content:"";position:absolute;inset:-11px;border-radius:50%;border:3px solid var(--jade);animation:ring 1.1s ease-out infinite}
+  @keyframes ring{0%{transform:scale(.92);opacity:.9}100%{transform:scale(1.14);opacity:0}}
+  @media (prefers-reduced-motion: reduce){ .hearbtn.playing::after{animation:none;opacity:.5} }
+  .t-hint{font-size:13px;color:var(--muted);min-height:20px}
+  .skipbtn{margin-top:10px}
+  .mini-ag{width:100%;max-width:340px;height:auto;display:block;margin:14px auto 0}
+  .mini-ag text{font-family:var(--font);font-size:11px;fill:var(--muted)}
+  .mini-ag .grid{stroke:var(--line);stroke-width:1}
+  .mini-ag .lim{stroke:var(--persimmon);stroke-width:1;stroke-dasharray:4 3;opacity:.7}
+  .mini-ag .pt-R{fill:var(--card);stroke:var(--persimmon);stroke-width:2}
+  .mini-ag .pt-L{stroke:var(--blue);stroke-width:2;fill:none}
+  .rel-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}
+  .rel-box{padding:10px;border-radius:12px;background:var(--chip);text-align:center;font-size:11.5px;color:var(--muted)}
+  .rel-box b{display:block;font-size:14px;color:var(--ink);margin-top:2px}
+
+  @media (min-width:960px){
+    .wrap{max-width:1120px;padding-bottom:48px}
+    .layout{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:start}
+    .result{position:sticky;top:16px;margin-top:0;max-height:calc(100vh - 32px);overflow:auto;padding-right:2px;scrollbar-width:thin}
+    .bar{display:none}
+    .masthead h1{font-size:34px}
+    .big .num-big{font-size:76px}
+  }
+
+  /* ── 브랜딩 · 상담 전환 ── */
+  .byline{margin:10px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+  .byline b{color:var(--ink);font-weight:700}
+  .topcall{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:10px 18px;border-radius:999px;background:var(--jade);color:#fff;text-decoration:none;font-size:13.5px;font-weight:800;letter-spacing:-.01em;box-shadow:0 8px 18px -8px rgba(18,137,108,.7)}
+  .topcall:active{transform:scale(.98)}
+  .pdy-cta{background:linear-gradient(160deg,var(--pine) 0%,var(--pine-2) 100%);color:#fff;border-radius:var(--r);padding:20px 18px;box-shadow:var(--shadow)}
+  .pdy-cta .cta-t{font-size:16px;font-weight:800;letter-spacing:-.01em;margin:0 0 8px}
+  .pdy-cta .cta-d{margin:0 0 14px;font-size:13px;line-height:1.65;color:rgba(255,255,255,.82)}
+  .pdy-cta .cta-d b{color:#fff;font-weight:700}
+  .pdy-cta .cta-call{display:flex;align-items:center;justify-content:center;gap:7px;background:#fff;color:var(--pine);text-decoration:none;font-size:15px;font-weight:800;padding:13px 16px;border-radius:12px}
+  .pdy-cta .cta-call:active{transform:scale(.985)}
+  .pdy-cta .cta-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .pdy-cta .cta-links a{flex:1 1 auto;text-align:center;font-size:11.5px;font-weight:700;color:#fff;text-decoration:none;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);padding:8px 10px;border-radius:9px}
+  .pdy-cta .cta-links a:active{background:rgba(255,255,255,.2)}
+  footer .who{color:var(--ink);font-weight:700}
+  footer .disc{display:block;margin:8px auto 0;max-width:58ch;font-size:11.5px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand"><i></i>노무법인 이산 · 산재보상센터</div>
+    <h1>산재 소음성 난청 승인율 계산기</h1>
+    <p class="lede">청력이 얼마나 나빠졌는지가 산재 인정의 출발점입니다. 먼저 간이 청력 체크로 귀 상태를 확인하고, 7가지 질문으로 인정 가능성을 가늠하세요. 간이 체크는 참고용 자가 테스트이며, 정확한 검사는 병원에서 받아야 합니다.</p>
+    <p class="byline">노무법인 이산 이사·산재보상센터장 <b>박도연 공인노무사</b> (산재전문가과정 강사)</p>
+    <a class="topcall" href="tel:16705475">☎ 1670-5475 무료 사건 검토</a>
+  </header>
+
+  <div class="layout">
+    <main class="form" id="form">
+
+      <!-- STEP 1: 청력 체크 (메인) -->
+      <section class="main-test">
+        <div class="mt-step">STEP 1 · 가장 중요한 확인</div>
+        <h2>내 청력, 지금 어느 수준일까요?</h2>
+        <p class="mt-desc">헤드폰을 끼고 삐— 소리가 들릴 때마다 버튼을 누르면 됩니다. 좌·우 귀를 주파수별로 재서 산재 기준(40dB)과 비교하고, 소음성 난청 특유의 모양인지도 살펴봅니다.</p>
+        <div class="mt-actions">
+          <button type="button" class="mt-btn solid" id="btn-test"><span class="ic">🎧</span><span>간이 청력 체크 시작<small>약 4~7분 · 헤드폰 필요</small></span></button>
+          <button type="button" class="mt-btn ghost" id="btn-manual"><span class="ic">📄</span><span>병원 검사 결과 입력<small>6분법 평균을 알고 있는 경우</small></span></button>
+        </div>
+        <p class="mt-note">참고용 자가 테스트 · 의료기기·진단이 아닙니다 · 검사음은 최대 80dB에서 짧게만 재생</p>
+      </section>
+
+      <!-- 청력 결과 상주 카드 -->
+      <section class="hear-card hidden" id="hear-card">
+        <div class="hc-head">
+          <span class="hc-title">청력 확인 결과</span>
+          <span class="badge" id="hc-src">—</span>
+        </div>
+        <div id="hc-body"></div>
+        <p class="effect" id="eff-hearing"></p>
+      </section>
+
+      <!-- 수동 입력 -->
+      <section class="q hidden" id="manual-box"><fieldset>
+        <legend><div class="lg"><span class="num">✎</span><div><div class="qt">병원 검사 결과 입력</div><p class="help">순음청력검사 결과지의 6분법 평균(또는 평균 청력손실치)을 dB로 입력</p></div></div></legend>
+        <div class="manual">
+          <div class="row">
+            <label><b>오른쪽 귀 (dB)</b><input type="number" id="mn-R" min="0" max="100" step="1" inputmode="numeric" placeholder="예: 45"></label>
+            <label><b>왼쪽 귀 (dB)</b><input type="number" id="mn-L" min="0" max="100" step="1" inputmode="numeric" placeholder="예: 38"></label>
+          </div>
+          <div class="chips">
+            <label><input type="radio" name="mn-pattern" value="high" checked><span>높은 소리가 더 안 들림</span></label>
+            <label><input type="radio" name="mn-pattern" value="low"><span>낮은 소리가 더 안 들림</span></label>
+            <label><input type="radio" name="mn-pattern" value="unk"><span>모름</span></label>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn primary" id="btn-mn-apply">적용</button>
+            <button type="button" class="btn" id="btn-mn-cancel">닫기</button>
+          </div>
+        </div>
+      </fieldset></section>
+
+      <!-- STEP 2~8: 문진 -->
+      <section class="q"><fieldset>
+        <legend><div class="lg"><span class="num">2</span><span class="qt">연령</span></div></legend>
+        <div class="chips">
+          <label><input type="radio" name="age" value="lt50"><span>50세 미만</span></label>
+          <label><input type="radio" name="age" value="a50"><span>50대</span></label>
+          <label><input type="radio" name="age" value="a60" checked><span>60대</span></label>
+          <label><input type="radio" name="age" value="a70"><span>70대</span></label>
+          <label><input type="radio" name="age" value="a80"><span>80세 이상</span></label>
+        </div>
+        <p class="effect" id="eff-age"></p>
+      </fieldset></section>
+
+      <section class="q"><fieldset>
+        <legend><div class="lg"><span class="num">3</span><div><div class="qt">어떤 소음 작업을 하셨나요?</div><p class="help">가장 오래 일한 곳 기준</p></div></div></legend>
+        <div class="chips">
+          <label><input type="radio" name="job" value="ship"><span>조선소·선박</span></label>
+          <label><input type="radio" name="job" value="metal" checked><span>제철·금속·주조</span></label>
+          <label><input type="radio" name="job" value="press"><span>프레스·단조·판금</span></label>
+          <label><input type="radio" name="job" value="mine"><span>광산·채석·터널</span></label>
+          <label><input type="radio" name="job" value="const"><span>건설·중장비</span></label>
+          <label><input type="radio" name="job" value="textile"><span>섬유·방직</span></label>
+          <label><input type="radio" name="job" value="mach"><span>기계·자동차·목재</span></label>
+          <label><input type="radio" name="job" value="plant"><span>발전소·플랜트</span></label>
+          <label><input type="radio" name="job" value="etc"><span>기타</span></label>
+        </div>
+        <p class="effect" id="eff-job"></p>
+      </fieldset></section>
+
+      <section class="q"><fieldset>
+        <legend><div class="lg"><span class="num">4</span><div><div class="qt">소음 사업장에서 몇 년이나 일하셨나요?</div><p class="help">여러 회사를 옮겨 다녔어도 소음 작업 기간을 모두 합산</p></div></div></legend>
+        <div class="chips">
+          <label><input type="radio" name="years" value="lt3"><span>3년 미만</span></label>
+          <label><input type="radio" name="years" value="y3"><span>3~10년</span></label>
+          <label><input type="radio" name="years" value="y10" checked><span>10~20년</span></label>
+          <label><input type="radio" name="years" value="y20"><span>20~30년</span></label>
+          <label><input type="radio" name="years" value="y30"><span>30년 이상</span></label>
+        </div>
+        <p class="effect" id="eff-years"></p>
+      </fieldset></section>
+
+      <section class="q"><fieldset>
+        <legend><div class="lg"><span class="num">5</span><div><div class="qt">작업장이 얼마나 시끄러웠나요?</div><p class="help">기준은 85dB — 1m 옆 사람과 말할 때 목소리를 크게 높여야 하는 정도</p></div></div></legend>
+        <div class="chips">
+          <label><input type="radio" name="noise" value="doc"><span>측정·검진 기록 있음 (85dB 이상)</span></label>
+          <label><input type="radio" name="noise" value="loud" checked><span>대화가 어려울 만큼 시끄러움</span></label>
+          <label><input type="radio" name="noise" value="mid"><span>시끄럽지만 대화는 가능</span></label>
+          <label><input type="radio" name="noise" value="unk"><span>잘 모름</span></label>
+        </div>
+        <p class="effect" id="eff-noise"></p>
+      </fieldset></section>
+
+      <section class="q"><fieldset>
+        <legend><div class="lg"><span class="num">6</span><div><div class="qt">귀 관련 다른 병력이 있나요?</div><p class="help">중이염·고막 손상, 머리 외상, 폭발음 사고, 돌발성 난청, 독한 약물 치료 등</p></div></div></legend>
+        <div class="chips">
+          <label><input type="radio" name="history" value="no" checked><span>없음</span></label>
+          <label><input type="radio" name="history" value="yes"><span>있음</span></label>
+          <label><input type="radio" name="history" value="unk"><span>모름</span></label>
+        </div>
+        <p class="effect" id="eff-history"></p>
+      </fieldset></section>
+
+      <section class="q"><fieldset>
+        <legend><div class="lg"><span class="num">7</span><span class="qt">귀울림(이명)이 있나요?</span></div></legend>
+        <div class="chips grid2">
+          <label><input type="radio" name="tinnitus" value="yes"><span>예, 자주 있음</span></label>
+          <label><input type="radio" name="tinnitus" value="no" checked><span>아니요 · 가끔</span></label>
+        </div>
+        <p class="effect" id="eff-tinnitus"></p>
+      </fieldset></section>
+
+      <section class="q"><fieldset>
+        <legend><div class="lg"><span class="num">8</span><div><div class="qt">병원에서 「감각신경성 난청」 진단을 받은 적 있나요?</div><p class="help">장해급여는 진단받은 날부터 5년 안에 청구해야 합니다</p></div></div></legend>
+        <div class="chips">
+          <label><input type="radio" name="dx" value="no" checked><span>아직 없음</span></label>
+          <label><input type="radio" name="dx" value="in5"><span>있음 · 5년 이내</span></label>
+          <label><input type="radio" name="dx" value="over5"><span>있음 · 5년 지남</span></label>
+        </div>
+        <p class="effect" id="eff-dx"></p>
+      </fieldset></section>
+    </main>
+
+    <aside class="result" id="result">
+      <div class="hero">
+        <div class="hero-label">예상 산재 승인 가능성</div>
+        <div class="big" aria-live="polite"><span class="approx">약</span><span class="num-big" id="r-p">—</span><span class="pct">%</span></div>
+        <span class="band" id="r-band"><i></i><span id="r-band-txt">—</span></span>
+        <p class="band-text" id="r-band-text"></p>
+        <div class="gauge"><div class="avg" id="g-avg" data-label="전국 평균"></div><div class="knob" id="g-knob"></div></div>
+        <div class="gauge-scale"><span>0</span><span>50</span><span>100</span></div>
+        <p class="narrative" id="r-narrative"></p>
+      </div>
+
+      <div class="card">
+        <div class="section-title">법에서 정한 4가지 요건</div>
+        <ul class="req" id="r-req"></ul>
+        <div class="divider"></div>
+        <div class="section-title">요인별 영향 · 전국 평균 대비</div>
+        <ul class="factors" id="r-factors"></ul>
+        <div class="divider"></div>
+        <div class="kv"><span class="muted">결정까지 걸리는 기간</span><b id="r-days"></b></div>
+        <p class="fine">참고용 추정치입니다. 실제 인정 여부는 청력검사 특별진찰(순음청력검사 3회 이상)과 근로복지공단 심의로 결정됩니다. 간이 청력 체크는 의료기기·진단이 아니며, 오차가 있을 수 있습니다.</p>
+        <div class="actions">
+          <button type="button" class="btn primary" id="btn-copy">내 결과 설명 복사</button>
+          <button type="button" class="btn" id="btn-reset">처음부터</button>
+        </div>
+      </div>
+
+      <div class="card pdy-cta">
+        <div class="cta-t">이 결과, 혼자 판단하지 마세요</div>
+        <p class="cta-d">같은 청력 수치라도 소음 노출 직업력·감별 진단·검사 시점에 따라 결론이 갈립니다. <b>노무법인 이산 이사·산재보상센터장 박도연 공인노무사</b>가 사건 경위와 검사지를 직접 보고 무료로 검토합니다.</p>
+        <a class="cta-call" href="tel:16705475">☎ 1670-5475 무료 상담</a>
+        <div class="cta-links">
+          <a href="hearing-loss-calculator.html">난청 장해등급 계산기(6분법)</a>
+          <a href="disability-calculator.html">장해보상금 계산기</a>
+          <a href="musculoskeletal-calculator.html">근골격계 승인율 계산기</a>
+          <a href="hearing-loss.html">소음성 난청 인정 기준</a>
+          <a href="qa-hearing-loss-retired.html">퇴직 후·고령 신청 Q&amp;A</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    <span class="who">노무법인 이산 산재보상센터</span> · 이사·센터장 박도연 공인노무사<br>
+    상담 ☎ <a href="tel:16705475" style="color:inherit;font-weight:700">1670-5475</a> · <a href="hearing-loss.html" style="color:inherit">소음성 난청 인정 기준</a> · <a href="index.html" style="color:inherit">가이드 전체</a><br>
+    통계 기준 2024~2025년 · 최종 업데이트 2026. 12. 17.
+    <span class="disc">본 프로그램은 참고용 자가 테스트이며 의료기기·의학적 진단이나 법적 효력이 없습니다. 실제 산재 승인 여부와 장해등급은 근로복지공단 심사 및 의학적 판정에 따라 달라집니다.</span>
+  </footer>
+</div>
+
+<div class="bar" id="bar">
+  <div>
+    <div class="bar-num"><em>약</em><span id="bar-p">—</span><em>%</em></div>
+    <div class="bar-sub" id="bar-sub"></div>
+  </div>
+  <a href="#result">결과 보기</a>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- ===================== 간이 청력 체크 오버레이 ===================== -->
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="간이 청력 체크">
+  <div class="ov-wrap">
+    <div class="ov-head"><span class="ov-title">간이 청력 체크</span><button type="button" class="x" id="ov-close">✕</button></div>
+
+    <div class="step-card" id="tv-prep">
+      <div class="big-ico">🎧</div>
+      <h3>검사 준비</h3>
+      <ul class="prep-list">
+        <li>유선 이어폰이나 헤드폰을 양쪽 귀에 착용하세요</li>
+        <li>기기 미디어 볼륨을 <b>최대(100%)</b>로 올리세요</li>
+        <li>조용한 방에서 진행하세요 (문 닫기, TV 끄기)</li>
+        <li>소리가 들리는 즉시 가운데 버튼을 누르면 됩니다</li>
+      </ul>
+      <div class="mode-pick">
+        <label><input type="radio" name="mode" value="full" checked><span><b>정밀 검사</b><small>주파수 7개 · 약 6~7분<br>소음성 노치까지 확인</small></span></label>
+        <label><input type="radio" name="mode" value="quick"><span><b>빠른 검사</b><small>주파수 4개 · 약 4분<br>6분법 평균만 확인</small></span></label>
+      </div>
+      <p>불편할 만큼 큰 소리가 나면 즉시 헤드폰을 벗으세요. 검사음은 최대 80dB 수준에서 짧게만 재생됩니다. 검사 중간중간 소리 없는 확인 구간이 섞여 있으니, 들릴 때만 눌러 주세요.</p>
+      <div class="noise-meter" id="noise-meter"><span>주변 소음</span><b id="noise-val">확인 전</b></div>
+      <div class="actions">
+        <button type="button" class="btn" id="btn-noise">주변 소음 확인</button>
+        <button type="button" class="btn primary" id="btn-lr">다음 · 좌우 확인</button>
+      </div>
+      <p class="fine">이 검사는 기기·이어폰에 따라 오차가 커서 참고용으로만 쓰세요. 정확한 청력은 병원 순음청력검사로 확인합니다.</p>
+    </div>
+
+    <div class="step-card hidden" id="tv-lr">
+      <div class="big-ico">👂</div>
+      <h3>어느 쪽에서 들리나요?</h3>
+      <p>삐— 소리를 재생합니다. 소리가 난 쪽을 눌러 주세요.</p>
+      <div class="actions"><button type="button" class="btn" id="btn-lr-play">소리 재생</button></div>
+      <div class="lr-row"><button type="button" class="btn" id="btn-lr-left">왼쪽</button><button type="button" class="btn" id="btn-lr-right">오른쪽</button></div>
+      <p class="fine" id="lr-msg"></p>
+    </div>
+
+    <div class="step-card hidden" id="tv-run">
+      <div class="t-stage">
+        <span class="t-ear" id="t-ear">오른쪽 귀</span>
+        <div class="t-freq" id="t-freq">1000 <small>Hz</small></div>
+        <div class="t-sub" id="t-sub"></div>
+        <button type="button" class="hearbtn" id="hearbtn">들려요</button>
+        <p class="t-hint" id="t-hint">삐— 소리가 들리는 순간 눌러 주세요</p>
+        <button type="button" class="btn skipbtn" id="btn-nohear">안 들려요</button>
+        <svg class="mini-ag" id="mini-ag" viewBox="0 0 340 170" aria-hidden="true"></svg>
+      </div>
+    </div>
+
+    <div class="step-card hidden" id="tv-done">
+      <h3>간이 체크 결과</h3>
+      <p id="done-lede"></p>
+      <div class="actions">
+        <button type="button" class="btn" id="btn-retest">다시 검사</button>
+        <button type="button" class="btn primary" id="btn-apply">결과 적용하기</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =====================================================================
+   내부 데이터 · 계산 모형 (화면에는 표시하지 않음)
+   ---------------------------------------------------------------------
+   [통계 출처]
+   기준 승인율 56.9%: 2024년 소음성난청 요양신청 결정 10,861건 중 승인 6,183건
+     (근로복지공단 자료, 김태선 의원실 제공 「연도별·질병별 산재 신청 현황 및
+      소요기간」, 금속노조 자료집 2025-07-23 수록. 2025년 1~6월은 6,118건 중
+      3,556건 = 58.1%)
+   처리기간: 소음성난청 2024년 평균 317.2일, 2025년 1~6월 377.5일 (같은 자료)
+     — 2026. 7. 근로복지공단이 청력검사 특진의료기관 83개소를 인증해 단축 전망
+     (고용노동부·근로복지공단 보도자료 2026-06-28). 소음성난청 신청은 2023년
+     17,182건 → 2024년 21,247건 → 2025년 28,652건으로 급증(같은 보도자료).
+     2026. 1.부터 소음성난청 전담 TF가 전국 운영 중(매일안전신문 2026-07 칼럼).
+   법정 요건(산재보험법 시행령 별표 3 제7호차목): ① 85dB(A) 이상 연속음에
+     3년 이상 노출 ② 한 귀의 청력손실 40dB 이상 ③ 감각신경성 난청으로
+     내이염·약물중독·돌발성·머리외상·유전성 등 다른 원인 제외, 고막·중이에
+     뚜렷한 손상 없음 ④ 기도·골도 차이가 크지 않고 청력장해가 저음역보다
+     고음역에서 클 것. 측정은 24시간 이상 소음작업 중단 후 ISO 보정 순음청력계로
+     500(a)·1,000(b)·2,000(c)·4,000(d)Hz 기도역치를 6분법[(a+2b+2c+d)/6]으로
+     판정, 48시간 이상 간격 3회 이상 검사 (찾기쉬운 생활법령정보).
+   장해등급(산재보험법 시행규칙 별표 5, 2021-02-01 개정, 국가법령정보센터 원문):
+     6분법 평균 청력손실치 기준(가장 좋은 역치 사용, 소수점 버림, 0~100 제한).
+     아래 GRADES 표는 별표 5의 순음 기준 항목만 옮긴 것이며, 최고 명료도
+     (어음명료도) 조건 항목은 간이 검사로 측정할 수 없어 제외했다 — 명료도
+     결과에 따라 실제 등급은 더 높아질 수 있다.
+   장해급여 청구권: 진단받은 날부터 5년 (소멸시효).
+   고령 신청 현황: 2024년 승인 중 70대 이상 49.0% (경총 보고서, 한국일보
+     2025-04-16 보도). 정부의 연령보정 기준 신설·신청기간 제한 시행령 개정
+     추진 보도(한국경제 2025-04-16)가 있었으나 2026-08 현재 통과 여부는
+     확인하지 못함(모른다).
+
+   [모형 — 요인 계수는 공표 통계가 아닌 전문가 설정값]
+   소음성 난청의 요인별(연령·업종·기간별) 승인율 공표 자료를 확보하지 못해
+   (모른다), 법정 요건 충족 여부를 중심으로 한 설정값 계수를 사용한다.
+   최종 = sigmoid(logit(56.9%) + Σ요인), FLOOR~CAP 제한.
+   간이 체크의 6분법 32~40dB는 「경계」로 완화 처리한다(병원 결과 입력에는
+   완화를 적용하지 않음).
+   ===================================================================== */
+const MODEL = (function(){
+  const BASE = 56.9;
+  const CAP = 90, FLOOR = 5;
+  const DAYS = { main:'약 1년', sub:'2025년 상반기 평균 378일 · 2026. 7.부터 검사기관 확대로 단축 전망' };
+  const TIERS = [
+    { min:70, grade:'A', name:'승인 가능성 높음', action:'표준 배정. 근무이력·작업환경측정 자료 확보 후 신속 접수.' },
+    { min:55, grade:'B', name:'보통', action:'표준 배정. 소음 노출 입증자료(측정기록·동료 진술) 보강 계획 포함.' },
+    { min:40, grade:'C', name:'낮은 편', action:'경력 노무사 배정. 특진 검사 결과와 감별진단 가능성을 수임 전 검토.' },
+    { min:0,  grade:'D', name:'낮음', action:'수임 전 선임 검토. 요건 미충족 항목의 해소 가능성을 먼저 판단.' }
+  ];
+  // 요인 계수(로그오즈) — 전부 전문가 설정값. 필요 시 조정.
+  const B = {
+    age:    { lt50:0, a50:0, a60:0, a70:-0.05, a80:-0.15 },
+    job:    { ship:0.3, metal:0.3, press:0.3, mine:0.3, const:0.15, textile:0.15, plant:0.15, mach:0.05, etc:-0.3 },
+    years:  { lt3:-1.3, y3:-0.25, y10:0, y20:0.2, y30:0.3 },
+    noise:  { doc:0.5, loud:0.15, mid:-0.5, unk:-0.15 },
+    history:{ no:0.1, yes:-0.9, unk:-0.1 },
+    hearing:{ unk:-0.2, lt40:-1.6, border:-0.7, h40:0.1, h50:0.25, h60:0.3 },
+    pattern:{ unk:0, high:0.25, low:-0.7 },
+    tinnitus:{ yes:0.05, no:0 },
+    dx:     { no:0, in5:0.05, over5:-0.4 }
+  };
+  const LABEL = {
+    age:{lt50:'50세 미만',a50:'50대',a60:'60대',a70:'70대',a80:'80세 이상'},
+    job:{ship:'조선소·선박',metal:'제철·금속·주조',press:'프레스·단조·판금',mine:'광산·채석·터널',const:'건설·중장비',textile:'섬유·방직',mach:'기계·자동차·목재',plant:'발전소·플랜트',etc:'기타'},
+    years:{lt3:'3년 미만',y3:'3~10년',y10:'10~20년',y20:'20~30년',y30:'30년 이상'},
+    noise:{doc:'측정·검진 기록 있음',loud:'대화가 어려울 만큼',mid:'대화는 가능',unk:'잘 모름'},
+    history:{no:'없음',yes:'있음',unk:'모름'},
+    hearing:{unk:'확인 전',lt40:'40dB 미만',border:'40dB 경계(간이)',h40:'40~50dB',h50:'50~60dB',h60:'60dB 이상'},
+    pattern:{unk:'유형 미확인',high:'고음역이 더 나쁨',low:'저음역이 더 나쁨'},
+    tinnitus:{yes:'이명 있음',no:'이명 없음·가끔'},
+    dx:{no:'미진단',in5:'진단 5년 이내',over5:'진단 후 5년 경과'}
+  };
+  const FACTOR_NAME = { age:'연령', job:'소음 작업', years:'노출 기간', noise:'소음 수준', history:'귀 병력', hearing:'청력 수준', pattern:'청력 유형', tinnitus:'이명', dx:'진단 시점' };
+
+  // 시행규칙 별표 5 「청력의 장해」 순음 기준(어음명료도 조건 항목 제외).
+  // fn(w, b): w = 나쁜 귀, b = 좋은 귀의 6분법 평균(정수).
+  const GRADES = [
+    { g:'4급 3호',  d:'두 귀 모두 90dB 이상',              fn:(w,b)=> b>=90 },
+    { g:'6급 3호',  d:'두 귀 모두 80dB 이상',              fn:(w,b)=> b>=80 },
+    { g:'6급 4호',  d:'한 귀 90dB 이상 + 다른 귀 70dB 이상', fn:(w,b)=> w>=90 && b>=70 },
+    { g:'7급 2호',  d:'두 귀 모두 70dB 이상',              fn:(w,b)=> b>=70 },
+    { g:'7급 3호',  d:'한 귀 90dB 이상 + 다른 귀 60dB 이상', fn:(w,b)=> w>=90 && b>=60 },
+    { g:'9급 7호',  d:'두 귀 모두 60dB 이상',              fn:(w,b)=> b>=60 },
+    { g:'9급 8호',  d:'한 귀 80dB 이상 + 다른 귀 50dB 이상', fn:(w,b)=> w>=80 && b>=50 },
+    { g:'9급 9호',  d:'한 귀 90dB 이상',                   fn:(w,b)=> w>=90 },
+    { g:'10급 6호', d:'한 귀 80dB 이상',                   fn:(w,b)=> w>=80 },
+    { g:'10급 7호', d:'두 귀 모두 50dB 이상',              fn:(w,b)=> b>=50 },
+    { g:'11급 4호', d:'한 귀 70dB 이상',                   fn:(w,b)=> w>=70 },
+    { g:'11급 5호', d:'두 귀 모두 40dB 이상',              fn:(w,b)=> b>=40 },
+    { g:'14급 1호', d:'한 귀 40dB 이상',                   fn:(w,b)=> w>=40 }
+  ];
+  function gradeOf(R6, L6){
+    const clamp = v => Math.max(0, Math.min(100, Math.floor(v)));
+    const r = clamp(R6), l = clamp(L6);
+    const w = Math.max(r, l), b = Math.min(r, l);
+    for (const it of GRADES) if (it.fn(w, b)) return it;
+    return null;
+  }
+  // 일반 의학 분류(산재 기준 아님) — 결과 설명용 라벨
+  function severity(db){
+    if (db < 20) return '정상 범위';
+    if (db < 40) return '경도 난청';
+    if (db < 55) return '중등도 난청';
+    if (db < 70) return '중등고도 난청';
+    if (db < 90) return '고도 난청';
+    return '심도 난청';
+  }
+
+  const logit = p => Math.log(p/(100-p));
+  const sigmoid = z => 100/(1+Math.exp(-z));
+
+  // hear = { source:null|'test'|'hospital', R6, L6, worse, pattern, borderline }
+  function hearKeyOf(hear){
+    if (!hear || !hear.source) return 'unk';
+    const w = hear.worse;
+    if (w >= 60) return 'h60';
+    if (w >= 50) return 'h50';
+    if (w >= 40) return 'h40';
+    if (w >= 32 && hear.source === 'test') return 'border';
+    return 'lt40';
+  }
+  function compute(s){
+    const out = { contribs:{} };
+    const hearKey = hearKeyOf(s.hear);
+    out.hearKey = hearKey;
+    out.borderline = hearKey === 'border';
+    const pattern = s.hear && s.hear.source ? s.hear.pattern : 'unk';
+    const vals = { age:s.age, job:s.job, years:s.years, noise:s.noise, history:s.history, hearing:hearKey, pattern:pattern, tinnitus:s.tinnitus, dx:s.dx };
+    let z = logit(BASE);
+    for (const f in vals) {
+      const b = B[f][vals[f]] || 0;
+      out.contribs[f] = { key:f, label:FACTOR_NAME[f], value:LABEL[f][vals[f]], b };
+      z += b;
+    }
+    out.z = z;
+    out.p = Math.min(CAP, Math.max(FLOOR, sigmoid(z)));
+    out.days = DAYS;
+    out.tier = TIERS.find(t => out.p >= t.min);
+    const noiseOk = (s.years !== 'lt3') && (s.noise === 'doc' || s.noise === 'loud') ? 'ok' : (s.years === 'lt3' || s.noise === 'mid') ? 'no' : 'uk';
+    const hearOk = (hearKey === 'h40' || hearKey === 'h50' || hearKey === 'h60') ? 'ok' : (hearKey === 'lt40') ? 'no' : 'uk';
+    const causeOk = s.history === 'no' ? 'ok' : s.history === 'yes' ? 'no' : 'uk';
+    const patOk = pattern === 'high' ? 'ok' : pattern === 'low' ? 'no' : 'uk';
+    out.reqs = [
+      { st:noiseOk, title:'85dB 이상 소음에 3년 이상 노출', note: s.years === 'lt3' ? '합산 3년이 안 되면 원칙적으로 어렵습니다. 다른 사업장 경력까지 더해 보세요.' : (s.noise === 'doc' ? '측정·검진 기록은 가장 강력한 증거입니다.' : s.noise === 'loud' ? '작업환경측정 기록으로 뒷받침하면 좋습니다.' : s.noise === 'mid' ? '85dB에 못 미칠 수 있어 소음 입증이 관건입니다.' : '소음 수준 확인이 필요합니다.') },
+      { st:hearOk, title:'한 귀의 청력손실 40dB 이상 (6분법)', note: hearKey === 'unk' ? '위의 간이 체크나 병원 검사로 확인해 보세요.' : out.borderline ? '간이 체크로는 경계 수준입니다. 병원 검사에서 40dB를 넘을 수 있습니다.' : hearKey === 'lt40' ? '현재로서는 기준에 못 미칩니다. 정식 검사로 재확인해 보세요.' : '기준을 충족하는 수준입니다. 정식 검사(3회)로 확정합니다.' },
+      { st:causeOk, title:'다른 원인이 없는 감각신경성 난청', note: s.history === 'yes' ? '중이염·외상 등 병력이 있으면 감별 진단으로 소음성 기여를 따로 소명해야 합니다.' : s.history === 'no' ? '고막·중이 손상이 없어야 하며, 이비인후과에서 확인합니다.' : '이비인후과 진찰로 확인이 필요합니다.' },
+      { st:patOk, title:'높은 소리 쪽 청력이 더 나쁠 것', note: pattern === 'high' ? '소음성 난청의 전형적인 모양입니다.' : pattern === 'low' ? '저음역이 더 나쁘면 다른 원인 가능성이 검토됩니다.' : '검사 그래프로 확인합니다.' }
+    ];
+    return out;
+  }
+  function marginal(out, key){
+    const c = out.contribs[key];
+    if (!c) return null;
+    const dz = out.z - logit(BASE);
+    const slope = Math.abs(dz) > 0.02 ? (out.p - BASE) / dz : BASE * (100 - BASE) / 100;
+    return c.b * slope;
+  }
+  return { BASE, compute, marginal, gradeOf, severity, LABEL };
+})();
+
+/* =====================================================================
+   간이 순음청력검사 엔진 v2
+   ---------------------------------------------------------------------
+   - 수정 Hughson-Westlake: 들리면 10dB 내리고, 안 들리면 5dB 올림.
+     상승 구간에서 같은 레벨 2회 반응 시 역치 확정. 범위 0~80dB(초과 시 85 기록).
+   - 정밀 모드: 귀당 500·1k·2k·3k·4k·6k·8k + 1k 재검(신뢰도). 6분법은
+     500/1k/2k/4k만 사용하고, 1k는 두 측정 중 좋은 값(법령의 「가장 좋은 역치」
+     취지). 3k·6k·8k는 소음성 노치(3~6k가 1~2k보다 10dB 이상 나쁘고 8k에서
+     10dB 이상 회복) 판정용.
+   - 빠른 모드: 500·1k·2k·4k + 1k 재검.
+   - 무음 확인(catch): 약 15% 확률(귀당 최대 2회)로 소리 없는 구간을 삽입해
+     허위 반응을 셉니다. 신뢰도 = 1k 재검 차이 + 허위 반응 수로 판정.
+   - 보정: 풀스케일 사인파(게인 1.0)가 몇 dB HL인지 기기·헤드폰마다 다르며
+     확인된 값이 없다(모른다). 기본 가정 100dB HL + 정상 청력 직원의 생물학적
+     보정(보정 코드). 미보정 시 ±15dB 이상 오차 가능 — 항상 참고용.
+   ===================================================================== */
+const FREQS_SORTED = [500, 1000, 2000, 3000, 4000, 6000, 8000];
+const SIX_FREQS = [500, 1000, 2000, 4000];
+const SEQ = {
+  full:  [1000, 2000, 3000, 4000, 6000, 8000, 500, 'retest1k'],
+  quick: [1000, 2000, 4000, 500, 'retest1k']
+};
+const CAL = { fs: { 500:100, 1000:100, 2000:100, 3000:100, 4000:100, 6000:100, 8000:100 } };
+
+function Staircase(start){
+  return {
+    level: start || 40, dir:null, resp:{}, presented:0, done:false, threshold:null,
+    step(heard){
+      this.presented++;
+      if (this.presented > 30) { this.done = true; this.threshold = this.level; return; }
+      if (heard) {
+        if (this.dir === 'up' || this.level === 0) {
+          this.resp[this.level] = (this.resp[this.level] || 0) + 1;
+          if (this.resp[this.level] >= 2) { this.done = true; this.threshold = this.level; return; }
+        }
+        this.dir = 'down';
+        this.level = Math.max(0, this.level - 10);
+      } else {
+        this.dir = 'up';
+        this.level = this.level + 5;
+        if (this.level > 80) { this.done = true; this.threshold = 85; }
+      }
+    }
+  };
+}
+function sixAvg(t){ return (t[500] + 2*t[1000] + 2*t[2000] + t[4000]) / 6; }
+
+const HEAR = (function(){
+  let ctx = null;
+  function ensure(){
+    if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+    if (ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+  function tone(freq, dbHL, ear, dur){
+    const c = ensure();
+    const t = c.currentTime + 0.05;
+    const amp = Math.min(1, Math.pow(10, (dbHL - CAL.fs[freq]) / 20));
+    const osc = c.createOscillator(); osc.type = 'sine'; osc.frequency.value = freq;
+    const g = c.createGain();
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(amp, t + 0.04);
+    g.gain.setValueAtTime(amp, t + dur - 0.05);
+    g.gain.linearRampToValueAtTime(0, t + dur);
+    const merger = c.createChannelMerger(2);
+    osc.connect(g);
+    g.connect(merger, 0, ear === 'L' ? 0 : 1);
+    merger.connect(c.destination);
+    osc.start(t); osc.stop(t + dur + 0.05);
+    return dur;
+  }
+  async function noiseLevel(sec){
+    const stream = await navigator.mediaDevices.getUserMedia({ audio:true });
+    const c = ensure();
+    const src = c.createMediaStreamSource(stream);
+    const an = c.createAnalyser(); an.fftSize = 2048;
+    src.connect(an);
+    const buf = new Float32Array(an.fftSize);
+    let peakRms = 0;
+    const t0 = performance.now();
+    await new Promise(res => {
+      (function loop(){
+        an.getFloatTimeDomainData(buf);
+        let s = 0; for (let i = 0; i < buf.length; i++) s += buf[i]*buf[i];
+        const rms = Math.sqrt(s / buf.length);
+        if (rms > peakRms) peakRms = rms;
+        if (performance.now() - t0 < sec*1000) requestAnimationFrame(loop); else res();
+      })();
+    });
+    stream.getTracks().forEach(tr => tr.stop());
+    return 20 * Math.log10(Math.max(peakRms, 1e-6));
+  }
+  return { ensure, tone, noiseLevel };
+})();
+
+/* ===================== UI ===================== */
+(function init(){
+  const $ = id => document.getElementById(id);
+  const form = $('form');
+  const FIELDS = ['age','job','years','noise','history','tinnitus','dx'];
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 청력 상태 — 검사 또는 병원 결과 입력으로 채워짐
+  let hear = { source:null, R6:null, L6:null, worse:null, worseEar:null, pattern:'unk',
+               thr:null, thrRetest:null, notch:null, reliability:null, mode:null };
+
+  function state(){
+    const s = {};
+    for (const n of FIELDS) { const el = form.querySelector('input[name="'+n+'"]:checked'); s[n] = el ? el.value : null; }
+    s.hear = hear;
+    return s;
+  }
+  const fmtPP = d => (d > 0 ? '+' : d < 0 ? '−' : '') + Math.abs(Math.round(d)) + '%p';
+  const cls = d => Math.round(d) > 0 ? 'up' : Math.round(d) < 0 ? 'down' : 'zero';
+  const arrow = d => Math.round(d) > 0 ? '▲' : Math.round(d) < 0 ? '▼' : '·';
+  const fmtDb = v => v >= 84 ? '80+' : String(Math.round(v));
+  $('g-avg').style.left = MODEL.BASE + '%';
+
+  function bandOf(r){
+    if (r.p >= 70) return { cls:'', text:'높은 편', desc:'전국 평균보다 뚜렷이 높은 수준입니다.' };
+    if (r.p >= 55) return { cls:'mid', text:'보통', desc:'전국 평균과 비슷한 수준입니다.' };
+    if (r.p >= 40) return { cls:'low', text:'낮은 편', desc:'전국 평균보다 낮습니다. 요건 입증 준비가 중요합니다.' };
+    return { cls:'low', text:'낮음', desc:'전국 평균보다 상당히 낮습니다. 신청 전 전문가 검토가 필요합니다.' };
+  }
+  const EFFECT_WHY = {
+    age:{ up:'', down:'노인성 난청과의 구별이 쟁점이 될 수 있는 연령대', zero:'고령이어도 요건을 충족하면 인정됩니다 (2024년 승인의 절반이 70대 이상)' },
+    job:{ up:'소음 노출이 널리 알려진 대표 업종', down:'소음 노출 입증이 상대적으로 더 필요한 업종', zero:'소음 노출 입증 자료가 관건입니다' },
+    years:{ up:'노출 기간이 길수록 관련성이 뚜렷합니다', down:'법정 기준(3년)에 가깝거나 못 미칩니다', zero:'기준(3년)을 충족하는 기간입니다' },
+    noise:{ up:'85dB 기준을 뒷받침하는 답변', down:'85dB 기준 충족이 불확실합니다', zero:'' },
+    history:{ up:'다른 원인 배제에 유리합니다', down:'다른 원인 감별이 쟁점이 됩니다', zero:'이비인후과 확인이 필요합니다' },
+    tinnitus:{ up:'소음성 난청에 흔히 동반됩니다', down:'', zero:'참고 사항입니다' },
+    dx:{ up:'', down:'장해급여 청구 시효(진단일부터 5년)가 지났을 수 있습니다', zero:'진단 후 5년 안에 청구해야 합니다' }
+  };
+  function effectLine(key, r){
+    const el = $('eff-'+key);
+    if (!el) return;
+    const d = MODEL.marginal(r, key);
+    const c = cls(d);
+    el.innerHTML = '<span class="tag '+c+'">'+arrow(d)+' '+fmtPP(d)+'</span><span class="why">'+(EFFECT_WHY[key][c] || '')+'</span>';
+  }
+
+  function narrative(s, r){
+    const items = Object.values(r.contribs).map(c => ({ ...c, d: MODEL.marginal(r, c.key) })).filter(c => Math.abs(Math.round(c.d)) >= 1);
+    const ups = items.filter(c => c.d > 0).sort((a,b) => b.d - a.d).slice(0,2);
+    const downs = items.filter(c => c.d < 0).sort((a,b) => a.d - b.d).slice(0,2);
+    let t = '이 경우 ';
+    if (ups.length) t += ups.map(c => c.value + '(' + fmtPP(c.d) + ')').join('과 ') + '이(가) 유리하고';
+    if (ups.length && downs.length) t += ', ';
+    if (downs.length) t += downs.map(c => c.value + '(' + fmtPP(c.d) + ')').join('과 ') + '이(가) 불리해';
+    if (!ups.length && !downs.length) t += '뚜렷한 유·불리 요인이 없어';
+    t += ' 전국 평균 ' + MODEL.BASE.toFixed(0) + '%보다 ' + (r.p >= MODEL.BASE ? '높은 ' : '낮은 ') + '약 ' + Math.round(r.p) + '%로 예상됩니다.';
+    return t;
+  }
+
+  let shown = null;
+  function animateNumber(target){
+    const el = $('r-p');
+    if (reduceMotion || shown === null) { el.textContent = target; shown = target; return; }
+    const from = shown, t0 = performance.now(), dur = 420;
+    (function stepA(now){
+      const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = Math.round(from + (target - from) * e);
+      if (k < 1) requestAnimationFrame(stepA); else shown = target;
+    })(t0);
+  }
+
+  /* ---------- 청력 결과 카드 ---------- */
+  function drawAudiogram(svgId, thr, freqs, opts){
+    const svg = $(svgId);
+    const W = 520, H = 300, x0 = 56, x1 = 496, y0 = 30, y1 = 262;
+    const n = freqs.length;
+    const xs = f => x0 + (x1 - x0) * freqs.indexOf(f) / (n - 1);
+    const ys = db => y0 + (y1 - y0) * Math.min(db, 85) / 85;
+    let h = '';
+    if (opts && opts.band6) {
+      // 6분법 주파수 구간 연하게 표시
+      const b0 = xs(500), b1 = xs(4000);
+      h += '<rect class="band6" x="'+b0+'" y="'+y0+'" width="'+(b1-b0)+'" height="'+(y1-y0)+'"/>';
+    }
+    for (let db = 0; db <= 80; db += 20) h += '<line class="grid" x1="'+x0+'" y1="'+ys(db)+'" x2="'+x1+'" y2="'+ys(db)+'"/><text x="'+(x0-8)+'" y="'+(ys(db)+4)+'" text-anchor="end">'+db+'</text>';
+    for (const f of freqs) h += '<line class="grid" x1="'+xs(f)+'" y1="'+y0+'" x2="'+xs(f)+'" y2="'+y1+'"/><text x="'+xs(f)+'" y="'+(y1+20)+'" text-anchor="middle">'+(f >= 1000 ? (f/1000)+'k' : f)+'</text>';
+    h += '<line class="lim" x1="'+x0+'" y1="'+ys(40)+'" x2="'+x1+'" y2="'+ys(40)+'"/>';
+    for (const ear of ['R','L']) {
+      const t = thr[ear];
+      const have = freqs.filter(f => t[f] != null);
+      const pts = have.map(f => xs(f) + ',' + ys(t[f]));
+      if (pts.length > 1) h += '<polyline class="ln-'+ear+'" points="'+pts.join(' ')+'"/>';
+      for (const f of have) {
+        const cx = xs(f), cy = ys(t[f]);
+        if (ear === 'R') h += '<circle class="pt-R" cx="'+cx+'" cy="'+cy+'" r="6"/>';
+        else h += '<g class="pt-L"><line x1="'+(cx-5)+'" y1="'+(cy-5)+'" x2="'+(cx+5)+'" y2="'+(cy+5)+'"/><line x1="'+(cx-5)+'" y1="'+(cy+5)+'" x2="'+(cx+5)+'" y2="'+(cy-5)+'"/></g>';
+        if (t[f] >= 85) h += '<text x="'+cx+'" y="'+(cy+16)+'" text-anchor="middle" style="font-size:10px">80+</text>';
+      }
+    }
+    svg.innerHTML = h;
+  }
+
+  function renderHearCard(){
+    const card = $('hear-card');
+    if (!hear.source) { card.classList.add('hidden'); return; }
+    card.classList.remove('hidden');
+    $('hc-src').textContent = hear.source === 'test' ? '간이 체크 · 참고용' : '병원 검사 결과';
+    $('hc-src').className = 'badge ' + (hear.source === 'test' ? 'warn' : 'info');
+    const g = hear.grade;
+    let h = '';
+    if (hear.source === 'test') {
+      const freqs = hear.mode === 'full' ? FREQS_SORTED : SIX_FREQS;
+      h += '<svg class="audiogram" id="hc-ag" viewBox="0 0 520 300" role="img" aria-label="주파수별 청력 역치 그래프"></svg>';
+      h += '<div class="ag-legend"><span class="R">○ 오른쪽</span><span class="L">✕ 왼쪽</span><span>- - 40dB 기준선</span><span style="color:var(--jade)">■ 6분법 구간</span></div>';
+      // 주파수별 표
+      h += '<table class="thr-table"><tr><th>Hz</th>' + freqs.map(f => '<th class="'+(SIX_FREQS.includes(f)?'core':'')+'">'+(f>=1000?(f/1000)+'k':f)+'</th>').join('') + '</tr>';
+      for (const ear of ['R','L']) {
+        h += '<tr><td>'+(ear==='R'?'오른쪽':'왼쪽')+'</td>' + freqs.map(f => '<td class="'+(SIX_FREQS.includes(f)?'core':'')+'">'+fmtDb(hear.thr[ear][f])+'</td>').join('') + '</tr>';
+      }
+      h += '</table>';
+    }
+    h += '<div class="res-grid">'
+      + '<div class="res-box"><small>오른쪽 6분법 평균</small><b>'+fmtDb(hear.R6)+'</b><span class="u">dB</span><span class="sub">'+MODEL.severity(hear.R6)+'</span></div>'
+      + '<div class="res-box"><small>왼쪽 6분법 평균</small><b>'+fmtDb(hear.L6)+'</b><span class="u">dB</span><span class="sub">'+MODEL.severity(hear.L6)+'</span></div>'
+      + '</div>';
+    // 배지: 40dB 기준 / 노치 / 신뢰도
+    let badges = '';
+    if (hear.worse >= 40) badges += '<span class="badge ok">✓ 40dB 기준 충족 수준</span>';
+    else if (hear.worse >= 32 && hear.source === 'test') badges += '<span class="badge warn">△ 40dB 경계 — 병원 검사 필요</span>';
+    else badges += '<span class="badge bad">✕ 40dB 기준 미달 수준</span>';
+    if (hear.pattern === 'high') badges += '<span class="badge ok">✓ 고음역이 더 나쁨 (소음성 유형)</span>';
+    else if (hear.pattern === 'low') badges += '<span class="badge bad">✕ 저음역이 더 나쁨</span>';
+    if (hear.notch === true) badges += '<span class="badge ok">✓ 소음성 노치(4kHz 부근 급락) 관찰</span>';
+    if (hear.reliability) {
+      const rl = hear.reliability;
+      badges += '<span class="badge '+(rl.level==='good'?'ok':rl.level==='mid'?'warn':'bad')+'">신뢰도 '+(rl.level==='good'?'좋음':rl.level==='mid'?'보통':'낮음 — 재검 권장')+'</span>';
+    }
+    h += '<div class="hc-badges">' + badges + '</div>';
+    if (g) {
+      h += '<div class="grade-box"><div class="grade-num">'+g.g+'<small>장해등급 추정</small></div><div class="grade-desc"><b>'+g.d+'</b>에 해당하는 수준입니다. 정식 등급은 특진 검사 3회와 어음명료도 검사까지 반영해 판정하며, 명료도 결과에 따라 더 높은 등급이 될 수도 있습니다.</div></div>';
+    } else if (hear.worse < 40) {
+      h += '<div class="grade-box"><div class="grade-num">—<small>장해등급 추정</small></div><div class="grade-desc">현재 수치로는 장해등급 기준(한 귀 40dB)에 못 미칩니다. 간이 체크는 오차가 있으니 병원 검사로 확인해 보세요.</div></div>';
+    }
+    h += '<p class="hc-fine">' + (hear.source === 'test'
+      ? '간이 체크는 참고용 자가 테스트입니다. 산재 판정은 24시간 이상 소음 중단 후 병원에서 순음청력검사를 3회 이상 받아 확정합니다.'
+      : '입력하신 병원 검사 수치를 기준으로 계산했습니다.') + '</p>';
+    $('hc-body').innerHTML = h;
+    if (hear.source === 'test') drawAudiogram('hc-ag', hear.thr, hear.mode === 'full' ? FREQS_SORTED : SIX_FREQS, { band6: hear.mode === 'full' });
+  }
+
+  function render(){
+    const s = state();
+    const r = MODEL.compute(s);
+    const pInt = Math.round(r.p);
+    animateNumber(pInt); $('bar-p').textContent = pInt;
+    const band = bandOf(r);
+    $('r-band-txt').textContent = band.text; $('r-band').className = 'band ' + band.cls;
+    $('r-band-text').textContent = band.desc;
+    $('bar-sub').textContent = band.text + ' · ' + band.desc;
+    $('g-knob').style.left = r.p + '%';
+    $('r-narrative').textContent = narrative(s, r);
+
+    for (const f of FIELDS) effectLine(f, r);
+    const dHear = MODEL.marginal(r, 'hearing') + MODEL.marginal(r, 'pattern');
+    const ch = cls(dHear);
+    $('eff-hearing').innerHTML = '<span class="tag '+ch+'">'+arrow(dHear)+' '+fmtPP(dHear)+'</span><span class="why">청력 수준·유형이 결과에 반영된 정도'+(r.borderline ? ' · 경계값은 완화해 반영' : '')+'</span>';
+
+    renderHearCard();
+
+    $('r-req').innerHTML = r.reqs.map(q =>
+      '<li><span class="st '+q.st+'">'+(q.st === 'ok' ? '✓' : q.st === 'no' ? '✕' : '?')+'</span><div><b>'+q.title+'</b><span>'+q.note+'</span></div></li>'
+    ).join('');
+    const rows = Object.values(r.contribs).map(c => ({ ...c, d: MODEL.marginal(r, c.key) })).sort((a,b) => Math.abs(b.d) - Math.abs(a.d));
+    $('r-factors').innerHTML = rows.map(c => {
+      const w = Math.min(100, Math.abs(c.d) / 20 * 100) / 2;
+      const k = cls(c.d);
+      return '<li><div class="fl"><b>'+c.label+'</b><span>'+c.value+'</span></div>'
+        + '<div class="barwrap">'+(k !== 'zero' ? '<div class="barfill '+k+'" style="width:'+w+'%"></div>' : '')+'</div>'
+        + '<div class="fx '+k+'">'+fmtPP(c.d)+'</div></li>';
+    }).join('');
+    $('r-days').innerHTML = r.days.main + ' <span class="muted">· ' + r.days.sub + '</span>';
+  }
+
+  /* ---------- 복사 ---------- */
+  function summaryText(){
+    const s = state(); const r = MODEL.compute(s); const L = MODEL.LABEL;
+    const eff = k => fmtPP(MODEL.marginal(r, k));
+    const lines = [
+      '[산재 소음성 난청 승인 가능성] 약 ' + Math.round(r.p) + '% (' + bandOf(r).text + ')',
+      narrative(s, r),
+      '요건 체크: ' + r.reqs.map(q => (q.st === 'ok' ? '충족' : q.st === 'no' ? '미충족' : '확인 필요') + '(' + q.title.split(' (')[0] + ')').join(' / ')
+    ];
+    if (hear.source) {
+      lines.push('- 청력: 오른쪽 ' + fmtDb(hear.R6) + 'dB · 왼쪽 ' + fmtDb(hear.L6) + 'dB (6분법, ' + (hear.source === 'test' ? '간이 체크 참고용' : '병원 검사') + ')'
+        + (hear.grade ? ' · 장해등급 추정 ' + hear.grade.g : '')
+        + (hear.reliability ? ' · 신뢰도 ' + (hear.reliability.level === 'good' ? '좋음' : hear.reliability.level === 'mid' ? '보통' : '낮음') : ''));
+    } else lines.push('- 청력: 확인 전 (간이 체크 또는 병원 검사 필요)');
+    lines.push('- 연령: ' + L.age[s.age] + ' ' + eff('age'));
+    lines.push('- 소음 작업: ' + L.job[s.job] + ' ' + eff('job'));
+    lines.push('- 노출 기간: ' + L.years[s.years] + ' ' + eff('years'));
+    lines.push('- 소음 수준: ' + L.noise[s.noise] + ' ' + eff('noise'));
+    lines.push('- 귀 병력: ' + L.history[s.history] + ' ' + eff('history'));
+    lines.push('- 이명: ' + L.tinnitus[s.tinnitus] + ' / 진단: ' + L.dx[s.dx] + ' ' + eff('dx'));
+    lines.push('결정까지: ' + r.days.main + ' (' + r.days.sub + ')');
+    lines.push('참고용 추정치 · 간이 청력 체크는 진단이 아님 · 노무법인 이산 산재보상센터');
+    return lines.join('\n');
+  }
+  function toast(m){ const t = $('toast'); t.textContent = m; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1900); }
+  async function copy(text, ok){
+    try { await navigator.clipboard.writeText(text); toast(ok); }
+    catch (e) {
+      const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast(ok); } catch (e2) { toast('복사할 수 없는 환경입니다'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  /* ---------- 병원 결과 수동 입력 ---------- */
+  $('btn-manual').addEventListener('click', () => { $('manual-box').classList.toggle('hidden'); });
+  $('btn-mn-cancel').addEventListener('click', () => $('manual-box').classList.add('hidden'));
+  $('btn-mn-apply').addEventListener('click', () => {
+    const R = parseFloat($('mn-R').value), L = parseFloat($('mn-L').value);
+    if (!isFinite(R) || !isFinite(L) || R < 0 || R > 100 || L < 0 || L > 100) { toast('0~100 사이 숫자로 입력해 주세요'); return; }
+    const pat = form.querySelector('input[name="mn-pattern"]:checked').value;
+    hear = { source:'hospital', R6:R, L6:L, worse:Math.max(R, L), worseEar: R >= L ? 'R' : 'L', pattern:pat,
+             thr:null, thrRetest:null, notch:null, reliability:null, mode:null,
+             grade: MODEL.gradeOf(R, L) };
+    $('manual-box').classList.add('hidden');
+    render(); toast('병원 검사 결과를 반영했습니다');
+  });
+
+  /* ---------- 간이 청력 체크 ---------- */
+  const ov = $('ov');
+  const views = ['tv-prep','tv-lr','tv-run','tv-done'];
+  function show(view){ views.forEach(v => $(v).classList.toggle('hidden', v !== view)); }
+  let flipLR = false;
+  const earCh = e => flipLR ? (e === 'L' ? 'R' : 'L') : e;
+  let run = null, waitTimer = null, toneTimer = null, windowOpen = false, catchOpen = false, calMode = false;
+
+  $('btn-test').addEventListener('click', () => { ov.classList.add('open'); show('tv-prep'); });
+  $('ov-close').addEventListener('click', closeOv);
+  function closeOv(){
+    ov.classList.remove('open');
+    clearTimeout(waitTimer); clearTimeout(toneTimer);
+    windowOpen = false; catchOpen = false; calMode = false; run = null;
+    $('hearbtn').classList.remove('playing');
+  }
+
+  $('btn-noise').addEventListener('click', async () => {
+    $('noise-val').textContent = '측정 중…';
+    try {
+      const db = await HEAR.noiseLevel(2.5);
+      $('noise-val').textContent = db > -45 ? '시끄러움 — 더 조용한 곳에서 하세요' : db > -60 ? '보통 — 가능하면 더 조용하게' : '조용함 — 좋습니다';
+    } catch (e) { $('noise-val').textContent = '마이크 사용 불가 — 건너뛰어도 됩니다'; }
+  });
+
+  let lrSide = 'R';
+  $('btn-lr').addEventListener('click', () => { show('tv-lr'); $('lr-msg').textContent = ''; });
+  $('btn-lr-play').addEventListener('click', () => { lrSide = Math.random() < 0.5 ? 'L' : 'R'; HEAR.tone(1000, 60, lrSide, 1.0); });
+  function lrAnswer(side){
+    if (side === lrSide) { $('lr-msg').textContent = '좋습니다. 검사를 시작합니다.'; setTimeout(startRun, 500); }
+    else { flipLR = !flipLR; $('lr-msg').textContent = '헤드폰 좌우가 반대인 것 같아 자동으로 맞췄습니다. 한 번 더 확인해 주세요.'; }
+  }
+  $('btn-lr-left').addEventListener('click', () => lrAnswer('L'));
+  $('btn-lr-right').addEventListener('click', () => lrAnswer('R'));
+
+  function curMode(){ const el = document.querySelector('input[name="mode"]:checked'); return el ? el.value : 'full'; }
+  function startRun(){
+    const mode = calMode ? 'quick' : curMode();
+    run = {
+      mode,
+      seq: calMode ? [1000, 2000, 4000, 500] : SEQ[mode],
+      ears: calMode ? ['R'] : ['R','L'],
+      earIdx: 0, itemIdx: 0,
+      stair: Staircase(calMode ? 30 : 40),
+      thr: { R:{}, L:{} }, retest: { R:null, L:null },
+      falseAlarms: 0, catchCount: { R:0, L:0 }
+    };
+    show('tv-run');
+    updateStage();
+    schedulePresent();
+  }
+  function curEar(){ return run.ears[run.earIdx]; }
+  function curItem(){ return run.seq[run.itemIdx]; }
+  function curFreq(){ const it = curItem(); return it === 'retest1k' ? 1000 : it; }
+  function updateStage(){
+    const ear = curEar();
+    $('t-ear').textContent = (ear === 'R' ? '오른쪽' : '왼쪽') + ' 귀' + (calMode ? ' · 보정 모드' : '');
+    $('t-ear').className = 't-ear ' + ear;
+    $('t-freq').innerHTML = curFreq() + ' <small>Hz</small>';
+    const total = run.ears.length * run.seq.length;
+    const done = run.earIdx * run.seq.length + run.itemIdx;
+    $('t-sub').textContent = (curItem() === 'retest1k' ? '확인 검사 · ' : '') + (done + 1) + ' / ' + total;
+    drawMiniAg();
+  }
+  function drawMiniAg(){
+    const svg = $('mini-ag');
+    const freqs = run.mode === 'full' && !calMode ? FREQS_SORTED : SIX_FREQS;
+    const W = 340, x0 = 34, x1 = 326, y0 = 14, y1 = 138;
+    const xs = f => x0 + (x1 - x0) * freqs.indexOf(f) / (freqs.length - 1);
+    const ys = db => y0 + (y1 - y0) * Math.min(db, 85) / 85;
+    let h = '';
+    for (let db = 0; db <= 80; db += 40) h += '<line class="grid" x1="'+x0+'" y1="'+ys(db)+'" x2="'+x1+'" y2="'+ys(db)+'"/><text x="'+(x0-6)+'" y="'+(ys(db)+4)+'" text-anchor="end">'+db+'</text>';
+    for (const f of freqs) h += '<text x="'+xs(f)+'" y="'+(y1+18)+'" text-anchor="middle">'+(f>=1000?(f/1000)+'k':f)+'</text>';
+    h += '<line class="lim" x1="'+x0+'" y1="'+ys(40)+'" x2="'+x1+'" y2="'+ys(40)+'"/>';
+    for (const ear of ['R','L']) {
+      const t = run.thr[ear];
+      for (const f of freqs) if (t[f] != null) {
+        const cx = xs(f), cy = ys(t[f]);
+        if (ear === 'R') h += '<circle class="pt-R" cx="'+cx+'" cy="'+cy+'" r="5"/>';
+        else h += '<g class="pt-L"><line x1="'+(cx-4)+'" y1="'+(cy-4)+'" x2="'+(cx+4)+'" y2="'+(cy+4)+'"/><line x1="'+(cx-4)+'" y1="'+(cy+4)+'" x2="'+(cx+4)+'" y2="'+(cy-4)+'"/></g>';
+      }
+    }
+    svg.innerHTML = h;
+  }
+  function schedulePresent(){
+    clearTimeout(waitTimer); clearTimeout(toneTimer); windowOpen = false; catchOpen = false;
+    $('t-hint').textContent = '삐— 소리가 들리는 순간 눌러 주세요';
+    const delay = 700 + Math.random() * 1300;
+    const doCatch = !calMode && run.catchCount[curEar()] < 2 && Math.random() < 0.15;
+    toneTimer = setTimeout(() => {
+      if (doCatch) {
+        run.catchCount[curEar()]++;
+        catchOpen = true;
+        waitTimer = setTimeout(() => { catchOpen = false; schedulePresent(); }, 1900);
+      } else {
+        const dur = 1.2;
+        HEAR.tone(curFreq(), run.stair.level, earCh(curEar()), dur);
+        windowOpen = true;
+        $('hearbtn').classList.add('playing');
+        waitTimer = setTimeout(() => onResponse(false), dur * 1000 + 1600);
+      }
+    }, delay);
+  }
+  function onResponse(heard){
+    if (!run) return;
+    clearTimeout(waitTimer); windowOpen = false;
+    $('hearbtn').classList.remove('playing');
+    run.stair.step(heard);
+    if (run.stair.done) {
+      const it = curItem();
+      if (it === 'retest1k') run.retest[curEar()] = run.stair.threshold;
+      else run.thr[curEar()][it] = run.stair.threshold;
+      advance();
+    } else schedulePresent();
+  }
+  $('hearbtn').addEventListener('click', () => {
+    if (catchOpen) { run.falseAlarms++; catchOpen = false; clearTimeout(waitTimer); schedulePresent(); return; }
+    if (windowOpen) onResponse(true);
+  });
+  $('btn-nohear').addEventListener('click', () => { if (run && !run.stair.done && !catchOpen) onResponse(false); });
+  function advance(){
+    run.itemIdx++;
+    if (run.itemIdx >= run.seq.length) {
+      run.itemIdx = 0; run.earIdx++;
+      if (run.earIdx >= run.ears.length) { finishRun(); return; }
+    }
+    run.stair = Staircase(calMode ? 30 : 40);
+    updateStage();
+    schedulePresent();
+  }
+  function finishRun(){
+    // 1k는 두 측정 중 좋은(작은) 값 사용 — 별표 5의 「가장 좋은 역치」 취지
+    const diffs = {};
+    for (const ear of ['R','L']) {
+      const first = run.thr[ear][1000];
+      const second = run.retest[ear];
+      diffs[ear] = (first != null && second != null) ? Math.abs(first - second) : null;
+      if (second != null) run.thr[ear][1000] = Math.min(first, second);
+    }
+    const maxDiff = Math.max(diffs.R == null ? 0 : diffs.R, diffs.L == null ? 0 : diffs.L);
+    const fa = run.falseAlarms;
+    const relLevel = (maxDiff <= 5 && fa <= 1) ? 'good' : (maxDiff <= 10 && fa <= 3) ? 'mid' : 'low';
+    const R = run.thr.R, L = run.thr.L;
+    const R6 = sixAvg(R), L6 = sixAvg(L);
+    const worseEar = R6 >= L6 ? 'R' : 'L';
+    const wt = run.thr[worseEar];
+    // 유형·노치 판정
+    let notch = null;
+    if (run.mode === 'full') {
+      const ref = Math.min(wt[1000], wt[2000]);
+      let dip = -1;
+      for (const f of [3000, 4000, 6000]) if (wt[f] > dip) dip = wt[f];
+      notch = (dip >= ref + 10) && (dip >= wt[8000] + 10);
+    }
+    const highWorse = (wt[4000] >= wt[500] + 10) || notch === true;
+    const lowWorse = wt[500] >= wt[4000] + 10;
+    hear = {
+      source:'test', mode: run.mode,
+      thr: { R: { ...R }, L: { ...L } },
+      R6, L6, worse: Math.max(R6, L6), worseEar,
+      pattern: highWorse ? 'high' : lowWorse ? 'low' : 'unk',
+      notch,
+      reliability: { level: relLevel, retestDiff: maxDiff, falseAlarms: fa },
+      grade: MODEL.gradeOf(R6, L6)
+    };
+    run = null;
+    $('done-lede').innerHTML = '나쁜 쪽 귀의 6분법 평균이 <b>' + fmtDb(hear.worse) + 'dB</b>' + (hear.worse >= 40 ? '로 산재 기준(40dB)을 넘는 수준입니다.' : hear.worse >= 32 ? '로 기준(40dB) 경계입니다.' : '로 기준(40dB)에는 못 미치는 수준입니다.') + ' 자세한 그래프와 장해등급 추정은 「결과 적용하기」를 누르면 첫 화면에 표시됩니다.'
+      + '<span style="display:block;margin-top:8px;font-size:12.5px">신뢰도: ' + (relLevel === 'good' ? '좋음' : relLevel === 'mid' ? '보통' : '낮음 — 조용한 곳에서 재검을 권합니다') + ' (1kHz 재검 차이 ' + maxDiff + 'dB · 무음 구간 반응 ' + fa + '회)</span>';
+    show('tv-done');
+  }
+  $('btn-retest').addEventListener('click', () => { show('tv-prep'); });
+  $('btn-apply').addEventListener('click', () => { closeOv(); render(); toast('간이 체크 결과를 반영했습니다'); document.getElementById('hear-card').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block:'start' }); });
+
+  /* ---------- 공통 ---------- */
+  form.addEventListener('change', e => { if (e.target.name !== 'mode' && e.target.name !== 'mn-pattern') render(); });
+  $('btn-reset').addEventListener('click', () => {
+    const d = { age:'a60', job:'metal', years:'y10', noise:'loud', history:'no', tinnitus:'no', dx:'no' };
+    for (const k in d) { const el = form.querySelector('input[name="'+k+'"][value="'+d[k]+'"]'); if (el) el.checked = true; }
+    hear = { source:null, R6:null, L6:null, worse:null, worseEar:null, pattern:'unk', thr:null, thrRetest:null, notch:null, reliability:null, mode:null };
+    $('mn-R').value = ''; $('mn-L').value = '';
+    render(); toast('처음 상태로 되돌렸습니다');
+  });
+  $('btn-copy').addEventListener('click', () => copy(summaryText(), '결과 설명을 복사했습니다'));
+
+  render();
+})();
+</script>
+</body>
+</html>
