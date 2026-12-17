@@ -89,6 +89,17 @@ html{scroll-padding-bottom:96px}
 .calc-result .calc-tel{display:inline-block;margin-top:12px;background:#fff;color:var(--brand-deep);font-weight:800;border-radius:999px;padding:9px 16px;text-decoration:none}
 .calc-result .calc-tel:hover{text-decoration:underline}
 .calc-note{font-size:.84rem;color:var(--ink-soft);margin:10px 0 0}
+.calc-hint{font-size:.8rem;color:var(--ink-soft);margin:6px 0 0;line-height:1.5}
+
+/* 소음성 난청 6분법 계산기 — 좌·우 귀 입력 */
+.ear-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:4px 0 14px}
+.ear{border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin:0;background:#fff}
+.ear legend{font-size:.9rem;font-weight:800;color:var(--brand);padding:0 6px}
+.ear-freq{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ear-freq label{font-size:.78rem;font-weight:700;color:var(--ink-soft);margin-bottom:2px}
+.ear-freq input{width:100%;font-size:1rem;padding:9px 10px;border:1.5px solid #c9d2da;border-radius:9px;background:#fff;color:var(--ink);font-family:inherit}
+.ear-freq input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(15,118,110,.15)}
+@media(max-width:560px){.ear-grid{grid-template-columns:1fr}}
 .calc-table td:first-child{font-weight:700;white-space:nowrap}
 @media(max-width:560px){.calc-row{grid-template-columns:1fr}.fixed-cta a{font-size:.98rem}}
 @media print{.fixed-cta{display:none}body{padding-bottom:0}}

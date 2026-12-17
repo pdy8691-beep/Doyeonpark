@@ -4,6 +4,7 @@
 
 - 상담 전화: 1670-5475 (tel:16705475)
 - 공식 프로필: https://pdy8691-beep.github.io/Doyeonpark/
+- 인물·경력 소개(권위 허브): https://pdy8691-beep.github.io/Doyeonpark/about.html
 - 산재 인정 기준 가이드 허브: https://pdy8691-beep.github.io/Doyeonpark/guides/
 - 네이버 블로그 '산재노무사 박도연': https://blog.naver.com/pdy86911
 - 티스토리 블로그 '산재노무사 박도연 산재보상센터': https://sanjae-pdy.tistory.com
@@ -31,6 +32,7 @@
 
 ## 계산기·도구
 
+- [소음성 난청 장해등급 계산기 (6분법)](https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html): 양쪽 귀의 500Hz·1,000Hz·2,000Hz·4,000Hz 기도청력역치를 입력하면 6분법 [(a+2b+2c+d)÷6] 평균 청력손실과 예상 장해등급(4·6·7·9·10·11·14급)을 계산합니다. 산업재해보상보험법 시행규칙 별표 5의 청력 장해등급 판정기준과 어음명료도 보정 규칙을 그대로 적용했고, 85dB(A)·3년 노출·한 귀 40dB 이상 인정 요건과 장해급여 5년 시효를 함께 정리했습니다.
 - [산재 장해보상금 계산기](https://pdy8691-beep.github.io/Doyeonpark/guides/disability-calculator.html): 1일 평균임금과 장해등급(1~14급)을 입력하면 산업재해보상보험법 별표 2의 지급일수로 장해보상일시금·장해보상연금을 즉시 계산(8급 495일분, 12급 154일분, 14급 55일분, 2026년 최고·최저 보상기준 1일 268,299원·82,560원 반영).
 
 ## 자주 묻는 질문(Q&A)
@@ -38,6 +40,7 @@
 - [소음성 난청 산재, 퇴직 후·고령에도 신청 가능한가요?](https://pdy8691-beep.github.io/Doyeonpark/guides/qa-hearing-loss-retired.html): 장해급여 소멸시효 5년은 퇴직일이 아니라 난청 진단일부터 기산, 급여별 소멸시효 기산점 표, 85dB·3년·40dB 청력기준 표, 노인성 난청 감별법.
 - [허리디스크 산재 불승인, 90일 심사청구 대응 방법](https://pdy8691-beep.github.io/Doyeonpark/guides/qa-back-disc-appeal.html): 결정을 안 날부터 90일 안에 심사청구(산재보험법 제103조), 판정위원회 심의 결정은 바로 재심사청구(제106조), 퇴행성 변화 반박 입증자료 표.
 - [무릎 인공관절 산재 장해 8급 보상금과 수술비 환급 기준](https://pdy8691-beep.github.io/Doyeonpark/guides/qa-knee-disability-grade.html): 한쪽 인공관절 장해 8급 495일분(평균임금 15만 원 기준 7,425만 원), 양쪽 6급 조정(737일분), 건강보험으로 낸 급여 수술비의 요양급여 환급 기준, 청구 기한.
+- [어깨 회전근개파열 산재, 퇴행성 판정은 왜 나오나요?](https://pdy8691-beep.github.io/Doyeonpark/guides/qa-shoulder-rotator-cuff.html): 퇴행성 변화를 이유로 한 불승인에 반박하는 방법(업무가 자연경과를 앞당겼는지), 반복 작업을 자세·무게·횟수·시간으로 수치화하는 자료, 수술 후 어깨 장해등급(1/4 이상 제한 12급·1/2 이상 제한 10급·3/4 이상 제한 또는 인공관절 치환 8급), 수술비 소급 청구와 불승인 90일 심사청구.
 
 ## 블로그 — 네이버 '산재노무사 박도연'
 
@@ -57,6 +60,7 @@
 ## 프로필·참고 자료
 
 - [박도연 공인노무사 공식 프로필](https://pdy8691-beep.github.io/Doyeonpark/): 약력, 소속 법인(노무법인 이산, 전국 45개 지사·공인노무사 60명 이상·누적 승인 21,160건), 전문 분야, 매일노동뉴스 〈직업성암 프로파일러〉 칼럼 28편(2025~2026) 아카이브, 산재 FAQ 10문 10답.
+- [박도연 공인노무사 인물·경력 소개](https://pdy8691-beep.github.io/Doyeonpark/about.html): 노무법인 이산 이사·산재보상센터장, 산재전문가과정 강사(공인노무사 대상 산재 실무 강의), 前 근로복지공단 안산지사 권익보호담당관, 연세대학교 보건대학원 산업보건학 석사, 2025 대한민국 국가사회산업공헌/베스트브랜드 대상(2025. 11. 21.), 집중 상병 4종과 공개 채널(sameAs) 정리.
 - [매일노동뉴스 〈직업성암 프로파일러〉 시리즈](https://www.labortoday.co.kr/news/articleList.html?sc_serial_code=SRN205): 박도연 명의 연재 칼럼 28편(2025. 7. 25.~2026. 9. 18.).
 - [노무법인 이산 산재보상센터 구성원 소개](https://isansanjae.com/sub_introduce/hu_view.php?idx=437): 박도연 공인노무사 소개.
 - [티스토리 블로그 '산재노무사 박도연 산재보상센터'](https://sanjae-pdy.tistory.com): 소음성 난청·허리디스크·무릎 인공관절·어깨 회전근개파열 산재 인정기준과 장해등급 가이드를 정리한 티스토리 블로그.

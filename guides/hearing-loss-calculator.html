@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소음성 난청 장해등급 계산기 | 6분법 자가진단·예상 등급 | 박도연 공인노무사</title>
+<meta name="description" content="양쪽 귀의 500·1,000·2,000·4,000Hz 순음청력역치를 넣으면 6분법 [(a+2b+2c+d)÷6] 평균 청력손실과 예상 장해등급(4·6·7·9·10·11·14급)을 바로 계산합니다. 산업재해보상보험법 시행규칙 별표 5 판정기준과 85dB·3년·40dB 인정 요건, 장해급여 5년 시효를 함께 정리했습니다.">
+<meta name="author" content="박도연">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html">
+<link rel="stylesheet" href="guide.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="박도연 공인노무사 · 노무법인 이산 산재보상센터">
+<meta property="og:title" content="소음성 난청 장해등급 계산기 | 6분법 자가진단·예상 등급 | 박도연 공인노무사">
+<meta property="og:description" content="양쪽 귀의 500·1,000·2,000·4,000Hz 순음청력역치로 6분법 평균 청력손실과 예상 장해등급(4·6·7·9·10·11·14급)을 바로 계산합니다.">
+<meta property="og:url" content="https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html">
+<meta property="og:image" content="https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-main.jpg">
+<meta property="og:image:alt" content="노무법인 이산 산재보상센터 박도연 공인노무사">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="소음성 난청 장해등급 계산기 | 6분법 자가진단 | 박도연 공인노무사">
+<meta name="twitter:description" content="양쪽 귀의 순음청력역치로 6분법 평균 청력손실과 예상 장해등급(4·6·7·9·10·11·14급)을 바로 계산합니다.">
+<meta name="twitter:image" content="https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-main.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html#webpage",
+      "url": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html",
+      "name": "소음성 난청 장해등급 계산기 | 6분법 자가진단·예상 등급 | 박도연 공인노무사",
+      "headline": "소음성 난청 장해등급 계산기 — 6분법 자가진단",
+      "description": "양쪽 귀의 500·1,000·2,000·4,000Hz 순음청력역치를 넣으면 6분법 평균 청력손실과 예상 장해등급(4·6·7·9·10·11·14급)을 바로 계산합니다. 산업재해보상보험법 시행규칙 별표 5의 청력 장해등급 판정기준을 그대로 적용했습니다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "isPartOf": {
+        "@id": "https://pdy8691-beep.github.io/Doyeonpark/#webpage"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "소음성 난청"
+      },
+      "author": {
+        "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "노무법인 이산 산재보상센터",
+        "telephone": "+82-1670-5475",
+        "url": "https://pdy8691-beep.github.io/Doyeonpark/"
+      },
+      "mainEntity": {
+        "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html#calculator"
+      },
+      "hasPart": {
+        "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html#faq"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html#calculator",
+      "name": "소음성 난청 장해등급 계산기 (6분법)",
+      "url": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web",
+      "isAccessibleForFree": true,
+      "inLanguage": "ko-KR",
+      "description": "양쪽 귀의 500Hz·1,000Hz·2,000Hz·4,000Hz 기도청력역치를 입력하면 6분법 [(a+2b+2c+d)÷6] 평균 청력손실과 산업재해보상보험법 시행규칙 별표 5 기준의 예상 장해등급(4급·6급·7급·9급·10급·11급·14급)을 계산합니다.",
+      "featureList": [
+        "좌·우 귀 4주파수 순음청력역치 입력",
+        "6분법 평균 청력손실 실시간 계산",
+        "두 귀 조합별 예상 장해등급 판정",
+        "산재 인정 요건(85dB·3년·40dB) 안내"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "provider": {
+        "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person",
+      "name": "박도연",
+      "jobTitle": "공인노무사",
+      "url": "https://pdy8691-beep.github.io/Doyeonpark/",
+      "telephone": "+82-1670-5475",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "노무법인 이산 산재보상센터",
+        "telephone": "+82-1670-5475",
+        "url": "https://pdy8691-beep.github.io/Doyeonpark/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "박도연 공인노무사 프로필",
+          "item": "https://pdy8691-beep.github.io/Doyeonpark/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "산재 인정 기준 가이드",
+          "item": "https://pdy8691-beep.github.io/Doyeonpark/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "소음성 난청 장해등급 계산기",
+          "item": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "6분법은 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "500Hz(a), 1,000Hz(b), 2,000Hz(c), 4,000Hz(d)의 기도청력역치를 (a + 2b + 2c + d) ÷ 6으로 평균합니다. 1,000Hz와 2,000Hz에 두 배의 가중치를 두는 방식입니다. 예를 들어 40·45·50·70dB이면 (40 + 90 + 100 + 70) ÷ 6 = 50dB입니다. 산업재해보상보험법 시행규칙 별표 5는 각 주파수 역치가 100dB 이상이면 100dB로, 0dB 이하이면 0dB로 보고, 계산 결과의 소수점 이하는 버리며, 검사를 여러 번 했다면 가장 좋은 역치를 사용하도록 정하고 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "한쪽 귀만 40dB 이상이면 어떤 장해등급인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "반대쪽 귀가 40dB 미만이면 제14급 제1호(한쪽 귀의 평균 청력손실이 40dB 이상 70dB 미만)에 해당합니다. 다른 쪽 귀도 40dB 이상이면 제11급 제5호로 올라가고, 두 귀가 모두 50dB 이상이면 제10급 제7호가 됩니다. 등급은 좋은 쪽 귀의 수치까지 함께 보고 정해지므로 한쪽 귀 결과만으로 단정할 수 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "양쪽 귀가 80dB 이상이면 몇 급인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "두 귀의 평균 청력손실이 각각 80dB 이상이면 제6급 제3호입니다. 각각 90dB 이상이면 제4급 제3호이고, 80dB 이상이면서 어음명료도 최고값이 30% 이하인 경우에도 제4급 제3호를 인정합니다. 장해등급이 높아질수록 장해보상일시금 지급일수도 함께 늘어납니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "계산 결과가 근로복지공단 결정과 같나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "계산기는 순음청력역치만으로 산업재해보상보험법 시행규칙 별표 5의 청력 장해등급 판정기준을 그대로 적용한 예상치입니다. 실제 결정은 특별진찰(정밀청력검사) 결과, 어음명료도, 검사 횟수와 신뢰도, 기도·골도청력 차이, 이명 동반 여부(제12급) 등이 함께 반영되므로 달라질 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "청력검사 결과지가 없으면 계산할 수 없나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "계산하려면 500Hz·1,000Hz·2,000Hz·4,000Hz의 기도청력역치 숫자가 필요합니다. 병원에서 받은 순음청력검사 결과지나 특별진찰 결과 통지서에 주파수별 역치가 적혀 있으니 그 숫자를 그대로 넣으면 됩니다. 숫자가 없더라도 소음 노출 경력과 진단 시점이 있으면 인정 가능성부터 상담할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "소음성 난청 산재는 어떤 요건을 모두 갖춰야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "85dB(A) 이상의 연속음에 3년 이상 노출되고, 한 귀의 청력손실이 40dB 이상인 감각신경성 난청이어야 합니다(산업재해보상보험법 시행령 별표 3). 고막·중이에 뚜렷한 손상이 없고 기도청력과 골도청력의 차이가 주파수마다 10dB 이내여야 하며, 저음역보다 고음역 손실이 커야 합니다. 노인성 난청 등 다른 원인이 배제되어야 하고, 소음작업을 24시간 이상 중단한 뒤 의사의 판단에 따라 3~7일 간격으로 3회 이상 순음청력검사를 받아야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "퇴직한 지 오래됐는데 지금도 장해급여를 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "받을 수 있는 경우가 많습니다. 장해급여의 소멸시효 5년은 퇴직일이 아니라 더 이상 치료 효과를 기대할 수 없다는 난청 진단을 받은 날부터 기산합니다(산업재해보상보험법 제112조). 퇴직 후 10년, 20년이 지났어도 최근 진단을 받았다면 진단일이 적힌 진단서와 소견서로 청구를 검토할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어음명료도 검사를 못 했으면 등급이 낮아지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "순음청력역치만으로도 등급이 정해지는 구간이 대부분이라 검사가 없어도 계산은 가능합니다. 다만 어음명료도가 낮으면 같은 청력손실에서도 등급이 올라갈 수 있습니다. 두 귀가 각각 50dB 이상이면서 최고 명료도가 70% 이하이면 제9급, 50% 이하이면 제7급, 30% 이하이면 제6급으로 판정 기준이 달라지므로, 특별진찰에서 어음명료도 검사를 함께 받으면 유리한 경우가 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "이명이 있는데 장해등급에 반영되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "난청이 있으면서 뚜렷한 이명이 항상 있고 그것이 객관적 검사로 증명되면 제12급을 인정합니다(산업재해보상보험법 시행규칙 별표 5). 이명만 있고 청력장해가 장해등급에 이르지 않는 경우에도 상시 이명이 확인되면 제12급이 될 수 있으므로, 진료기록에 이명이 꾸준히 기재되어 있는지가 중요합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "장해등급을 받으면 보상금은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "장해등급별 지급일수에 1일 평균임금을 곱해 장해보상일시금을 계산합니다(산업재해보상보험법 별표 2). 제14급 55일분, 제11급 220일분, 제10급 297일분, 제9급 385일분, 제7급 616일분, 제6급 737일분, 제4급 1,012일분입니다. 1일 평균임금 15만 원이면 14급은 825만 원, 9급은 5,775만 원, 6급은 1억 1,055만 원 수준입니다. 본인 평균임금으로 계산하려면 산재 장해보상금 계산기를 이용하세요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a href="https://pdy8691-beep.github.io/Doyeonpark/">박도연 공인노무사 · 노무법인 이산 산재보상센터</a>
+<a class="tel" href="tel:16705475">☎ 1670-5475</a>
+</div></header>
+<main>
+<div class="wrap">
+<nav class="crumbs" aria-label="현재 위치"><a href="https://pdy8691-beep.github.io/Doyeonpark/">박도연 공인노무사</a> › <a href="https://pdy8691-beep.github.io/Doyeonpark/guides/">산재 인정 기준 가이드</a> › <span>소음성 난청 장해등급 계산기</span></nav>
+<article>
+<h1>소음성 난청 장해등급 계산기</h1>
+<p class="lead">청력검사 결과지의 500Hz·1,000Hz·2,000Hz·4,000Hz 숫자를 넣으면 6분법 평균 청력손실과 예상 장해등급을 바로 계산합니다.</p>
+<p class="meta">작성 <strong>박도연 공인노무사</strong> · 노무법인 이산 산재보상센터 이사·센터장 · 최종 업데이트 2026. 12. 17.</p>
+<div class="summary">
+<p>· 계산식은 <strong>6분법 [(a + 2b + 2c + d) ÷ 6]</strong>입니다. 500Hz·1,000Hz·2,000Hz·4,000Hz 기도청력역치에 이 순서로 가중치를 둡니다.</p>
+<p>· 등급 판정은 <strong>산업재해보상보험법 시행규칙 별표 5</strong>(신체부위별 장해등급 판정에 관한 세부기준)의 청력 장해등급 기준을 그대로 적용합니다. 한쪽 귀만 40dB 이상이면 14급, 두 귀가 각각 60dB 이상이면 9급처럼 <strong>좋은 쪽 귀까지 함께</strong> 봅니다.</p>
+<p>· 산재로 인정받으려면 별도로 <strong>85dB(A) 이상 소음에 3년 이상 노출</strong>, <strong>한 귀 40dB 이상 감각신경성 난청</strong> 요건을 갖춰야 하고, 장해급여 소멸시효는 <strong>난청 진단일부터 5년</strong>입니다.</p>
+</div>
+<div class="call-check">
+<strong>☎ 이런 분은 바로 전화하세요</strong>
+<ul>
+<li>청력검사 결과지에 주파수별 숫자는 있는데 몇 급인지 판단이 안 되는 분</li>
+<li>85dB 이상 소음 작업장에서 3년 이상 일한 경력이 있거나, 퇴직 후 난청 진단을 받은 분</li>
+<li>공단 장해등급이 실제 청력보다 낮게 나왔다고 느끼는 분</li>
+</ul>
+</div>
+
+<div class="calc" id="calc">
+  <div class="calc-row calc-row-3">
+    <div>
+      <label for="pb">어음명료도 최고값 (선택)</label>
+      <select id="pb">
+        <option value="">모름 · 입력 안 함</option>
+        <option value="30">30% 이하</option>
+        <option value="50">50% 이하</option>
+        <option value="70">70% 이하</option>
+      </select>
+      <p class="calc-hint">검사 결과지에 없으면 그대로 두세요. 순음청력역치만으로 판정합니다.</p>
+    </div>
+    <div>
+      <label>예시 채우기</label>
+      <div class="calc-presets">
+        <button type="button" data-preset="40,45,50,65">초기(40·45·50·65)</button>
+        <button type="button" data-preset="50,55,60,75">중등도(50·55·60·75)</button>
+        <button type="button" data-preset="70,75,80,90">고도(70·75·80·90)</button>
+      </div>
+      <p class="calc-hint">버튼을 누르면 양쪽 귀에 같은 값이 들어갑니다.</p>
+    </div>
+  </div>
+
+  <div class="ear-grid">
+    <fieldset class="ear">
+      <legend>왼쪽 귀 (dB)</legend>
+      <div class="ear-freq">
+        <div><label for="l500">500Hz</label><input id="l500" type="number" inputmode="numeric" min="0" max="100" step="5" value="40" placeholder="40"></div>
+        <div><label for="l1000">1,000Hz</label><input id="l1000" type="number" inputmode="numeric" min="0" max="100" step="5" value="45" placeholder="45"></div>
+        <div><label for="l2000">2,000Hz</label><input id="l2000" type="number" inputmode="numeric" min="0" max="100" step="5" value="50" placeholder="50"></div>
+        <div><label for="l4000">4,000Hz</label><input id="l4000" type="number" inputmode="numeric" min="0" max="100" step="5" value="65" placeholder="65"></div>
+      </div>
+    </fieldset>
+    <fieldset class="ear">
+      <legend>오른쪽 귀 (dB)</legend>
+      <div class="ear-freq">
+        <div><label for="r500">500Hz</label><input id="r500" type="number" inputmode="numeric" min="0" max="100" step="5" value="40" placeholder="40"></div>
+        <div><label for="r1000">1,000Hz</label><input id="r1000" type="number" inputmode="numeric" min="0" max="100" step="5" value="45" placeholder="45"></div>
+        <div><label for="r2000">2,000Hz</label><input id="r2000" type="number" inputmode="numeric" min="0" max="100" step="5" value="50" placeholder="50"></div>
+        <div><label for="r4000">4,000Hz</label><input id="r4000" type="number" inputmode="numeric" min="0" max="100" step="5" value="65" placeholder="65"></div>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="calc-result" id="calc-result" aria-live="polite"></div>
+  <p class="calc-note">※ 위 결과는 산업재해보상보험법 시행규칙 별표 5의 청력 장해등급 판정기준(순음청력역치 6분법)을 그대로 적용한 예상치입니다. 실제 장해등급은 근로복지공단의 특별진찰(정밀청력검사)·어음명료도 검사 결과와 장해등급 결정에 따라 달라질 수 있습니다.</p>
+</div>
+
+<h2>1. 6분법 계산 방법과 규칙</h2>
+<p>소음성 난청의 청력장해는 순음청력검사에서 얻은 <strong>기도청력역치</strong>를 6분법으로 평균해 판정합니다(산업재해보상보험법 시행규칙 별표 5). 1,000Hz와 2,000Hz에 가중치를 두는 이유는 회화음역이 이 두 주파수에 몰려 있기 때문입니다.</p>
+<table>
+<caption>6분법 계산식과 적용 규칙</caption>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>계산식</td><td>(500Hz + 2×1,000Hz + 2×2,000Hz + 4,000Hz) ÷ 6</td></tr>
+<tr><td>사용하는 역치</td><td>기도청력역치. 검사를 여러 번 했다면 <strong>가장 좋은 역치</strong>를 사용</td></tr>
+<tr><td>역치 처리</td><td>각 주파수 역치가 100dB 이상이면 100dB로, 0dB 이하이면 0dB로 봄</td></tr>
+<tr><td>소수점</td><td>계산 결과의 소수점 이하는 버림</td></tr>
+<tr><td>적용 기준</td><td>ISO 기준 청력역치로 환산해 판정</td></tr>
+</tbody>
+</table>
+<p>예를 들어 500Hz 40dB, 1,000Hz 45dB, 2,000Hz 50dB, 4,000Hz 70dB이면 (40 + 90 + 100 + 70) ÷ 6 = <strong>50dB</strong>입니다. 같은 검사지라도 4,000Hz가 70dB까지 떨어지는 4,000Hz dip(고음역 절벽)이 보이면 소음성 난청의 전형적인 양상으로 평가됩니다.</p>
+
+<h2>2. 6분법 평균 → 예상 장해등급</h2>
+<p>등급은 한쪽 귀 수치만으로 정해지지 않습니다. <strong>두 귀의 평균 청력손실 조합</strong>으로 결정되며, 판정기준은 산업재해보상보험법 시행규칙 별표 5에 다음과 같이 정해져 있습니다.</p>
+<table>
+<caption>청력 장해등급 판정기준(시행규칙 별표 5)</caption>
+<thead><tr><th>장해등급</th><th>두 귀의 평균 청력손실 조건</th><th>별표 6 해당 항목</th></tr></thead>
+<tbody>
+<tr><td>제4급</td><td>두 귀 각각 90dB 이상 / 또는 각각 80dB 이상이면서 최고 명료도 30% 이하</td><td>제4급 제3호 (두 귀의 청력을 완전히 잃은 사람)</td></tr>
+<tr><td>제6급</td><td>두 귀 각각 80dB 이상 / 또는 각각 50~80dB 미만이면서 최고 명료도 30% 이하<br>한쪽 90dB 이상 + 다른 쪽 70dB 이상</td><td>제6급 제3호·제4호</td></tr>
+<tr><td>제7급</td><td>두 귀 각각 70dB 이상 / 또는 각각 50dB 이상이면서 최고 명료도 50% 이하<br>한쪽 90dB 이상 + 다른 쪽 60dB 이상</td><td>제7급 제2호·제3호</td></tr>
+<tr><td>제9급</td><td>두 귀 각각 60dB 이상 / 또는 각각 50dB 이상이면서 최고 명료도 70% 이하<br>한쪽 80dB 이상 + 다른 쪽 50dB 이상 / 한쪽 90dB 이상</td><td>제9급 제7호·제8호·제9호</td></tr>
+<tr><td>제10급</td><td>한쪽 80~90dB 미만 / 두 귀 각각 50dB 이상 / 또는 각각 40dB 이상이면서 최고 명료도 70% 이하</td><td>제10급 제6호·제7호</td></tr>
+<tr><td>제11급</td><td>한쪽 70~80dB 미만 / 한쪽 50dB 이상이면서 최고 명료도 50% 이하<br>두 귀 각각 40dB 이상</td><td>제11급 제4호·제5호</td></tr>
+<tr><td>제14급</td><td>한쪽 40~70dB 미만 (다른 쪽 40dB 미만)</td><td>제14급 제1호</td></tr>
+</tbody>
+</table>
+<table>
+<caption>두 귀 조합별 장해등급표(요지)</caption>
+<thead><tr><th>나쁜 쪽 ＼ 좋은 쪽</th><th>90dB 이상</th><th>80dB 이상</th><th>70dB 이상</th><th>60dB 이상</th><th>50dB 이상</th><th>40dB 이상</th><th>40dB 미만</th></tr></thead>
+<tbody>
+<tr><td>90dB 이상</td><td>4급</td><td>6급</td><td>6급</td><td>7급</td><td>9급</td><td>9급</td><td>9급</td></tr>
+<tr><td>80dB 이상</td><td>6급</td><td>6급</td><td>7급</td><td>9급</td><td>9급</td><td>10급</td><td>10급</td></tr>
+<tr><td>70dB 이상</td><td>6급</td><td>7급</td><td>7급</td><td>9급</td><td>10급</td><td>11급</td><td>11급</td></tr>
+<tr><td>60dB 이상</td><td>7급</td><td>9급</td><td>9급</td><td>9급</td><td>10급</td><td>11급</td><td>14급</td></tr>
+<tr><td>50dB 이상</td><td>9급</td><td>9급</td><td>10급</td><td>10급</td><td>10급</td><td>11급</td><td>14급</td></tr>
+<tr><td>40dB 이상</td><td>9급</td><td>10급</td><td>11급</td><td>11급</td><td>11급</td><td>11급</td><td>14급</td></tr>
+<tr><td>40dB 미만</td><td>9급</td><td>10급</td><td>11급</td><td>14급</td><td>14급</td><td>14급</td><td>등급 없음</td></tr>
+</tbody>
+</table>
+<p>두 귀 모두 40dB 미만이면 청력장해 장해등급에 해당하지 않습니다. 반대로 계산 결과와 공단 결정이 다를 수 있는 지점은 <strong>어음명료도</strong>입니다. 같은 60dB라도 최고 명료도가 70% 이하이면 9급, 50% 이하이면 7급, 30% 이하이면 6급까지 올라가므로 특별진찰에서 어음명료도 검사를 함께 받는 것이 중요합니다.</p>
+
+<h2>3. 산재로 인정받기 위한 요건 — 등급보다 먼저</h2>
+<p>장해등급은 <strong>산재 승인 이후</strong>에 정해집니다. 소음성 난청이 업무상 질병으로 인정되려면 산업재해보상보험법 시행령 별표 3의 요건을 갖춰야 합니다.</p>
+<table>
+<caption>소음성 난청 업무상 질병 인정 기준(시행령 별표 3)</caption>
+<thead><tr><th>항목</th><th>기준</th></tr></thead>
+<tbody>
+<tr><td>소음 노출</td><td>85dB(A) 이상의 연속음에 3년 이상 노출 (여러 사업장 경력 합산 가능)</td></tr>
+<tr><td>청력 손실</td><td>한 귀의 청력손실이 40dB 이상인 감각신경성 난청</td></tr>
+<tr><td>검사 양상</td><td>고막·중이에 뚜렷한 손상이 없고, 기도청력역치와 골도청력역치의 차이가 주파수마다 10dB 이내이며, 저음역보다 고음역 손실이 클 것</td></tr>
+<tr><td>제외 사유</td><td>내이염, 약물중독, 열성 질병, 메니에르증후군, 매독, 머리 외상, 돌발성 난청, 유전성·가족성·노인성 난청, 재해성 폭발음 등 다른 원인</td></tr>
+<tr><td>검사 방법</td><td>소음작업을 24시간 이상 중단한 뒤 의사의 판단에 따라 3~7일 간격으로 3회 이상 순음청력검사</td></tr>
+</tbody>
+</table>
+<p>85dB은 <strong>소음 노출</strong> 기준, 40dB은 <strong>청력손실</strong> 기준입니다. 작업환경측정 결과지가 없어도 동종 업종 측정 자료와 동료 진술, 고용보험 이력으로 노출 경력을 보완할 수 있고, 사업장이 폐업했더라도 근로복지공단에 보관된 기록으로 재구성할 수 있습니다. 인정 기준과 노인성 난청 감별법은 <a href="https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss.html">소음성 난청 산재 85dB·40dB 기준</a>에 더 자세히 정리했습니다.</p>
+
+<h2>4. 퇴직 후에도 청구할 수 있는 기한</h2>
+<p>장해급여 소멸시효는 <strong>5년</strong>이고, 기산점은 퇴직일이 아니라 <strong>더 이상 치료 효과를 기대할 수 없다는 난청 진단을 받은 날</strong>입니다(산업재해보상보험법 제112조). 요양급여(치료비)는 3년으로 시효가 다르게 적용됩니다. 퇴직 후 10년, 20년이 지났더라도 최근에 난청 진단을 받았다면 진단일부터 다시 계산하므로, 진단서와 소견서에 진단일이 정확히 적혀 있는지가 결정적입니다. 고령·퇴직 후 사례는 <a href="https://pdy8691-beep.github.io/Doyeonpark/guides/qa-hearing-loss-retired.html">소음성 난청 산재, 퇴직 후·고령에도 신청 가능한가요?</a>에서 다룹니다.</p>
+
+<h2>5. 등급별 장해보상금</h2>
+<p>장해등급이 정해지면 산업재해보상보험법 별표 2의 지급일수에 1일 평균임금을 곱해 장해보상일시금을 계산합니다. 제4급부터 제7급까지는 장해보상연금과 일시금 중 선택할 수 있고, 제8급부터는 일시금만 지급됩니다.</p>
+<ul>
+<li><strong>제6급</strong> — 일시금 737일분 / 연금 선택 시 연 164일분</li>
+<li><strong>제7급</strong> — 일시금 616일분 / 연금 선택 시 연 138일분</li>
+<li><strong>제9급</strong> — 일시금 385일분</li>
+<li><strong>제10급</strong> — 일시금 297일분</li>
+<li><strong>제11급</strong> — 일시금 220일분</li>
+<li><strong>제14급</strong> — 일시금 55일분</li>
+</ul>
+<p>1일 평균임금 15만 원을 기준으로 하면 제9급 5,775만 원, 제7급 9,240만 원, 제6급 1억 1,055만 원입니다. 본인 평균임금으로 금액을 계산하려면 <a href="https://pdy8691-beep.github.io/Doyeonpark/guides/disability-calculator.html">산재 장해보상금 계산기</a>를 이용하세요.</p>
+
+<h2>6. 계산 결과와 실제 결정이 다른 이유</h2>
+<ul>
+<li><strong>특별진찰 결과</strong> — 공단은 24시간 이상 소음 작업을 중단한 뒤 3~7일 간격으로 3회 이상 검사한 결과로 판정합니다. 첫 검사보다 특별진찰 수치가 좋게 나오면 등급이 낮아질 수 있습니다.</li>
+<li><strong>어음명료도</strong> — 최고 명료도가 30%·50%·70% 이하인지에 따라 같은 청력손실에서도 등급이 올라갑니다.</li>
+<li><strong>기도·골도청력 차이</strong> — 차이가 크면 전음성 난청으로 보아 소음성 난청 인정에서 불리할 수 있습니다.</li>
+<li><strong>이명</strong> — 난청과 함께 뚜렷한 이명이 객관적으로 확인되면 제12급을 별도로 인정합니다.</li>
+<li><strong>장해 조정</strong> — 다른 장해가 함께 있으면 시행령 제53조 제2항에 따라 등급이 조정될 수 있습니다.</li>
+</ul>
+
+<div class="faq">
+<h2>자주 묻는 질문</h2>
+<h3>6분법은 어떻게 계산하나요?</h3>
+<p>500Hz(a), 1,000Hz(b), 2,000Hz(c), 4,000Hz(d)의 기도청력역치를 (a + 2b + 2c + d) ÷ 6으로 평균합니다. 1,000Hz와 2,000Hz에 두 배의 가중치를 두는 방식입니다. 예를 들어 40·45·50·70dB이면 (40 + 90 + 100 + 70) ÷ 6 = 50dB입니다. 산업재해보상보험법 시행규칙 별표 5는 각 주파수 역치가 100dB 이상이면 100dB로, 0dB 이하이면 0dB로 보고, 계산 결과의 소수점 이하는 버리며, 검사를 여러 번 했다면 가장 좋은 역치를 사용하도록 정하고 있습니다.</p>
+<h3>한쪽 귀만 40dB 이상이면 어떤 장해등급인가요?</h3>
+<p>반대쪽 귀가 40dB 미만이면 제14급 제1호(한쪽 귀의 평균 청력손실이 40dB 이상 70dB 미만)에 해당합니다. 다른 쪽 귀도 40dB 이상이면 제11급 제5호로 올라가고, 두 귀가 모두 50dB 이상이면 제10급 제7호가 됩니다. 등급은 좋은 쪽 귀의 수치까지 함께 보고 정해지므로 한쪽 귀 결과만으로 단정할 수 없습니다.</p>
+<h3>양쪽 귀가 80dB 이상이면 몇 급인가요?</h3>
+<p>두 귀의 평균 청력손실이 각각 80dB 이상이면 제6급 제3호입니다. 각각 90dB 이상이면 제4급 제3호이고, 80dB 이상이면서 어음명료도 최고값이 30% 이하인 경우에도 제4급 제3호를 인정합니다. 장해등급이 높아질수록 장해보상일시금 지급일수도 함께 늘어납니다.</p>
+<h3>계산 결과가 근로복지공단 결정과 같나요?</h3>
+<p>계산기는 순음청력역치만으로 산업재해보상보험법 시행규칙 별표 5의 청력 장해등급 판정기준을 그대로 적용한 예상치입니다. 실제 결정은 특별진찰(정밀청력검사) 결과, 어음명료도, 검사 횟수와 신뢰도, 기도·골도청력 차이, 이명 동반 여부(제12급) 등이 함께 반영되므로 달라질 수 있습니다.</p>
+<h3>청력검사 결과지가 없으면 계산할 수 없나요?</h3>
+<p>계산하려면 500Hz·1,000Hz·2,000Hz·4,000Hz의 기도청력역치 숫자가 필요합니다. 병원에서 받은 순음청력검사 결과지나 특별진찰 결과 통지서에 주파수별 역치가 적혀 있으니 그 숫자를 그대로 넣으면 됩니다. 숫자가 없더라도 소음 노출 경력과 진단 시점이 있으면 인정 가능성부터 상담할 수 있습니다.</p>
+<h3>소음성 난청 산재는 어떤 요건을 모두 갖춰야 하나요?</h3>
+<p>85dB(A) 이상의 연속음에 3년 이상 노출되고, 한 귀의 청력손실이 40dB 이상인 감각신경성 난청이어야 합니다(산업재해보상보험법 시행령 별표 3). 고막·중이에 뚜렷한 손상이 없고 기도청력과 골도청력의 차이가 주파수마다 10dB 이내여야 하며, 저음역보다 고음역 손실이 커야 합니다. 노인성 난청 등 다른 원인이 배제되어야 하고, 소음작업을 24시간 이상 중단한 뒤 의사의 판단에 따라 3~7일 간격으로 3회 이상 순음청력검사를 받아야 합니다.</p>
+<h3>퇴직한 지 오래됐는데 지금도 장해급여를 받을 수 있나요?</h3>
+<p>받을 수 있는 경우가 많습니다. 장해급여의 소멸시효 5년은 퇴직일이 아니라 더 이상 치료 효과를 기대할 수 없다는 난청 진단을 받은 날부터 기산합니다(산업재해보상보험법 제112조). 퇴직 후 10년, 20년이 지났어도 최근 진단을 받았다면 진단일이 적힌 진단서와 소견서로 청구를 검토할 수 있습니다.</p>
+<h3>어음명료도 검사를 못 했으면 등급이 낮아지나요?</h3>
+<p>순음청력역치만으로도 등급이 정해지는 구간이 대부분이라 검사가 없어도 계산은 가능합니다. 다만 어음명료도가 낮으면 같은 청력손실에서도 등급이 올라갈 수 있습니다. 두 귀가 각각 50dB 이상이면서 최고 명료도가 70% 이하이면 제9급, 50% 이하이면 제7급, 30% 이하이면 제6급으로 판정 기준이 달라지므로, 특별진찰에서 어음명료도 검사를 함께 받으면 유리한 경우가 있습니다.</p>
+<h3>이명이 있는데 장해등급에 반영되나요?</h3>
+<p>난청이 있으면서 뚜렷한 이명이 항상 있고 그것이 객관적 검사로 증명되면 제12급을 인정합니다(산업재해보상보험법 시행규칙 별표 5). 이명만 있고 청력장해가 장해등급에 이르지 않는 경우에도 상시 이명이 확인되면 제12급이 될 수 있으므로, 진료기록에 이명이 꾸준히 기재되어 있는지가 중요합니다.</p>
+<h3>장해등급을 받으면 보상금은 얼마인가요?</h3>
+<p>장해등급별 지급일수에 1일 평균임금을 곱해 장해보상일시금을 계산합니다(산업재해보상보험법 별표 2). 제14급 55일분, 제11급 220일분, 제10급 297일분, 제9급 385일분, 제7급 616일분, 제6급 737일분, 제4급 1,012일분입니다. 1일 평균임금 15만 원이면 14급은 825만 원, 9급은 5,775만 원, 6급은 1억 1,055만 원 수준입니다. 본인 평균임금으로 계산하려면 산재 장해보상금 계산기를 이용하세요.</p>
+</div>
+<div class="cta">
+<strong>등급이 애매하면 진단서를 내기 전에 먼저 확인하세요</strong>
+<p>청력검사 결과지의 주파수별 숫자와 소음 작업 경력만 알려 주시면 예상 등급과 준비할 자료를 함께 확인해 드립니다. 상담은 아래 번호로 연결됩니다.</p>
+<a class="num" href="tel:16705475">☎ 1670-5475</a>
+</div>
+<div class="src">
+<p><strong>원문·상세 사례</strong>: <a href="https://blog.naver.com/pdy86911/224497914647">네이버 블로그 '산재노무사 박도연' — 소음성 난청 산재, 85dB와 40dB 기준 총정리</a></p>
+<p><strong>관련 가이드</strong></p>
+<ul class="rel">
+<li><a href="https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss.html">소음성 난청 산재, 85dB와 40dB 기준 총정리</a></li>
+<li><a href="https://pdy8691-beep.github.io/Doyeonpark/guides/qa-hearing-loss-retired.html">소음성 난청 산재, 퇴직 후·고령에도 신청 가능한가요?</a></li>
+<li><a href="https://pdy8691-beep.github.io/Doyeonpark/guides/disability-calculator.html">산재 장해보상금 계산기 (1~14급 일시금·연금)</a></li>
+<li><a href="https://pdy8691-beep.github.io/Doyeonpark/guides/qa-shoulder-rotator-cuff.html">어깨 회전근개파열 산재 Q&amp;A — 퇴행성 판정 반박·수술 후 장해등급</a></li>
+<li><a href="https://pdy8691-beep.github.io/Doyeonpark/about.html">박도연 공인노무사 인물·경력 소개</a></li>
+<li><a href="https://pdy8691-beep.github.io/Doyeonpark/">박도연 공인노무사 프로필·산재 FAQ 10문 10답</a></li>
+</ul>
+<p>근거 법령: 산업재해보상보험법 시행령 별표 3(업무상 질병 인정 기준)·별표 6(장해등급의 기준), 같은 법 시행규칙 별표 5(신체부위별 장해등급 판정에 관한 세부기준), 같은 법 제112조(소멸시효).</p>
+</div>
+</article>
+</div>
+</main>
+<footer><div class="wrap">
+<p><strong>노무법인 이산 산재보상센터</strong> · 이사·센터장 박도연 공인노무사</p>
+<p>상담 ☎ <a href="tel:16705475">1670-5475</a> · 블로그 <a href="https://blog.naver.com/pdy86911">blog.naver.com/pdy86911</a></p>
+<p>이 페이지는 산업재해보상보험법령의 기준을 정리한 참고용 계산기이며, 개별 사건의 인정 여부와 장해등급은 근로복지공단의 결정에 따라 달라질 수 있습니다.</p>
+</div></footer>
+<div class="fixed-cta" role="complementary" aria-label="전화 상담">
+<a href="tel:16705475">📞 산재 무료 검토 1670-5475</a>
+</div>
+<script>
+(function(){
+  var RULES = [
+    {g:4, no:'제4급 제3호', test:function(L,R,pb){ return (L>=90&&R>=90) || (L>=80&&R>=80&&pb!==null&&pb<=30); },
+     why:'두 귀 평균 청력손실이 각각 90dB 이상(또는 각각 80dB 이상이면서 최고 명료도 30% 이하)'},
+    {g:6, no:'제6급 제3호', test:function(L,R,pb){ return (L>=80&&R>=80) || (L>=50&&L<80&&R>=50&&R<80&&pb!==null&&pb<=30); },
+     why:'두 귀 평균 청력손실이 각각 80dB 이상(또는 각쪽 50~80dB 미만이면서 최고 명료도 30% 이하)'},
+    {g:6, no:'제6급 제4호', test:function(L,R,pb){ return (L>=90&&R>=70) || (R>=90&&L>=70); },
+     why:'한쪽 귀 90dB 이상, 다른 쪽 귀 70dB 이상'},
+    {g:7, no:'제7급 제2호', test:function(L,R,pb){ return (L>=70&&R>=70) || (L>=50&&R>=50&&pb!==null&&pb<=50); },
+     why:'두 귀 평균 청력손실이 각각 70dB 이상(또는 각각 50dB 이상이면서 최고 명료도 50% 이하)'},
+    {g:7, no:'제7급 제3호', test:function(L,R,pb){ return (L>=90&&R>=60) || (R>=90&&L>=60); },
+     why:'한쪽 귀 90dB 이상, 다른 쪽 귀 60dB 이상'},
+    {g:9, no:'제9급 제7호', test:function(L,R,pb){ return (L>=60&&R>=60) || (L>=50&&R>=50&&pb!==null&&pb<=70); },
+     why:'두 귀 평균 청력손실이 각각 60dB 이상(또는 각각 50dB 이상이면서 최고 명료도 70% 이하)'},
+    {g:9, no:'제9급 제8호', test:function(L,R,pb){ return (L>=80&&R>=50) || (R>=80&&L>=50); },
+     why:'한쪽 귀 80dB 이상, 다른 쪽 귀 50dB 이상'},
+    {g:9, no:'제9급 제9호', test:function(L,R,pb){ return (L>=90||R>=90); },
+     why:'한쪽 귀 평균 청력손실이 90dB 이상'},
+    {g:10, no:'제10급 제6호', test:function(L,R,pb){ return (L>=80&&L<90) || (R>=80&&R<90); },
+     why:'한쪽 귀 평균 청력손실이 80dB 이상 90dB 미만'},
+    {g:10, no:'제10급 제7호', test:function(L,R,pb){ return (L>=50&&R>=50) || (L>=40&&R>=40&&pb!==null&&pb<=70); },
+     why:'두 귀 평균 청력손실이 각각 50dB 이상(또는 각각 40dB 이상이면서 최고 명료도 70% 이하)'},
+    {g:11, no:'제11급 제4호', test:function(L,R,pb){ return (L>=70&&L<80) || (R>=70&&R<80) || (pb!==null&&pb<=50&&(L>=50||R>=50)); },
+     why:'한쪽 귀 70~80dB 미만(또는 한쪽 귀 50dB 이상이면서 최고 명료도 50% 이하)'},
+    {g:11, no:'제11급 제5호', test:function(L,R,pb){ return (L>=40&&R>=40); },
+     why:'두 귀 평균 청력손실이 각각 40dB 이상'},
+    {g:14, no:'제14급 제1호', test:function(L,R,pb){ return (L>=40&&L<70) || (R>=40&&R<70); },
+     why:'한쪽 귀 평균 청력손실이 40dB 이상 70dB 미만'}
+  ];
+
+  function ids(s){ return ['500','1000','2000','4000'].map(function(f){ return document.getElementById(s+f); }); }
+  var left = ids('l'), right = ids('r');
+  var pbSel = document.getElementById('pb');
+  var out = document.getElementById('calc-result');
+
+  function clamp(v){ if(!isFinite(v)) return null; if(v>100) return 100; if(v<0) return 0; return v; }
+  function six(pair){
+    var a = clamp(Number(pair[0].value)), b = clamp(Number(pair[1].value)),
+        c = clamp(Number(pair[2].value)), d = clamp(Number(pair[3].value));
+    if(a===null||b===null||c===null||d===null) return null;
+    if(pair[0].value===''||pair[1].value===''||pair[2].value===''||pair[3].value==='') return null;
+    return Math.floor((a + 2*b + 2*c + d) / 6);
+  }
+  function render(){
+    var L = six(left), R = six(right);
+    var pbRaw = pbSel.value, pb = pbRaw === '' ? null : Number(pbRaw);
+    if(L===null || R===null){
+      out.innerHTML = '<p class="grade">계산 대기</p><p class="sub">양쪽 귀의 500·1,000·2,000·4,000Hz 청력역치를 모두 입력하면 바로 계산됩니다.</p>';
+      return;
+    }
+    var html = '<p class="grade">6분법 평균 — 왼쪽 ' + L + 'dB · 오른쪽 ' + R + 'dB</p>';
+    var best = null;
+    for(var i=0;i<RULES.length;i++){
+      if(RULES[i].test(L,R,pb)){
+        if(best===null || RULES[i].g < best.g){ best = RULES[i]; }
+      }
+    }
+    if(!best){
+      html += '<p class="amount">청력장해 등급 없음</p>';
+      html += '<p class="sub">두 귀 평균이 모두 40dB 미만이면 청력장해 장해등급에 해당하지 않습니다.</p>';
+      html += '<p class="sub">다만 소음 노출 경력이 있고 난청 진단을 받았다면 산재 인정 가능성은 따로 검토할 수 있습니다.</p>';
+    } else {
+      html += '<p class="grade">예상 장해등급</p>';
+      html += '<p class="amount">제' + best.g + '급</p>';
+      html += '<p class="sub">' + best.why + '</p>';
+      html += '<p class="sub">산업재해보상보험법 시행령 별표 6 ' + best.no + ' · 시행규칙 별표 5 판정기준</p>';
+      html += '<p class="sub">장해보상일시금은 <a href="disability-calculator.html" style="color:#c9f2ea;font-weight:700">장해보상금 계산기</a>에서 평균임금으로 확인할 수 있습니다.</p>';
+      if(pb===null && (L>=50||R>=50)){
+        html += '<p class="warn">어음명료도를 입력하면 같은 청력에서도 등급이 올라갈 수 있습니다(최고 명료도 30% 이하 → 4·6급, 50% 이하 → 7·11급, 70% 이하 → 9·10급).</p>';
+      }
+    }
+    html += '<a class="calc-tel" href="tel:16705475">☎ 이 결과가 내 상황과 다르면 1670-5475 상담</a>';
+    out.innerHTML = html;
+  }
+
+  var inputs = left.concat(right);
+  for(var i=0;i<inputs.length;i++){ inputs[i].addEventListener('input', render); }
+  pbSel.addEventListener('change', render);
+  var presets = document.querySelectorAll('.calc-presets button');
+  for(var j=0;j<presets.length;j++){
+    presets[j].addEventListener('click', function(){
+      var v = this.getAttribute('data-preset').split(',');
+      left[0].value = v[0]; left[1].value = v[1]; left[2].value = v[2]; left[3].value = v[3];
+      right[0].value = v[0]; right[1].value = v[1]; right[2].value = v[2]; right[3].value = v[3];
+      render();
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>
