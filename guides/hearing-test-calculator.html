@@ -33,7 +33,7 @@
       "description": "헤드폰으로 4~7분 만에 좌·우 귀 순음청력을 확인하고, 병원 6분법 수치를 넣으면 예상 장해등급까지 추정하는 산재 소음성 난청 승인율 계산기입니다.",
       "inLanguage": "ko-KR",
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-18",
       "isPartOf": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#webpage" },
       "about": { "@type": "MedicalCondition", "name": "소음성 난청" },
       "author": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person" },
@@ -150,7 +150,7 @@
   html{-webkit-text-size-adjust:100%}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
   button,input{font-family:inherit}
-  .wrap{max-width:660px;margin:0 auto;padding:0 16px 104px}
+  .wrap{max-width:660px;margin:0 auto;padding:0 16px 172px}
   .masthead{padding:26px 0 18px}
   .brand{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.02em}
   .brand i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--jade)}
@@ -297,13 +297,19 @@
   .btn.primary{background:var(--jade);color:#fff;border-color:var(--jade)}
   .btn:focus-visible{outline:3px solid var(--jade);outline-offset:2px}
   .fine{font-size:12px;color:var(--muted);margin:12px 0 0;line-height:1.55}
-  .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:40;box-shadow:var(--shadow)}
+  .toast{position:fixed;left:50%;bottom:172px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:40;box-shadow:var(--shadow)}
   .toast.show{opacity:1}
-  .bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));background:var(--pine);color:#fff;border-radius:16px;padding:10px 12px 10px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;z-index:10;box-shadow:0 12px 30px -10px rgba(15,42,44,.5)}
+  .bar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));background:var(--pine);color:#fff;border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;z-index:10;box-shadow:0 12px 30px -10px rgba(15,42,44,.5)}
+  .bar-top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-width:0}
   .bar-num{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em;display:flex;align-items:baseline;gap:4px}
   .bar-num em{font-style:normal;font-size:12px;font-weight:600;opacity:.75}
-  .bar-sub{font-size:12px;opacity:.8;max-width:56vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .bar a{font-size:13px;font-weight:700;text-decoration:none;color:var(--pine);padding:10px 14px;border-radius:11px;background:#fff;flex:none}
+  .bar-sub{font-size:12px;opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+  .bar-jump{font-size:12px;font-weight:700;text-decoration:none;color:#fff;opacity:.85;border:1px solid rgba(255,255,255,.3);padding:6px 11px;border-radius:999px;flex:none}
+  .bar-cta{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .bar-cta a, .bar-cta button{display:flex;align-items:center;justify-content:center;gap:4px;font-family:inherit;font-size:12.5px;font-weight:800;text-decoration:none;padding:11px 6px;border-radius:11px;letter-spacing:-.02em;white-space:nowrap}
+  .bar-cta .b-call{background:#fff;color:var(--pine)}
+  .bar-cta .b-copy{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.32);cursor:pointer;-webkit-appearance:none}
+  .bar-cta a:active, .bar-cta button:active{transform:scale(.985)}
   footer{margin-top:28px;font-size:12px;color:var(--muted);line-height:1.6;text-align:center}
 
   /* 검사 오버레이 */
@@ -377,6 +383,14 @@
   .pdy-cta .cta-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
   .pdy-cta .cta-links a{flex:1 1 auto;text-align:center;font-size:11.5px;font-weight:700;color:#fff;text-decoration:none;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);padding:8px 10px;border-radius:9px}
   .pdy-cta .cta-links a:active{background:rgba(255,255,255,.2)}
+  .pdy-cta .cta-tier{font-size:12.5px;font-weight:600;line-height:1.65;border-radius:10px;padding:10px 12px;margin:0 0 12px;border:1px solid transparent}
+  .pdy-cta .cta-tier b{font-weight:800}
+  .pdy-cta .cta-tier.t-high{color:#CDEBD3;background:rgba(74,190,120,.18);border-color:rgba(120,220,150,.42)}
+  .pdy-cta .cta-tier.t-mid{color:#FBEFC4;background:rgba(230,190,60,.16);border-color:rgba(230,190,60,.42)}
+  .pdy-cta .cta-tier.t-low{color:#F8D3CA;background:rgba(230,110,80,.16);border-color:rgba(230,110,80,.42)}
+  .pdy-cta .cta-copy{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:9px;padding:12px 16px;border-radius:12px;font-family:inherit;font-size:14px;font-weight:800;color:#fff;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.32);cursor:pointer;-webkit-appearance:none}
+  .pdy-cta .cta-copy:active{transform:scale(.985)}
+  .pdy-cta .cta-copy-note{margin:9px 0 0;font-size:11.5px;line-height:1.6;color:rgba(255,255,255,.72);text-align:center}
   footer .who{color:var(--ink);font-weight:700}
   footer .disc{display:block;margin:8px auto 0;max-width:58ch;font-size:11.5px;line-height:1.7}
 </style>
@@ -539,15 +553,17 @@
         <div class="kv"><span class="muted">결정까지 걸리는 기간</span><b id="r-days"></b></div>
         <p class="fine">참고용 추정치입니다. 실제 인정 여부는 청력검사 특별진찰(순음청력검사 3회 이상)과 근로복지공단 심의로 결정됩니다. 간이 청력 체크는 의료기기·진단이 아니며, 오차가 있을 수 있습니다.</p>
         <div class="actions">
-          <button type="button" class="btn primary" id="btn-copy">내 결과 설명 복사</button>
           <button type="button" class="btn" id="btn-reset">처음부터</button>
         </div>
       </div>
 
       <div class="card pdy-cta">
         <div class="cta-t">이 결과, 혼자 판단하지 마세요</div>
+        <p class="cta-tier" id="r-tier">답변을 고르면 구간에 맞는 안내가 표시됩니다.</p>
         <p class="cta-d">같은 청력 수치라도 소음 노출 직업력·감별 진단·검사 시점에 따라 결론이 갈립니다. <b>노무법인 이산 이사·산재보상센터장 박도연 공인노무사</b>가 사건 경위와 검사지를 직접 보고 무료로 검토합니다.</p>
         <a class="cta-call" href="tel:16705475">☎ 1670-5475 무료 상담</a>
+        <button type="button" class="cta-copy" id="btn-copy">📋 내 결과 복사하기</button>
+        <p class="cta-copy-note">복사한 결과는 문자(1670-5475)로 보내거나 전화 상담 때 그대로 전달하면 무료 검토를 받을 수 있습니다.</p>
         <div class="cta-links">
           <a href="hearing-loss-calculator.html">난청 장해등급 계산기(6분법)</a>
           <a href="disability-calculator.html">장해보상금 계산기</a>
@@ -562,17 +578,21 @@
   <footer>
     <span class="who">노무법인 이산 산재보상센터</span> · 이사·센터장 박도연 공인노무사<br>
     상담 ☎ <a href="tel:16705475" style="color:inherit;font-weight:700">1670-5475</a> · <a href="hearing-loss.html" style="color:inherit">소음성 난청 인정 기준</a> · <a href="index.html" style="color:inherit">가이드 전체</a><br>
-    통계 기준 2024~2025년 · 최종 업데이트 2026. 12. 17.
+    통계 기준 2024~2025년 · 최종 업데이트 2026. 12. 18.
     <span class="disc">본 프로그램은 참고용 자가 테스트이며 의료기기·의학적 진단이나 법적 효력이 없습니다. 실제 산재 승인 여부와 장해등급은 근로복지공단 심사 및 의학적 판정에 따라 달라집니다.</span>
   </footer>
 </div>
 
 <div class="bar" id="bar">
-  <div>
+  <div class="bar-top">
     <div class="bar-num"><em>약</em><span id="bar-p">—</span><em>%</em></div>
-    <div class="bar-sub" id="bar-sub"></div>
+    <a class="bar-jump" href="#result">결과 보기</a>
   </div>
-  <a href="#result">결과 보기</a>
+  <div class="bar-sub" id="bar-sub"></div>
+  <div class="bar-cta">
+    <a class="b-call" href="tel:16705475">☎ 1670-5475 무료 전화상담</a>
+    <button class="b-copy" id="btn-copy-bar" type="button">📋 내 결과 복사하기</button>
+  </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
 
@@ -1049,6 +1069,11 @@ const HEAR = (function(){
     $('r-band-txt').textContent = band.text; $('r-band').className = 'band ' + band.cls;
     $('r-band-text').textContent = band.desc;
     $('bar-sub').textContent = band.text + ' · ' + band.desc;
+    const tier = r.p >= 70 ? {k:'high', label:'승인 가능성 높은 구간', msg:'가능성은 높지만 공단 서류 미비 시 불승인 위험이 있습니다. 청구 전 무료 점검을 받아보세요.'}
+      : r.p >= 40 ? {k:'mid', label:'승인 가능성 중간 구간', msg:'작업환경·근속·의무기록 보완 시 승인 가능성을 높일 수 있습니다.'}
+      : {k:'low', label:'승인 가능성 낮은 구간', msg:'통계상 낮더라도 불승인 후 심사청구·소송으로 뒤집힌 사례가 있습니다.'};
+    const tierEl = $('r-tier');
+    if (tierEl) { tierEl.className = 'cta-tier t-' + tier.k; tierEl.innerHTML = '<b>' + tier.label + '</b> — ' + tier.msg; }
     $('g-knob').style.left = r.p + '%';
     $('r-narrative').textContent = narrative(s, r);
 
@@ -1094,6 +1119,7 @@ const HEAR = (function(){
     lines.push('- 귀 병력: ' + L.history[s.history] + ' ' + eff('history'));
     lines.push('- 이명: ' + L.tinnitus[s.tinnitus] + ' / 진단: ' + L.dx[s.dx] + ' ' + eff('dx'));
     lines.push('결정까지: ' + r.days.main + ' (' + r.days.sub + ')');
+    lines.push('이 결과를 문자 1670-5475로 보내거나 전화 상담 때 그대로 전달하면 무료 검토를 받을 수 있습니다.');
     lines.push('참고용 추정치 · 간이 청력 체크는 진단이 아님 · 노무법인 이산 산재보상센터');
     return lines.join('\n');
   }
@@ -1303,7 +1329,9 @@ const HEAR = (function(){
     $('mn-R').value = ''; $('mn-L').value = '';
     render(); toast('처음 상태로 되돌렸습니다');
   });
-  $('btn-copy').addEventListener('click', () => copy(summaryText(), '결과 설명을 복사했습니다'));
+  $('btn-copy').addEventListener('click', () => copy(summaryText(), '결과 설명을 복사했습니다 — 문자·전화로 보내세요'));
+  const btnCopyBar = document.getElementById('btn-copy-bar');
+  if (btnCopyBar) btnCopyBar.addEventListener('click', () => copy(summaryText(), '결과를 복사했습니다 — 문자·전화로 보내세요'));
 
   render();
 })();

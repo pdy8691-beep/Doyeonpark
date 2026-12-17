@@ -36,7 +36,7 @@
       "description": "성별·연령·직종·상병·판정위원회와 근속연수를 넣으면 2024년 업무상질병판정위원회 지역별 인정률 기준으로 근골격계 산재 승인 가능성을 계산합니다.",
       "inLanguage": "ko-KR",
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-18",
       "isPartOf": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#webpage" },
       "about": { "@type": "MedicalCondition", "name": "근골격계 직업성 질환" },
       "author": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person" },
@@ -340,6 +340,22 @@
         .pdy-foot b { color:var(--text-dim); font-weight:700; }
         .pdy-foot a { color:var(--text-dim); text-decoration:none; border-bottom:1px solid rgba(255,255,255,.12); }
         .pdy-foot .note { display:block; margin-top:8px; padding:0 4px; color:var(--text-muted); }
+
+        /* ── 전환 퍼널: 구간별 안내 · 결과 복사 · 하단 고정 CTA ── */
+        .pdy-tier { font-size:12.5px; font-weight:600; line-height:1.65; border-radius:10px; padding:10px 12px; margin:0 0 12px; border:1px solid transparent; text-align:left; }
+        .pdy-tier b { font-weight:800; }
+        .pdy-tier.t-high { color:#CDEBD3; background:rgba(74,190,120,.14); border-color:rgba(120,220,150,.38); }
+        .pdy-tier.t-mid  { color:#FBEFC4; background:rgba(230,190,60,.13); border-color:rgba(230,190,60,.38); }
+        .pdy-tier.t-low  { color:#F8D3CA; background:rgba(230,110,80,.13); border-color:rgba(230,110,80,.38); }
+        .pdy-copy { display:block; width:100%; margin-top:10px; padding:12px 16px; border-radius:12px; font-family:inherit; font-size:14px; font-weight:800; letter-spacing:-.2px; color:#fff; background:rgba(255,255,255,.12); border:1px solid var(--border-active); cursor:pointer; -webkit-appearance:none; transition:transform .12s; }
+        .pdy-copy:active { transform:scale(.985); }
+        .pdy-copy-note { font-size:11px; color:var(--text-dim); line-height:1.6; margin:8px 0 0; text-align:center; }
+        .pdy-fixed { position:fixed; left:0; right:0; bottom:0; z-index:50; display:none; gap:8px; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); background:rgba(12,14,20,.96); border-top:1px solid var(--border-active); }
+        .pdy-fixed a, .pdy-fixed button { flex:1; display:flex; align-items:center; justify-content:center; gap:5px; font-family:inherit; font-size:13px; font-weight:800; letter-spacing:-.3px; text-decoration:none; padding:12px 6px; border-radius:11px; white-space:nowrap; }
+        .pdy-fixed .fb-call { background:var(--accent); color:#fff; }
+        .pdy-fixed .fb-copy { background:rgba(255,255,255,.14); color:#fff; border:1px solid var(--border-active); cursor:pointer; -webkit-appearance:none; }
+        .pdy-fixed .fb-copy:active { transform:scale(.985); }
+        @media(max-width:860px){ .pdy-fixed{display:flex} body{padding-bottom:calc(72px + env(safe-area-inset-bottom))} }
     </style>
 </head>
 <body>
@@ -490,11 +506,14 @@
 
         <div class="pdy-cta">
             <div class="pdy-cta-t">이 결과, 그대로 두지 마세요</div>
+            <p class="pdy-tier" id="pdyTier">계산을 누르면 승인 가능성 구간에 맞는 안내가 표시됩니다.</p>
             <p class="pdy-cta-d">
                 같은 상병이라도 근무 이력·작업 내용·판정위원회에 따라 결론이 갈립니다.
                 <b>노무법인 이산 이사·산재보상센터장 박도연 공인노무사</b>가 사건 경위와 진단서를 직접 보고 무료로 검토합니다.
             </p>
             <a class="pdy-call" href="tel:16705475">☎ 1670-5475 무료 상담</a>
+            <button class="pdy-copy" id="pdyCopy" type="button">📋 내 결과 복사하기</button>
+            <p class="pdy-copy-note">복사한 결과는 문자(1670-5475)로 보내거나 전화 상담 때 그대로 전달하면 무료 검토를 받을 수 있습니다.</p>
         </div>
 
         <div class="pdy-sub-t">이어서 확인하기</div>
@@ -519,6 +538,11 @@
             실제 산재 승인 여부와 장해등급은 근로복지공단 심사 및 의학적 판정에 따라 달라집니다.
         </span>
     </div>
+</div>
+
+<div class="pdy-fixed" role="complementary" aria-label="무료 상담">
+    <a class="fb-call" href="tel:16705475">☎ 1670-5475 무료 전화상담</a>
+    <button class="fb-copy" id="pdyCopyBar" type="button">📋 내 결과 복사하기</button>
 </div>
 
 <script>
@@ -666,6 +690,7 @@ function calc(){
 
     var c = clr(sc);
     var g = grade(sc);
+    pdyTier(sc);
 
     var panel = document.getElementById('rp');
     panel.classList.add('show');
@@ -793,6 +818,79 @@ function animN(el, tgt){
 
 updDisease();
 showTenureInfo();
+
+/* ── 전환 퍼널: 구간별 안내 · 결과 복사 ── */
+var pdyLastScore = null;
+
+function pdyTier(s){
+    var el = document.getElementById('pdyTier');
+    if(!el) return;
+    pdyLastScore = s;
+    var k = s >= 55 ? 'high' : s >= 40 ? 'mid' : 'low';
+    var label = k === 'high' ? '승인 가능성 높음 구간' : k === 'mid' ? '승인 가능성 중간 구간' : '승인 가능성 낮음 구간';
+    var msg = k === 'high'
+        ? '가능성은 높지만 공단 서류 미비 시 불승인 위험이 있습니다. 청구 전 무료 점검을 받아보세요.'
+        : k === 'mid'
+        ? '작업환경·근속·의무기록 보완 시 승인 가능성을 높일 수 있습니다.'
+        : '통계상 낮더라도 불승인 후 심사청구·소송으로 뒤집힌 사례가 있습니다.';
+    el.className = 'pdy-tier t-' + k;
+    el.innerHTML = '<b>' + label + '</b> — ' + msg;
+}
+
+function pdyLabel(id){
+    var el = document.getElementById(id);
+    if(!el || !el.options || el.selectedIndex < 0) return '-';
+    return el.options[el.selectedIndex].textContent.replace(/\s+/g, ' ').trim();
+}
+
+function pdySummary(){
+    var s = pdyLastScore;
+    var g = (s === null) ? '계산 전' : (typeof grade === 'function' ? grade(s).text : '-');
+    var lines = [
+        '[산재 근골격계 승인율 계산기 결과]',
+        '· 직종: ' + pdyLabel('occupation'),
+        '· 성별 / 연령: ' + pdyLabel('gender') + ' / ' + pdyLabel('age'),
+        '· 근속연수: ' + pdyLabel('tenure'),
+        '· 부위 / 상병: ' + pdyLabel('bodyPart') + ' / ' + pdyLabel('disease'),
+        '· 판정위원회: ' + pdyLabel('committee'),
+        '· 예상 승인율: ' + (s === null ? '-' : s.toFixed(1) + '%') + ' (' + g + ')',
+        '· 2024년 산업재해 현황분석·업무상질병판정위원회 지역별 판정현황 기준 참고용 자가진단',
+        '노무법인 이산 산재보상센터 박도연 공인노무사 · 1670-5475',
+        '이 결과를 문자 1670-5475로 보내거나 전화 상담 때 그대로 전달하면 무료 검토를 받을 수 있습니다.'
+    ];
+    return lines.join('\n');
+}
+
+function pdyCopyResult(el){
+    var btn = el || document.getElementById('pdyCopy');
+    var txt = pdySummary();
+    var original = btn ? btn.textContent : '';
+    function done(){
+        if(!btn) return;
+        btn.textContent = btn.id === 'pdyCopyBar' ? '✅ 복사 완료' : '✅ 복사 완료 — 문자·전화로 보내세요';
+        setTimeout(function(){ btn.textContent = original; }, 2600);
+    }
+    function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = txt; ta.setAttribute('readonly','');
+        ta.style.cssText = 'position:absolute;left:-9999px;top:0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ alert('복사가 지원되지 않는 브라우저입니다. 결과를 길게 눌러 직접 복사해 주세요.'); }
+        document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(done, fallback);
+    } else { fallback(); }
+}
+
+(function(){
+    var ids = ['pdyCopy','pdyCopyBar'];
+    ids.forEach(function(id){
+        var b = document.getElementById(id);
+        if(b) b.addEventListener('click', function(){ pdyCopyResult(b); });
+    });
+})();
 </script>
 </body>
 </html>

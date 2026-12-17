@@ -43,7 +43,7 @@
       "name": "박도연 공인노무사 | 산재·직업성 암·어깨·무릎·허리·난청 전문 노무사",
       "description": "박도연 공인노무사(노무법인 이산 산재보상센터 이사·센터장)의 공식 프로필입니다. 직업성 암·폐질환·근골격계·소음성 난청·과로사 산재 전문, 매일노동뉴스 〈직업성암 프로파일러〉 칼럼 28편(2025~2026) 아카이브, 산재 FAQ 10문 10답, 상담 1670-5475.",
       "inLanguage": "ko-KR",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-18",
       "mainEntity": {
         "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person"
       },
@@ -1100,6 +1100,31 @@ p{margin:0}
   .guide-inline-list{display:flex;flex-wrap:wrap;gap:8px 16px;list-style:none;padding:0;margin:8px 0 10px;font-size:.94rem}
   .guide-inline-list li{margin:0}
   .guide-inline-list a{font-weight:700;color:var(--brand)}
+
+  /* 계산기 4종 — 2대 트랙 정렬 */
+  .calc-hero{padding-top:44px}
+  .calc-tracks{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  .calc-track{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+  .calc-track-h{display:flex;align-items:center;gap:8px;font-size:.88rem;font-weight:800;color:var(--brand);margin:0}
+  .calc-track-h i{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+  .calc-track-h span{font-weight:600;color:#7a8794;font-size:.78rem}
+  .calc-card{display:flex;flex-direction:column;gap:5px;padding:14px 15px;border:1px solid var(--line);border-radius:12px;background:#fbfcfd;color:inherit}
+  .calc-card:hover{text-decoration:none;border-color:var(--accent);background:#f2faf8}
+  .calc-card strong{font-size:1.02rem;color:var(--brand-deep);letter-spacing:-.02em}
+  .calc-card small{font-size:.86rem;color:var(--ink-soft);line-height:1.6}
+  .calc-card em{font-style:normal;font-size:.82rem;font-weight:800;color:var(--accent)}
+  .calc-tag{align-self:flex-start;font-size:.7rem;font-weight:800;letter-spacing:.03em;color:#0f6a63;background:var(--accent-soft);border-radius:999px;padding:3px 9px}
+  .calc-track-more{margin:auto 0 0;font-size:.82rem;color:#7a8794;line-height:1.7}
+  .calc-track-more a{color:#5b6d7d;font-weight:700}
+  .calc-common{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin-top:16px;padding:18px 20px;border-radius:16px;background:linear-gradient(140deg,var(--brand-deep),#12425e 70%,#0f6a63);color:#fff}
+  .calc-common:hover{text-decoration:none}
+  .calc-common .calc-tag{background:rgba(255,255,255,.18);color:#fff}
+  .calc-common strong{font-size:1.05rem;color:#fff}
+  .calc-common small{font-size:.88rem;color:#cfe3ee;line-height:1.65}
+  .calc-common em{font-style:normal;font-size:.84rem;font-weight:800;color:#8fe3d4}
+  .calc-note{margin-top:14px;font-size:.84rem;color:#7a8794;line-height:1.7}
+  .calc-note a{font-weight:700}
+  @media (max-width:760px){ .calc-tracks{grid-template-columns:1fr} .calc-hero{padding-top:32px} }
 </style>
 </head>
 <body>
@@ -1125,6 +1150,7 @@ p{margin:0}
       <figcaption>박도연 공인노무사<span>노무법인 이산 산재보상센터 이사·센터장</span></figcaption>
     </figure>
     <nav class="anchor" aria-label="페이지 목차">
+      <a href="#calculators">계산기 4종</a>
       <a href="#summary">한눈에 보기</a>
       <a href="#about">소개</a>
       <a href="#specialty">전문 분야</a>
@@ -1137,6 +1163,51 @@ p{margin:0}
 </header>
 
 <main id="main">
+
+  <section class="section calc-hero" id="calculators">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-label">Free calculators · 무료 계산기 4종</p>
+        <h2>내 산재, 상담 전에 숫자로 먼저 확인하세요</h2>
+        <p>직종·근속연수·청력 수치를 넣으면 2024년 판정 통계와 법정 기준으로 예상 승인 가능성과 장해등급을 계산합니다. 근골격계와 소음성 난청, 두 트랙으로 정리했고 결과는 공통 보상금 계산기로 이어집니다.</p>
+      </div>
+      <div class="calc-tracks">
+        <div class="calc-track">
+          <p class="calc-track-h"><i></i>근골격계 트랙 <span>허리 · 어깨 · 무릎</span></p>
+          <a class="calc-card" href="guides/musculoskeletal-calculator.html">
+            <span class="calc-tag">승인율</span>
+            <strong>산재 근골격계 승인율 계산기</strong>
+            <small>직종·상병·근속연수·판정위원회를 넣으면 2024년 지역별 인정률 기준으로 승인 가능성을 계산합니다.</small>
+            <em>승인율 계산하기 →</em>
+          </a>
+          <p class="calc-track-more">관련 기준: <a href="guides/back-disc.html">허리디스크</a> · <a href="guides/shoulder.html">어깨 회전근개</a> · <a href="guides/knee-joint.html">무릎 인공관절</a></p>
+        </div>
+        <div class="calc-track">
+          <p class="calc-track-h"><i></i>소음성 난청 트랙 <span>청력 확인 · 6분법 등급</span></p>
+          <a class="calc-card" href="guides/hearing-test-calculator.html">
+            <span class="calc-tag">승인율 · 간이 청력검사</span>
+            <strong>소음성 난청 승인율 계산기</strong>
+            <small>헤드폰 간이 청력 체크(4~7분)로 좌·우 귀 6분법 평균과 법정 4요건, 예상 승인 가능성을 확인합니다.</small>
+            <em>청력 확인하고 계산하기 →</em>
+          </a>
+          <a class="calc-card" href="guides/hearing-loss-calculator.html">
+            <span class="calc-tag">장해등급</span>
+            <strong>난청 6분법 장해등급 계산기</strong>
+            <small>500·1,000·2,000·4,000Hz 청력역치로 6분법 평균을 내고 예상 장해등급(4~14급)을 봅니다.</small>
+            <em>장해등급 계산하기 →</em>
+          </a>
+          <p class="calc-track-more">관련 기준: <a href="guides/hearing-loss.html">소음성 난청 85dB·40dB</a></p>
+        </div>
+      </div>
+      <a class="calc-common" href="guides/disability-calculator.html">
+        <span class="calc-tag">공통 · 보상금</span>
+        <strong>2026 산재 장해보상금 계산기 (1~14급)</strong>
+        <small>평균임금과 장해등급을 넣으면 별표 2 지급일수로 장해보상일시금·연금을 바로 계산합니다. 근골격계·난청 두 트랙의 등급 결과를 금액으로 확인하는 마지막 단계입니다.</small>
+        <em>보상금 계산하기 →</em>
+      </a>
+      <p class="calc-note">네 계산기 모두 참고용 자가진단입니다. 실제 인정 여부와 장해등급은 근로복지공단 심사·의학적 판정으로 결정됩니다. 상담 <a href="tel:16705475">☎ 1670-5475</a></p>
+    </div>
+  </section>
 
   <section class="firm-band" aria-label="소속 법인 규모와 직접 검토">
     <div class="wrap">
@@ -1452,10 +1523,10 @@ p{margin:0}
           </ul>
           <p class="sec-label" style="margin-top:16px">Tools &amp; Q&amp;A · 계산기·자주 묻는 질문</p>
           <ul class="guide-inline-list">
-            <li><a href="guides/disability-calculator.html">산재 장해보상금 계산기 (1~14급)</a></li>
-            <li><a href="guides/musculoskeletal-calculator.html">산재 근골격계 승인율 계산기 (허리·무릎·어깨)</a></li>
+            <li><a href="guides/musculoskeletal-calculator.html">근골격계 승인율 계산기 (허리·어깨·무릎)</a></li>
             <li><a href="guides/hearing-test-calculator.html">소음성 난청 승인율 계산기 (간이 청력체크)</a></li>
             <li><a href="guides/hearing-loss-calculator.html">소음성 난청 장해등급 계산기 (6분법)</a></li>
+            <li><a href="guides/disability-calculator.html">산재 장해보상금 계산기 (1~14급)</a></li>
             <li><a href="guides/qa-hearing-loss-retired.html">소음성 난청, 퇴직 후·고령에도 신청 가능한가요?</a></li>
             <li><a href="guides/qa-back-disc-appeal.html">허리디스크 불승인, 90일 심사청구 대응</a></li>
             <li><a href="guides/qa-knee-disability-grade.html">무릎 인공관절 장해 8급·수술비 환급</a></li>
