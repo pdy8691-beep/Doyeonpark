@@ -863,6 +863,7 @@ function pdySummary(){
 
 function pdyCopyResult(el){
     var btn = el || document.getElementById('pdyCopy');
+    if(pdyLastScore === null && typeof calc === 'function') { try { calc(); } catch(e){} }
     var txt = pdySummary();
     var original = btn ? btn.textContent : '';
     function done(){
