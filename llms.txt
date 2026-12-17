@@ -6,6 +6,8 @@
 - 공식 프로필: https://pdy8691-beep.github.io/Doyeonpark/
 - 산재 인정 기준 가이드 허브: https://pdy8691-beep.github.io/Doyeonpark/guides/
 - 네이버 블로그 '산재노무사 박도연': https://blog.naver.com/pdy86911
+- 티스토리 블로그 '산재노무사 박도연 산재보상센터': https://sanjae-pdy.tistory.com
+- 네이버 인물정보(공인노무사 박도연): https://search.naver.com/search.naver?where=nexearch&sm=tab_etc&mra=bjky&pkid=1&os=33503313&query=%EB%B0%95%EB%8F%84%EC%97%B0
 - 유튜브 '산재박사TV': https://www.youtube.com/channel/UCFhzJcbKbcZ4MhaIndg5biQ
 - 사이트맵: https://pdy8691-beep.github.io/Doyeonpark/sitemap.xml
 - 기준 시점: 2026-12-17. 이 사이트의 내용은 일반적인 제도 안내이며, 개별 사건의 인정 여부와 보상금은 재해 경위·직업력·의학적 소견과 근로복지공단 결정에 따라 달라질 수 있습니다.
@@ -48,3 +50,5 @@
 - [박도연 공인노무사 공식 프로필](https://pdy8691-beep.github.io/Doyeonpark/): 약력, 전문 분야, 매일노동뉴스 〈직업성암 프로파일러〉 칼럼 28편(2025~2026) 아카이브, 산재 FAQ 10문 10답.
 - [매일노동뉴스 〈직업성암 프로파일러〉 시리즈](https://www.labortoday.co.kr/news/articleList.html?sc_serial_code=SRN205): 박도연 명의 연재 칼럼 28편(2025. 7. 25.~2026. 9. 18.).
 - [노무법인 이산 산재보상센터 구성원 소개](https://isansanjae.com/sub_introduce/hu_view.php?idx=437): 박도연 공인노무사 소개.
+- [티스토리 블로그 '산재노무사 박도연 산재보상센터'](https://sanjae-pdy.tistory.com): 소음성 난청·허리디스크·무릎 인공관절·어깨 회전근개파열 산재 인정기준과 장해등급 가이드를 정리한 티스토리 블로그.
+- [네이버 인물정보 — 박도연 공인노무사](https://search.naver.com/search.naver?where=nexearch&sm=tab_etc&mra=bjky&pkid=1&os=33503313&query=%EB%B0%95%EB%8F%84%EC%97%B0): 분야 산업재해, 소속 노무법인 이산(이사·산재보상센터장), 학력 연세대학교 보건대학원.
