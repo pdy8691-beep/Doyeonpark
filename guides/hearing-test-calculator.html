@@ -41,7 +41,14 @@
         "@type": "Organization",
         "name": "노무법인 이산 산재보상센터",
         "telephone": "+82-1670-5475",
-        "url": "https://pdy8691-beep.github.io/Doyeonpark/"
+        "url": "https://pdy8691-beep.github.io/Doyeonpark/",
+        "award": "고용노동부 선정 2026 대한민국 일자리 으뜸기업",
+        "numberOfEmployees": {
+          "@type": "QuantitativeValue",
+          "value": 396,
+          "unitText": "전체 임직원 (2026.10.31 기준)",
+          "description": "노무법인 이산 공인노무사 75명 · 전체 임직원 396명 · 전국 지사 45개 · 이산 산재보상센터 산재전문 공인노무사 66명 · 센터 전체 구성원 343명 · 암·과로 산재 연구소 운영 (2026.10.31 기준)"
+        }
       },
       "mainEntity": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html#calculator" },
       "hasPart": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-test-calculator.html#faq" }
@@ -126,25 +133,26 @@
 }
 </script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="all">
 <style>
+  /* 노무법인 이산 공식 팔레트 (2026-12-18 리뉴얼) */
   :root{
-    --bg:#EEF2EF; --card:#FFFFFF; --ink:#0F2A2C; --muted:#5F7072; --line:#DCE3DF;
-    --pine:#0F3F3E; --pine-2:#166058;
-    --jade:#12896C; --jade-soft:#DDF3EA;
-    --persimmon:#D4572E; --persimmon-soft:#FBE6DD;
-    --amber:#D99A17; --amber-soft:#FBF0D5;
-    --blue:#3E7BC4;
-    --chip:#F0F4F1; --chip-on:#0F2A2C; --chip-on-ink:#FFFFFF;
-    --shadow:0 1px 2px rgba(15,42,44,.05), 0 10px 28px -14px rgba(15,42,44,.16);
+    --bg:#F4F7FC; --card:#FFFFFF; --ink:#0F1C36; --muted:#334155; --line:#DCE4F2;
+    --pine:#0B2D71; --pine-2:#14459E;
+    --jade:#14459E; --jade-soft:#EEF2FA;
+    --persimmon:#B45309; --persimmon-soft:#FDF0E3;
+    --amber:#C9A24B; --amber-soft:#FBF5E6;
+    --blue:#14459E;
+    --chip:#EEF2FA; --chip-on:#0B2D71; --chip-on-ink:#FFFFFF;
+    --shadow:0 1px 2px rgba(11,45,113,.05), 0 10px 28px -14px rgba(11,45,113,.16);
     --r:18px;
     --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
   }
   @media (prefers-color-scheme: dark){
-    :root{ --bg:#0D1718; --card:#142224; --ink:#E8EEEC; --muted:#93A5A4; --line:#223436;
-      --jade:#3DBF9C; --jade-soft:#173B33; --persimmon:#EE8A66; --persimmon-soft:#3D2418; --amber:#E7B94D; --amber-soft:#3A2E12;
-      --blue:#7AA9DC;
-      --chip:#1B2A2C; --chip-on:#E8EEEC; --chip-on-ink:#0D1718; --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 28px -14px rgba(0,0,0,.5); }
+    :root{ --bg:#081F4F; --card:#0F2D6B; --ink:#EAF0FA; --muted:#B9C9E8; --line:#26437F;
+      --jade:#3C6ED6; --jade-soft:#17356F; --persimmon:#F0A26B; --persimmon-soft:#3D2A16; --amber:#E7C57A; --amber-soft:#3A2E12;
+      --blue:#8FB4F5;
+      --chip:#17356F; --chip-on:#EAF0FA; --chip-on-ink:#081F4F; --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 28px -14px rgba(0,0,0,.5); }
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -299,7 +307,7 @@
   .fine{font-size:12px;color:var(--muted);margin:12px 0 0;line-height:1.55}
   .toast{position:fixed;left:50%;bottom:172px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:40;box-shadow:var(--shadow)}
   .toast.show{opacity:1}
-  .bar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));background:var(--pine);color:#fff;border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;z-index:10;box-shadow:0 12px 30px -10px rgba(15,42,44,.5)}
+  .bar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));background:linear-gradient(120deg,var(--pine) 0%,var(--pine-2) 100%);color:#fff;border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;z-index:10;box-shadow:0 12px 30px -10px rgba(11,45,113,.5);border-top:2px solid #C9A24B}
   .bar-top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-width:0}
   .bar-num{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em;display:flex;align-items:baseline;gap:4px}
   .bar-num em{font-style:normal;font-size:12px;font-weight:600;opacity:.75}
@@ -343,7 +351,7 @@
   .t-freq{font-size:30px;font-weight:800;margin:12px 0 2px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
   .t-freq small{font-size:15px;color:var(--muted);font-weight:600}
   .t-sub{font-size:12px;color:var(--muted);margin-bottom:8px}
-  .hearbtn{width:160px;height:160px;border-radius:50%;border:0;background:radial-gradient(circle at 34% 30%, var(--pine-2), var(--pine));color:#fff;font-size:21px;font-weight:800;cursor:pointer;box-shadow:0 14px 34px -10px rgba(15,63,62,.55);transition:transform .08s;margin:4px 0 6px;position:relative}
+  .hearbtn{width:160px;height:160px;border-radius:50%;border:0;background:radial-gradient(circle at 34% 30%, var(--pine-2), var(--pine));color:#fff;font-size:21px;font-weight:800;cursor:pointer;box-shadow:0 14px 34px -10px rgba(11,45,113,.55);transition:transform .08s;margin:4px 0 6px;position:relative}
   .hearbtn:active{transform:scale(.95)}
   .hearbtn.playing::after{content:"";position:absolute;inset:-11px;border-radius:50%;border:3px solid var(--jade);animation:ring 1.1s ease-out infinite}
   @keyframes ring{0%{transform:scale(.92);opacity:.9}100%{transform:scale(1.14);opacity:0}}
@@ -372,7 +380,7 @@
   /* ── 브랜딩 · 상담 전환 ── */
   .byline{margin:10px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
   .byline b{color:var(--ink);font-weight:700}
-  .topcall{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:10px 18px;border-radius:999px;background:var(--jade);color:#fff;text-decoration:none;font-size:13.5px;font-weight:800;letter-spacing:-.01em;box-shadow:0 8px 18px -8px rgba(18,137,108,.7)}
+  .topcall{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:10px 18px;border-radius:999px;background:var(--jade);color:#fff;text-decoration:none;font-size:13.5px;font-weight:800;letter-spacing:-.01em;box-shadow:0 8px 18px -8px rgba(20,69,158,.6)}
   .topcall:active{transform:scale(.98)}
   .pdy-cta{background:linear-gradient(160deg,var(--pine) 0%,var(--pine-2) 100%);color:#fff;border-radius:var(--r);padding:20px 18px;box-shadow:var(--shadow)}
   .pdy-cta .cta-t{font-size:16px;font-weight:800;letter-spacing:-.01em;margin:0 0 8px}
@@ -578,6 +586,8 @@
   <footer>
     <span class="who">노무법인 이산 산재보상센터</span> · 이사·센터장 박도연 공인노무사<br>
     상담 ☎ <a href="tel:16705475" style="color:inherit;font-weight:700">1670-5475</a> · <a href="hearing-loss.html" style="color:inherit">소음성 난청 인정 기준</a> · <a href="index.html" style="color:inherit">가이드 전체</a><br>
+    전국 45개 지사 · 공인노무사 75명 · 전체 임직원 396명 · 산재보상센터 공인노무사 66명·구성원 343명 (2026.10.31 기준)<br>
+    ★ 고용노동부 선정 2026 대한민국 일자리 으뜸기업 — 노무법인 이산 (법인 수상) · 암·과로 산재 연구소 운영<br>
     통계 기준 2024~2025년 · 최종 업데이트 2026. 12. 18.
     <span class="disc">본 프로그램은 참고용 자가 테스트이며 의료기기·의학적 진단이나 법적 효력이 없습니다. 실제 산재 승인 여부와 장해등급은 근로복지공단 심사 및 의학적 판정에 따라 달라집니다.</span>
   </footer>

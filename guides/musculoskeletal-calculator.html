@@ -6,12 +6,14 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="근골격계 승인율">
-    <meta name="theme-color" content="#0C0E14">
+    <meta name="theme-color" content="#0B2D71">
     <title>산재 근골격계 승인율 계산기 — 허리·무릎·어깨·손목 직업병 인정 가능성 | 박도연 공인노무사</title>
     <meta name="description" content="성별·연령·직종·상병·판정위원회와 근속연수를 넣으면 2024년 업무상질병판정위원회 지역별 인정률 기준으로 허리디스크·무릎·어깨 회전근개·팔꿈치·손목 등 근골격계 산재 승인 가능성을 계산합니다. 산재전문 노무사 박도연(노무법인 이산 산재보상센터장)이 만든 참고용 자가진단 프로그램입니다.">
     <meta name="author" content="박도연">
     <meta name="robots" content="index,follow,max-image-preview:large">
     <link rel="canonical" href="https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="all">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:site_name" content="박도연 공인노무사 · 노무법인 이산 산재보상센터">
@@ -44,7 +46,14 @@
         "@type": "Organization",
         "name": "노무법인 이산 산재보상센터",
         "telephone": "+82-1670-5475",
-        "url": "https://pdy8691-beep.github.io/Doyeonpark/"
+        "url": "https://pdy8691-beep.github.io/Doyeonpark/",
+        "award": "고용노동부 선정 2026 대한민국 일자리 으뜸기업",
+        "numberOfEmployees": {
+          "@type": "QuantitativeValue",
+          "value": 396,
+          "unitText": "전체 임직원 (2026.10.31 기준)",
+          "description": "노무법인 이산 공인노무사 75명 · 전체 임직원 396명 · 전국 지사 45개 · 이산 산재보상센터 산재전문 공인노무사 66명 · 센터 전체 구성원 343명 · 암·과로 산재 연구소 운영 (2026.10.31 기준)"
+        }
       },
       "mainEntity": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html#calculator" },
       "hasPart": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html#faq" }
@@ -128,34 +137,37 @@
 }
     </script>
     <style>
+        /* 노무법인 이산 공식 팔레트 — 2026-12-18 리뉴얼 */
         :root {
-            --bg: #0C0E14;
-            --surface: #14161F;
-            --surface-raised: #1A1D28;
-            --border: rgba(255,255,255,0.06);
-            --border-active: rgba(80,130,230,0.5);
-            --text: #D8DCE8;
-            --text-dim: #6B7190;
-            --text-muted: #3E4460;
-            --accent: #5082E6;
-            --accent-soft: rgba(80,130,230,0.12);
-            --green: #2EBD8E;
-            --green-bg: rgba(46,189,142,0.1);
-            --yellow: #E0A830;
-            --yellow-bg: rgba(224,168,48,0.1);
-            --orange: #D97035;
-            --orange-bg: rgba(217,112,53,0.1);
-            --red: #D94545;
-            --red-bg: rgba(217,69,69,0.1);
+            --bg: #F4F7FC;
+            --surface: #FFFFFF;
+            --surface-raised: #EEF2FA;
+            --border: #DCE4F2;
+            --border-active: #14459E;
+            --text: #0F1C36;
+            --text-dim: #334155;
+            --text-muted: #5B6B84;
+            --accent: #14459E;
+            --accent-soft: #EEF2FA;
+            --navy: #0B2D71;
+            --green: #1B7F4F;
+            --green-bg: #E8F6EE;
+            --yellow: #9A6B00;
+            --yellow-bg: #FBF3DC;
+            --orange: #B45309;
+            --orange-bg: #FDF0E3;
+            --red: #C0392B;
+            --red-bg: #FDECEA;
             --radius: 14px;
             --radius-sm: 10px;
             --safe-top: env(safe-area-inset-top, 0px);
             --safe-bottom: env(safe-area-inset-bottom, 0px);
+            --font: "Pretendard Variable", Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
         }
         * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
         html { background: var(--bg); }
         body {
-            font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+            font-family: var(--font);
             background: var(--bg); color: var(--text);
             min-height: 100vh; min-height: -webkit-fill-available;
             display: flex; justify-content: center; align-items: flex-start;
@@ -164,7 +176,7 @@
         }
         body::before {
             content:''; position:fixed; inset:0;
-            background: radial-gradient(ellipse 70% 40% at 50% 0%, rgba(80,130,230,0.06), transparent);
+            background: radial-gradient(ellipse 70% 40% at 50% 0%, rgba(20,69,158,0.07), transparent);
             pointer-events:none; z-index:0;
         }
         .app { width:100%; max-width:460px; position:relative; z-index:1; }
@@ -236,7 +248,7 @@
 
         .btn {
             display:block; width:100%; padding:16px;
-            background:linear-gradient(135deg, var(--accent), #3D6AD4);
+            background:linear-gradient(135deg, var(--navy), var(--accent));
             color:#fff; border:none; border-radius:var(--radius-sm);
             font-family:inherit; font-size:16px; font-weight:700;
             text-align:center; cursor:pointer; -webkit-appearance:none;
@@ -271,16 +283,16 @@
             font-size:9px; color:var(--text-muted); font-weight:600; margin-bottom:6px;
         }
         .bar-markers .current { font-size:11px; font-weight:700; }
-        .bt { height:6px; background:rgba(255,255,255,.05); border-radius:3px; overflow:hidden; position:relative; }
-        .bt::before { content:''; position:absolute; left:50%; top:0; bottom:0; width:1px; background:rgba(255,255,255,.08); }
+        .bt { height:6px; background:#E3EAF7; border-radius:3px; overflow:hidden; position:relative; }
+        .bt::before { content:''; position:absolute; left:50%; top:0; bottom:0; width:1px; background:rgba(11,45,113,.14); }
         .bf { height:100%; border-radius:3px; width:0; transition:width .8s cubic-bezier(.16,1,.3,1) .15s; }
 
         .bd { border-top:1px solid var(--border); padding:14px 20px 18px; }
         .bdt { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--text-muted); margin-bottom:10px; }
         .br { display:grid; grid-template-columns:70px 1fr 36px; align-items:center; gap:8px; padding:7px 0; }
-        .br:not(:last-child) { border-bottom:1px solid rgba(255,255,255,.025); }
+        .br:not(:last-child) { border-bottom:1px solid rgba(11,45,113,.07); }
         .br .l { font-size:12px; color:var(--text-dim); }
-        .br .bar-wrap { height:4px; background:rgba(255,255,255,.05); border-radius:2px; overflow:hidden; }
+        .br .bar-wrap { height:4px; background:#E3EAF7; border-radius:2px; overflow:hidden; }
         .br .bar-inner { height:100%; border-radius:2px; width:0; transition:width .6s cubic-bezier(.16,1,.3,1); }
         .br .v { font-size:13px; font-weight:700; text-align:right; font-variant-numeric:tabular-nums; }
 
@@ -310,12 +322,12 @@
             display:inline-flex; align-items:center; justify-content:center; gap:6px;
             margin-top:12px; padding:10px 20px; border-radius:999px;
             background:var(--accent-soft); border:1px solid var(--border-active);
-            color:#9DBBF5; font-size:12.5px; font-weight:800; text-decoration:none;
+            color:var(--accent); font-size:12.5px; font-weight:800; text-decoration:none;
             letter-spacing:-.1px;
         }
         .pdy-topcall:active { transform:scale(.98); }
 
-        .pdy-cta { padding:18px 20px 20px; border-top:1px solid var(--border); background:rgba(80,130,230,.05); }
+        .pdy-cta { padding:18px 20px 20px; border-top:1px solid var(--border); background:#F4F7FC; }
         .pdy-cta-t { font-size:14px; font-weight:800; letter-spacing:-.3px; margin-bottom:7px; }
         .pdy-cta-d { font-size:11.5px; color:var(--text-dim); line-height:1.7; margin-bottom:12px; }
         .pdy-cta-d b { color:var(--text); font-weight:700; }
@@ -324,7 +336,7 @@
             background:var(--accent); color:#fff; text-decoration:none;
             font-size:14.5px; font-weight:800; letter-spacing:-.2px;
             padding:13px 18px; border-radius:12px;
-            box-shadow:0 8px 20px -8px rgba(80,130,230,.7);
+            box-shadow:0 8px 20px -8px rgba(20,69,158,.45);
         }
         .pdy-call:active { transform:scale(.985); }
         .pdy-sub-t { font-size:10px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--text-muted); margin:20px 0 10px; padding:0 20px; }
@@ -338,22 +350,22 @@
 
         .pdy-foot { text-align:center; margin-top:18px; font-size:10.5px; color:var(--text-muted); line-height:1.8; }
         .pdy-foot b { color:var(--text-dim); font-weight:700; }
-        .pdy-foot a { color:var(--text-dim); text-decoration:none; border-bottom:1px solid rgba(255,255,255,.12); }
+        .pdy-foot a { color:var(--text-dim); text-decoration:none; border-bottom:1px solid var(--border); }
         .pdy-foot .note { display:block; margin-top:8px; padding:0 4px; color:var(--text-muted); }
 
         /* ── 전환 퍼널: 구간별 안내 · 결과 복사 · 하단 고정 CTA ── */
         .pdy-tier { font-size:12.5px; font-weight:600; line-height:1.65; border-radius:10px; padding:10px 12px; margin:0 0 12px; border:1px solid transparent; text-align:left; }
         .pdy-tier b { font-weight:800; }
-        .pdy-tier.t-high { color:#CDEBD3; background:rgba(74,190,120,.14); border-color:rgba(120,220,150,.38); }
-        .pdy-tier.t-mid  { color:#FBEFC4; background:rgba(230,190,60,.13); border-color:rgba(230,190,60,.38); }
-        .pdy-tier.t-low  { color:#F8D3CA; background:rgba(230,110,80,.13); border-color:rgba(230,110,80,.38); }
-        .pdy-copy { display:block; width:100%; margin-top:10px; padding:12px 16px; border-radius:12px; font-family:inherit; font-size:14px; font-weight:800; letter-spacing:-.2px; color:#fff; background:rgba(255,255,255,.12); border:1px solid var(--border-active); cursor:pointer; -webkit-appearance:none; transition:transform .12s; }
+        .pdy-tier.t-high { color:#1B6E3C; background:#EAF6EE; border-color:#B7DFC4; }
+        .pdy-tier.t-mid  { color:#7A5A00; background:#FBF5E6; border-color:#E6D29A; }
+        .pdy-tier.t-low  { color:#A33A1E; background:#FDF0EB; border-color:#F0C4B4; }
+        .pdy-copy { display:block; width:100%; margin-top:10px; padding:12px 16px; border-radius:12px; font-family:inherit; font-size:14px; font-weight:800; letter-spacing:-.2px; color:var(--accent); background:var(--accent-soft); border:1px solid var(--border-active); cursor:pointer; -webkit-appearance:none; transition:transform .12s; }
         .pdy-copy:active { transform:scale(.985); }
         .pdy-copy-note { font-size:11px; color:var(--text-dim); line-height:1.6; margin:8px 0 0; text-align:center; }
-        .pdy-fixed { position:fixed; left:0; right:0; bottom:0; z-index:50; display:none; gap:8px; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); background:rgba(12,14,20,.96); border-top:1px solid var(--border-active); }
+        .pdy-fixed { position:fixed; left:0; right:0; bottom:0; z-index:50; display:none; gap:8px; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); background:#fff; border-top:2px solid #C9A24B; box-shadow:0 -6px 18px rgba(11,45,113,.14); }
         .pdy-fixed a, .pdy-fixed button { flex:1; display:flex; align-items:center; justify-content:center; gap:5px; font-family:inherit; font-size:13px; font-weight:800; letter-spacing:-.3px; text-decoration:none; padding:12px 6px; border-radius:11px; white-space:nowrap; }
         .pdy-fixed .fb-call { background:var(--accent); color:#fff; }
-        .pdy-fixed .fb-copy { background:rgba(255,255,255,.14); color:#fff; border:1px solid var(--border-active); cursor:pointer; -webkit-appearance:none; }
+        .pdy-fixed .fb-copy { background:var(--accent-soft); color:var(--navy); border:1px solid var(--border-active); cursor:pointer; -webkit-appearance:none; }
         .pdy-fixed .fb-copy:active { transform:scale(.985); }
         @media(max-width:860px){ .pdy-fixed{display:flex} body{padding-bottom:calc(72px + env(safe-area-inset-bottom))} }
     </style>
@@ -532,7 +544,8 @@
     <div class="pdy-foot">
         <b>노무법인 이산 산재보상센터</b> · 이사·센터장 박도연 공인노무사<br>
         상담 <a href="tel:16705475">1670-5475</a> · <a href="index.html">산재 인정 기준 가이드 전체 보기</a><br>
-        전국 45개 지사 · 공인노무사 60명 이상
+        전국 45개 지사 · 공인노무사 75명 · 전체 임직원 396명 · 산재보상센터 공인노무사 66명·구성원 343명 (2026.10.31 기준)<br>
+        ★ 고용노동부 선정 2026 대한민국 일자리 으뜸기업 — 노무법인 이산 (법인 수상) · 암·과로 산재 연구소 운영
         <span class="note">
             본 프로그램은 참고용 자가 테스트이며 의료기기·의학적 진단이나 법적 효력이 없습니다.
             실제 산재 승인 여부와 장해등급은 근로복지공단 심사 및 의학적 판정에 따라 달라집니다.
