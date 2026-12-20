@@ -33,7 +33,7 @@
       "description": "헤드폰으로 4~7분 만에 좌·우 귀 순음청력을 확인하고, 병원 6분법 수치를 넣으면 예상 장해등급까지 추정하는 산재 소음성 난청 승인율 계산기입니다.",
       "inLanguage": "ko-KR",
       "datePublished": "2026-12-17T23:25:00+09:00",
-      "dateModified": "2026-12-18T11:10:00+09:00",
+      "dateModified": "2026-12-20T17:20:00+09:00",
       "isPartOf": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#webpage" },
       "about": { "@type": "MedicalCondition", "name": "소음성 난청" },
       "author": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person" },
@@ -313,11 +313,13 @@
   .bar-num em{font-style:normal;font-size:12px;font-weight:600;opacity:.75}
   .bar-sub{font-size:12px;opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
   .bar-jump{font-size:12px;font-weight:700;text-decoration:none;color:#fff;opacity:.85;border:1px solid rgba(255,255,255,.3);padding:6px 11px;border-radius:999px;flex:none}
-  .bar-cta{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .bar-cta a, .bar-cta button{display:flex;align-items:center;justify-content:center;gap:4px;font-family:inherit;font-size:12.5px;font-weight:800;text-decoration:none;padding:11px 6px;border-radius:11px;letter-spacing:-.02em;white-space:nowrap}
+  .bar-cta{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:5px}
+  .bar-cta a, .bar-cta button{display:flex;align-items:center;justify-content:center;gap:3px;font-family:inherit;font-size:11.5px;font-weight:800;text-decoration:none;padding:11px 4px;border-radius:11px;letter-spacing:-.02em;white-space:nowrap;min-width:0}
   .bar-cta .b-call{background:#fff;color:var(--pine)}
+  .bar-cta .b-share{background:#F6E7BE;color:#7A5A16;border:1px solid #C9A24B;cursor:pointer;-webkit-appearance:none}
   .bar-cta .b-copy{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.32);cursor:pointer;-webkit-appearance:none}
   .bar-cta a:active, .bar-cta button:active{transform:scale(.985)}
+  @media (max-width:359px){ .bar-cta a, .bar-cta button{font-size:11px;padding:11px 2px} }
   footer{margin-top:28px;font-size:12px;color:var(--muted);line-height:1.6;text-align:center}
 
   /* 검사 오버레이 */
@@ -399,6 +401,17 @@
   .pdy-cta .cta-copy{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:9px;padding:12px 16px;border-radius:12px;font-family:inherit;font-size:14px;font-weight:800;color:#fff;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.32);cursor:pointer;-webkit-appearance:none}
   .pdy-cta .cta-copy:active{transform:scale(.985)}
   .pdy-cta .cta-copy-note{margin:9px 0 0;font-size:11.5px;line-height:1.6;color:rgba(255,255,255,.72);text-align:center}
+  .pdy-cta .cta-share{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:9px;padding:12px 16px;border-radius:12px;font-family:inherit;font-size:14px;font-weight:800;color:#0B2D71;background:#F6E7BE;border:1.5px solid #C9A24B;cursor:pointer;-webkit-appearance:none}
+  .pdy-cta .cta-share:active{transform:scale(.985)}
+  .pdy-cta .cta-family{margin-top:12px;padding:12px 13px;border:1.5px solid rgba(201,162,75,.65);border-radius:12px;background:rgba(201,162,75,.12);text-align:left}
+  .pdy-cta .cta-family strong{display:block;font-size:13px;font-weight:800;color:#F6E7BE;margin-bottom:4px}
+  .pdy-cta .cta-family p{margin:0;font-size:12px;line-height:1.65;color:rgba(255,255,255,.88)}
+  .share-manual{position:fixed;inset:0;z-index:120;background:rgba(8,31,79,.58);display:flex;align-items:center;justify-content:center;padding:18px}
+  .share-manual-box{width:100%;max-width:460px;background:var(--card);border-radius:16px;padding:18px 16px 14px;box-shadow:var(--shadow)}
+  .share-manual-box strong{display:block;font-size:16px;font-weight:800;color:var(--ink);margin-bottom:6px}
+  .share-manual-box p{margin:0 0 10px;font-size:13px;line-height:1.55;color:var(--muted)}
+  .share-manual-box textarea{width:100%;min-height:190px;border:1.5px solid var(--line);border-radius:10px;padding:10px 11px;font-family:inherit;font-size:16px;line-height:1.5;color:var(--ink);background:var(--bg);resize:vertical}
+  .share-manual-box button{display:block;width:100%;margin-top:10px;padding:11px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-family:inherit;font-size:14px;font-weight:800;cursor:pointer}
   footer .who{color:var(--ink);font-weight:700}
   footer .disc{display:block;margin:8px auto 0;max-width:58ch;font-size:11.5px;line-height:1.7}
 </style>
@@ -570,8 +583,13 @@
         <p class="cta-tier" id="r-tier">답변을 고르면 구간에 맞는 안내가 표시됩니다.</p>
         <p class="cta-d">같은 청력 수치라도 소음 노출 직업력·감별 진단·검사 시점에 따라 결론이 갈립니다. <b>노무법인 이산 이사·산재보상센터장·암·과로 산재 연구소장 박도연 공인노무사</b>가 사건 경위와 검사지를 직접 보고 무료로 검토합니다.</p>
         <a class="cta-call" href="tel:16705475">☎ 1670-5475 무료 상담</a>
-        <button type="button" class="cta-copy" id="btn-copy">📋 내 결과 복사하기</button>
+        <button type="button" class="cta-share" id="btn-share"><span aria-hidden="true">📲</span> 가족에게 보내기</button>
+        <button type="button" class="cta-copy" id="btn-copy"><span aria-hidden="true">📋</span> 내 결과 복사하기</button>
         <p class="cta-copy-note">복사한 결과는 문자(1670-5475)로 보내거나 전화 상담 때 그대로 전달하면 무료 검토를 받을 수 있습니다.</p>
+        <div class="cta-family">
+          <strong>💌 부모님·가족에게 보내기</strong>
+          <p>부모님·가족이 예전 소음 현장·중장비 작업을 하셨다면, 이 링크를 바로 보내 간이 청력 체크와 예상 승인 가능성을 함께 확인한 뒤 1670-5475로 무료 검토를 받아보세요. 간이 청력 체크는 참고용이며 의료기관 검사를 대신하지 않습니다.</p>
+        </div>
         <div class="cta-links">
           <a href="hearing-loss-calculator.html">난청 장해등급 계산기(6분법)</a>
           <a href="disability-calculator.html">장해보상금 계산기</a>
@@ -588,7 +606,7 @@
     상담 ☎ <a href="tel:16705475" style="color:inherit;font-weight:700">1670-5475</a> · <a href="hearing-loss.html" style="color:inherit">소음성 난청 인정 기준</a> · <a href="index.html" style="color:inherit">가이드 전체</a><br>
     전국 45개 지사 · 공인노무사 75명 · 전체 임직원 396명 · 산재보상센터 공인노무사 66명·구성원 343명 (2026.10.31 기준)<br>
     ★ 고용노동부 선정 2026 대한민국 일자리 으뜸기업 — 노무법인 이산 (법인 수상) · 암·과로 산재 연구소(소장 박도연) 운영<br>
-    통계 기준 2024~2025년 · 최종 업데이트 2026. 12. 18.
+    통계 기준 2024~2025년 · 최종 업데이트 2026. 12. 20.
     <span class="disc">본 프로그램은 참고용 자가 테스트이며 의료기기·의학적 진단이나 법적 효력이 없습니다. 실제 산재 승인 여부와 장해등급은 근로복지공단 심사 및 의학적 판정에 따라 달라집니다.</span>
   </footer>
 </div>
@@ -600,8 +618,9 @@
   </div>
   <div class="bar-sub" id="bar-sub"></div>
   <div class="bar-cta">
-    <a class="b-call" href="tel:16705475">☎ 1670-5475 무료 전화상담</a>
-    <button class="b-copy" id="btn-copy-bar" type="button">📋 내 결과 복사하기</button>
+    <a class="b-call" href="tel:16705475" aria-label="1670-5475 무료 전화상담">☎ 1670-5475</a>
+    <button class="b-share" id="btn-share-bar" type="button" aria-label="가족에게 결과 공유"><span aria-hidden="true">📲</span> 공유</button>
+    <button class="b-copy" id="btn-copy-bar" type="button" aria-label="결과 복사"><span aria-hidden="true">📋</span> 복사</button>
   </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
@@ -1133,14 +1152,93 @@ const HEAR = (function(){
     lines.push('참고용 추정치 · 간이 청력 체크는 진단이 아님 · 노무법인 이산 산재보상센터');
     return lines.join('\n');
   }
-  function toast(m){ const t = $('toast'); t.textContent = m; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1900); }
-  async function copy(text, ok){
-    try { await navigator.clipboard.writeText(text); toast(ok); }
-    catch (e) {
-      const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); toast(ok); } catch (e2) { toast('복사할 수 없는 환경입니다'); }
-      document.body.removeChild(ta);
+  let toastT = null;
+  function toast(m){ const t = $('toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
+  let manualEl = null, manualPrev = null, manualKey = null;
+  function closeManual(){
+    if (manualKey) { document.removeEventListener('keydown', manualKey); manualKey = null; }
+    if (manualEl && manualEl.parentNode) manualEl.parentNode.removeChild(manualEl);
+    manualEl = null;
+    if (manualPrev && manualPrev.focus) { try { manualPrev.focus(); } catch (e) {} }
+    manualPrev = null;
+  }
+  function openManualCopy(text){
+    closeManual();
+    manualPrev = document.activeElement;
+    const wrap = document.createElement('div');
+    wrap.className = 'share-manual';
+    wrap.setAttribute('role','dialog'); wrap.setAttribute('aria-modal','true'); wrap.setAttribute('aria-label','직접 복사');
+    wrap.innerHTML = '<div class="share-manual-box"><strong>자동 복사가 되지 않았어요</strong><p>아래 내용을 길게 눌러 전체 선택한 뒤 복사해 주세요. 카카오톡·문자 창에 붙여넣어 보내면 됩니다.</p><textarea readonly aria-label="공유할 내용"></textarea><button type="button">닫기</button></div>';
+    const ta = wrap.querySelector('textarea');
+    ta.value = text;
+    wrap.addEventListener('click', (e) => { if (e.target === wrap || e.target.tagName === 'BUTTON') closeManual(); });
+    manualKey = (e) => { if (e.key === 'Escape' || e.keyCode === 27) closeManual(); };
+    document.addEventListener('keydown', manualKey);
+    document.body.appendChild(wrap);
+    manualEl = wrap;
+    ta.focus();
+    try { ta.setSelectionRange(0, text.length); } catch (e) {}
+  }
+  function legacyCopy(text){
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly','');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+    document.body.appendChild(ta); ta.select();
+    try { ta.setSelectionRange(0, text.length); } catch (e) {}
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copy(text, ok){
+    const done = () => { if (ok) toast(ok); return true; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(done, () => {
+        if (legacyCopy(text)) return done();
+        openManualCopy(text); return false;
+      });
     }
+    if (legacyCopy(text)) return Promise.resolve(done());
+    openManualCopy(text); return Promise.resolve(false);
+  }
+  function shareUrl(){ return location.origin + location.pathname; }
+  function flashBtn(btn, msg){
+    if (!btn) return;
+    if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.innerHTML);
+    btn.textContent = msg;
+    clearTimeout(btn._flashTimer);
+    btn._flashTimer = setTimeout(() => { btn.innerHTML = btn.getAttribute('data-label'); }, 2600);
+  }
+  function shareCopyFallback(text, btn){
+    copy(text, null).then((ok) => {
+      if (ok) { toast('링크와 결과를 복사했어요. 카카오톡·문자 창에 붙여넣어 보내세요.'); flashBtn(btn, '✅ 복사 완료'); }
+    });
+  }
+  function doShare(btn){
+    if (btn && btn.getAttribute('data-busy')) return;
+    const url = shareUrl();
+    const text = (summaryText() || '').trim() || '산재 소음성 난청 승인율 계산기 — 간이 청력 체크와 문진으로 예상 승인 가능성을 참고로 확인해 볼 수 있습니다.\n문의: 1670-5475 (공인노무사 박도연 · 노무법인 이산)';
+    const data = { title: '산재 소음성 난청 승인율 계산기 | 공인노무사 박도연', text: text, url: url };
+    const both = data.text + '\n\n' + url;
+    let canUse = false;
+    try { canUse = !!navigator.share && (!navigator.canShare || navigator.canShare(data)); } catch (e) { canUse = false; }
+    if (!canUse) { shareCopyFallback(both, btn); return; }
+    if (btn) btn.setAttribute('data-busy', '1');
+    const busyTimer = setTimeout(() => { if (btn) btn.removeAttribute('data-busy'); }, 10000);
+    const settle = () => { clearTimeout(busyTimer); if (btn) btn.removeAttribute('data-busy'); };
+    let p;
+    try { p = navigator.share(data); } catch (e) {
+      settle();
+      if (e && e.name === 'AbortError') return;
+      shareCopyFallback(both, btn); return;
+    }
+    if (p && typeof p.then === 'function') {
+      p.then(() => { settle(); }, (err) => {
+        settle();
+        if (err && err.name === 'AbortError') return;
+        shareCopyFallback(both, btn);
+      });
+    } else { settle(); }
   }
 
   /* ---------- 병원 결과 수동 입력 ---------- */
@@ -1339,9 +1437,23 @@ const HEAR = (function(){
     $('mn-R').value = ''; $('mn-L').value = '';
     render(); toast('처음 상태로 되돌렸습니다');
   });
-  $('btn-copy').addEventListener('click', () => copy(summaryText(), '결과 설명을 복사했습니다 — 문자·전화로 보내세요'));
+  $('btn-copy').setAttribute('data-label', $('btn-copy').innerHTML);
+  $('btn-copy').addEventListener('click', () => copy(summaryText() + '\n' + shareUrl(), '결과 설명을 복사했습니다 — 문자·전화로 보내세요'));
   const btnCopyBar = document.getElementById('btn-copy-bar');
-  if (btnCopyBar) btnCopyBar.addEventListener('click', () => copy(summaryText(), '결과를 복사했습니다 — 문자·전화로 보내세요'));
+  if (btnCopyBar) { btnCopyBar.setAttribute('data-label', btnCopyBar.innerHTML); btnCopyBar.addEventListener('click', () => copy(summaryText() + '\n' + shareUrl(), '결과를 복사했습니다 — 문자·전화로 보내세요')); }
+  const btnShare = $('btn-share');
+  const btnShareBar = $('btn-share-bar');
+  [btnShare, btnShareBar].forEach(b => { if (b) b.addEventListener('click', () => doShare(b)); });
+  if (!navigator.share) {
+    [btnShare, btnShareBar].forEach(b => {
+      if (!b) return;
+      b.textContent = b === btnShareBar ? '🔗 링크복사' : '🔗 결과·링크 복사';
+      b.setAttribute('data-label', b.innerHTML);
+      b.removeAttribute('aria-label');
+    });
+  } else {
+    [btnShare, btnShareBar].forEach(b => { if (b) b.setAttribute('data-label', b.innerHTML); });
+  }
 
   render();
 })();

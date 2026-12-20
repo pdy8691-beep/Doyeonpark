@@ -38,7 +38,7 @@
       "description": "성별·연령·직종·상병·판정위원회와 근속연수를 넣으면 2024년 업무상질병판정위원회 지역별 인정률 기준으로 근골격계 산재 승인 가능성을 계산합니다.",
       "inLanguage": "ko-KR",
       "datePublished": "2026-12-17T23:25:00+09:00",
-      "dateModified": "2026-12-18T11:10:00+09:00",
+      "dateModified": "2026-12-20T17:20:00+09:00",
       "isPartOf": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#webpage" },
       "about": { "@type": "MedicalCondition", "name": "근골격계 직업성 질환" },
       "author": { "@id": "https://pdy8691-beep.github.io/Doyeonpark/#person" },
@@ -367,6 +367,25 @@
         .pdy-fixed .fb-call { background:var(--accent); color:#fff; }
         .pdy-fixed .fb-copy { background:var(--accent-soft); color:var(--navy); border:1px solid var(--border-active); cursor:pointer; -webkit-appearance:none; }
         .pdy-fixed .fb-copy:active { transform:scale(.985); }
+        /* ── 가족 공유 · 직접 복사 (2026-12-20) ── */
+        .pdy-share { display:flex; align-items:center; justify-content:center; gap:6px; width:100%; margin-top:10px; padding:12px 16px; border-radius:12px; font-family:inherit; font-size:14px; font-weight:800; letter-spacing:-.2px; color:#0B2D71; background:#FBF5E6; border:1.5px solid #C9A24B; cursor:pointer; -webkit-appearance:none; transition:transform .12s; }
+        .pdy-share:active { transform:scale(.985); }
+        .pdy-family { margin-top:12px; padding:12px 13px; border:1.5px solid rgba(201,162,75,.65); border-radius:12px; background:rgba(201,162,75,.12); text-align:left; }
+        .pdy-family strong { display:block; font-size:13px; font-weight:800; color:#F6E7BE; margin-bottom:4px; }
+        .pdy-family p { margin:0; font-size:12px; line-height:1.65; color:rgba(255,255,255,.88); }
+        .pdy-fixed { gap:6px; padding:10px 10px calc(10px + env(safe-area-inset-bottom)); }
+        .pdy-fixed a, .pdy-fixed button { font-size:12px; padding:11px 4px; gap:3px; min-width:0; }
+        @media(max-width:359px){ .pdy-fixed a, .pdy-fixed button{font-size:11px;padding:11px 2px} }
+        .pdy-fixed .fb-call { flex:1.55; }
+        .pdy-fixed .fb-share { flex:1; background:#FBF5E6; color:#7A5A16; border:1.5px solid #C9A24B; cursor:pointer; -webkit-appearance:none; }
+        .pdy-fixed .fb-share:active { transform:scale(.985); }
+        .pdy-fixed .fb-copy { flex:1; }
+        .share-manual { position:fixed; inset:0; z-index:120; background:rgba(8,31,79,.58); display:flex; align-items:center; justify-content:center; padding:18px; }
+        .share-manual-box { width:100%; max-width:440px; background:#fff; border-radius:16px; padding:18px 16px 14px; box-shadow:0 18px 44px rgba(8,31,79,.4); }
+        .share-manual-box strong { display:block; font-size:15px; font-weight:800; color:#0B2D71; margin-bottom:6px; }
+        .share-manual-box p { margin:0 0 10px; font-size:13px; line-height:1.55; color:#334155; }
+        .share-manual-box textarea { width:100%; min-height:190px; border:1.5px solid #DCE4F2; border-radius:10px; padding:10px 11px; font-family:inherit; font-size:16px; line-height:1.5; color:#0F1C36; background:#F4F7FC; resize:vertical; }
+        .share-manual-box button { display:block; width:100%; margin-top:10px; padding:11px 14px; border-radius:10px; border:1.5px solid #C7D3E8; background:#fff; color:#0B2D71; font-family:inherit; font-size:14px; font-weight:800; cursor:pointer; }
         @media(max-width:860px){ .pdy-fixed{display:flex} body{padding-bottom:calc(72px + env(safe-area-inset-bottom))} }
     </style>
 </head>
@@ -524,8 +543,13 @@
                 <b>노무법인 이산 이사·산재보상센터장·암·과로 산재 연구소장 박도연 공인노무사</b>가 사건 경위와 진단서를 직접 보고 무료로 검토합니다.
             </p>
             <a class="pdy-call" href="tel:16705475">☎ 1670-5475 무료 상담</a>
-            <button class="pdy-copy" id="pdyCopy" type="button">📋 내 결과 복사하기</button>
+            <button class="pdy-share" id="pdyShare" type="button"><span aria-hidden="true">📲</span> 가족에게 보내기</button>
+            <button class="pdy-copy" id="pdyCopy" type="button"><span aria-hidden="true">📋</span> 내 결과 복사하기</button>
             <p class="pdy-copy-note">복사한 결과는 문자(1670-5475)로 보내거나 전화 상담 때 그대로 전달하면 무료 검토를 받을 수 있습니다.</p>
+            <div class="pdy-family">
+                <strong>💌 부모님·가족에게 보내기</strong>
+                <p>부모님·가족이 예전 무거운 작업·반복 작업으로 허리·무릎·어깨가 불편하다면, 이 링크를 보내 결과를 함께 본 뒤 1670-5475로 무료 검토를 받아보세요. 업무 관련성은 작업 내용·기간·진단에 따라 달라집니다.</p>
+            </div>
         </div>
 
         <div class="pdy-sub-t">이어서 확인하기</div>
@@ -553,9 +577,10 @@
     </div>
 </div>
 
-<div class="pdy-fixed" role="complementary" aria-label="무료 상담">
-    <a class="fb-call" href="tel:16705475">☎ 1670-5475 무료 전화상담</a>
-    <button class="fb-copy" id="pdyCopyBar" type="button">📋 내 결과 복사하기</button>
+<div class="pdy-fixed" role="complementary" aria-label="무료 상담과 가족 공유">
+    <a class="fb-call" href="tel:16705475" aria-label="1670-5475 무료 전화상담">☎ 1670-5475</a>
+    <button class="fb-share" id="pdyShareBar" type="button" aria-label="가족에게 결과 공유"><span aria-hidden="true">📲</span> 공유</button>
+    <button class="fb-copy" id="pdyCopyBar" type="button" aria-label="결과 복사"><span aria-hidden="true">📋</span> 복사</button>
 </div>
 
 <script>
@@ -874,36 +899,129 @@ function pdySummary(){
     return lines.join('\n');
 }
 
+function pdyLegacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly','');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+    document.body.appendChild(ta); ta.select();
+    try { ta.setSelectionRange(0, text.length); } catch(e){}
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+    return ok;
+}
+function pdyCopyText(text){
+    return new Promise(function(resolve){
+        if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(text).then(function(){ resolve(true); }, function(){ resolve(pdyLegacyCopy(text)); });
+        } else { resolve(pdyLegacyCopy(text)); }
+    });
+}
+var pdyManualEl = null, pdyManualPrev = null, pdyManualKey = null;
+function pdyCloseManual(){
+    if(pdyManualKey){ document.removeEventListener('keydown', pdyManualKey); pdyManualKey = null; }
+    if(pdyManualEl && pdyManualEl.parentNode) pdyManualEl.parentNode.removeChild(pdyManualEl);
+    pdyManualEl = null;
+    if(pdyManualPrev && pdyManualPrev.focus){ try { pdyManualPrev.focus(); } catch(e){} }
+    pdyManualPrev = null;
+}
+function pdyOpenManual(text){
+    pdyCloseManual();
+    pdyManualPrev = document.activeElement;
+    var wrap = document.createElement('div');
+    wrap.className = 'share-manual';
+    wrap.setAttribute('role','dialog');
+    wrap.setAttribute('aria-modal','true');
+    wrap.setAttribute('aria-label','직접 복사');
+    wrap.innerHTML = '<div class="share-manual-box"><strong>자동 복사가 되지 않았어요</strong><p>아래 내용을 길게 눌러 전체 선택한 뒤 복사해 주세요. 카카오톡·문자 창에 붙여넣어 보내면 됩니다.</p><textarea readonly aria-label="공유할 내용"></textarea><button type="button">닫기</button></div>';
+    var ta = wrap.querySelector('textarea');
+    ta.value = text;
+    wrap.addEventListener('click', function(e){ if(e.target === wrap || e.target.tagName === 'BUTTON') pdyCloseManual(); });
+    pdyManualKey = function(e){ if(e.key === 'Escape' || e.keyCode === 27) pdyCloseManual(); };
+    document.addEventListener('keydown', pdyManualKey);
+    document.body.appendChild(wrap);
+    pdyManualEl = wrap;
+    ta.focus();
+    try { ta.setSelectionRange(0, text.length); } catch(e){}
+}
+function pdyFlash(btn, msg){
+    if(!btn) return;
+    if(!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.innerHTML);
+    btn.textContent = msg;
+    clearTimeout(btn._flashTimer);
+    btn._flashTimer = setTimeout(function(){ btn.innerHTML = btn.getAttribute('data-label'); }, 2600);
+}
 function pdyCopyResult(el){
     var btn = el || document.getElementById('pdyCopy');
     if(pdyLastScore === null && typeof calc === 'function') { try { calc(); } catch(e){} }
-    var txt = pdySummary();
-    var original = btn ? btn.textContent : '';
-    function done(){
-        if(!btn) return;
-        btn.textContent = btn.id === 'pdyCopyBar' ? '✅ 복사 완료' : '✅ 복사 완료 — 문자·전화로 보내세요';
-        setTimeout(function(){ btn.textContent = original; }, 2600);
-    }
-    function fallback(){
-        var ta = document.createElement('textarea');
-        ta.value = txt; ta.setAttribute('readonly','');
-        ta.style.cssText = 'position:absolute;left:-9999px;top:0';
-        document.body.appendChild(ta); ta.select();
-        try { document.execCommand('copy'); done(); }
-        catch(e){ alert('복사가 지원되지 않는 브라우저입니다. 결과를 길게 눌러 직접 복사해 주세요.'); }
-        document.body.removeChild(ta);
-    }
-    if(navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(txt).then(done, fallback);
-    } else { fallback(); }
-}
-
-(function(){
-    var ids = ['pdyCopy','pdyCopyBar'];
-    ids.forEach(function(id){
-        var b = document.getElementById(id);
-        if(b) b.addEventListener('click', function(){ pdyCopyResult(b); });
+    var txt = pdySummary() + '\n\n' + pdyShareUrl();
+    pdyCopyText(txt).then(function(ok){
+        if(ok) pdyFlash(btn, '✅ 복사 완료 — 문자·전화로 보내세요');
+        else pdyOpenManual(txt);
     });
+}
+function pdyShareUrl(){ return location.origin + location.pathname; }
+function pdyShareCopyFallback(text, btn){
+    pdyCopyText(text).then(function(ok){
+        if(ok) pdyFlash(btn, '✅ 복사 완료 — 붙여넣어 보내세요');
+        else pdyOpenManual(text);
+    });
+}
+function pdyShareResult(el){
+    var btn = el || document.getElementById('pdyShare');
+    if(pdyLastScore === null && typeof calc === 'function') { try { calc(); } catch(e){} }
+    if(btn && btn.getAttribute('data-busy')) return;
+    var url = pdyShareUrl();
+    var text = (pdySummary() || '').trim() || '산재 근골격계 승인율 계산기 — 직종·상병·근속연수를 넣어 예상 승인 가능성을 참고로 확인해 볼 수 있습니다.\n문의: 1670-5475 (공인노무사 박도연 · 노무법인 이산)';
+    var data = { title: '산재 근골격계 승인율 계산기 | 공인노무사 박도연', text: text, url: url };
+    var both = data.text + '\n\n' + url;
+    var canUse = false;
+    try { canUse = !!navigator.share && (!navigator.canShare || navigator.canShare(data)); } catch(e){ canUse = false; }
+    if(!canUse){ pdyShareCopyFallback(both, btn); return; }
+    if(btn) btn.setAttribute('data-busy','1');
+    var busyTimer = setTimeout(function(){ if(btn) btn.removeAttribute('data-busy'); }, 10000);
+    var settle = function(){ clearTimeout(busyTimer); if(btn) btn.removeAttribute('data-busy'); };
+    var p;
+    try { p = navigator.share(data); } catch(e){
+        settle();
+        if(e && e.name === 'AbortError') return;
+        pdyShareCopyFallback(both, btn); return;
+    }
+    if(p && typeof p.then === 'function'){
+        p.then(function(){ settle(); }, function(err){
+            settle();
+            if(err && err.name === 'AbortError') return;
+            pdyShareCopyFallback(both, btn);
+        });
+    } else { settle(); }
+}
+(function(){
+    var copyIds = ['pdyCopy','pdyCopyBar'];
+    copyIds.forEach(function(id){
+        var b = document.getElementById(id);
+        if(!b) return;
+        if(!b.getAttribute('data-label')) b.setAttribute('data-label', b.innerHTML);
+        b.addEventListener('click', function(){ pdyCopyResult(b); });
+    });
+    var shareIds = ['pdyShare','pdyShareBar'];
+    shareIds.forEach(function(id){
+        var b = document.getElementById(id);
+        if(b) b.addEventListener('click', function(){ pdyShareResult(b); });
+    });
+    if(!navigator.share){
+        shareIds.forEach(function(id){
+            var b = document.getElementById(id);
+            if(!b) return;
+            b.textContent = id === 'pdyShareBar' ? '🔗 링크복사' : '🔗 결과·링크 복사';
+            b.setAttribute('data-label', b.innerHTML);
+            b.removeAttribute('aria-label');
+        });
+    } else {
+        shareIds.forEach(function(id){
+            var b = document.getElementById(id);
+            if(b) b.setAttribute('data-label', b.innerHTML);
+        });
+    }
 })();
 </script>
 </body>

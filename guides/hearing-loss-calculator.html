@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://pdy8691-beep.github.io/Doyeonpark/guides/hearing-loss-calculator.html">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="all">
-<link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="guide.css?v=20261220">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="박도연 공인노무사 · 노무법인 이산 산재보상센터">
@@ -36,7 +36,7 @@
       "description": "양쪽 귀의 500·1,000·2,000·4,000Hz 순음청력역치를 넣으면 6분법 평균 청력손실과 예상 장해등급(4·6·7·9·10·11·14급)을 바로 계산합니다. 산업재해보상보험법 시행규칙 별표 5의 청력 장해등급 판정기준을 그대로 적용했습니다.",
       "inLanguage": "ko-KR",
       "datePublished": "2026-12-17T23:05:00+09:00",
-      "dateModified": "2026-12-19T13:45:00+09:00",
+      "dateModified": "2026-12-20T17:20:00+09:00",
       "isPartOf": {
         "@id": "https://pdy8691-beep.github.io/Doyeonpark/#webpage"
       },
@@ -238,7 +238,7 @@
 <article>
 <h1>소음성 난청 산재 장해등급 계산기</h1>
 <p class="lead">청력검사 결과지의 500Hz·1,000Hz·2,000Hz·4,000Hz 숫자를 넣으면 6분법 평균 청력손실과 예상 장해등급을 바로 계산합니다.</p>
-<p class="meta">작성 <strong>박도연 공인노무사</strong> · 노무법인 이산 산재보상센터 이사·센터장·암·과로 산재 연구소장 · 최종 업데이트 2026. 12. 19.</p>
+<p class="meta">작성 <strong>박도연 공인노무사</strong> · 노무법인 이산 산재보상센터 이사·센터장·암·과로 산재 연구소장 · 최종 업데이트 2026. 12. 20.</p>
 <div class="summary">
 <p>· 계산식은 <strong>6분법 [(a + 2b + 2c + d) ÷ 6]</strong>입니다. 500Hz·1,000Hz·2,000Hz·4,000Hz 기도청력역치에 이 순서로 가중치를 둡니다.</p>
 <p>· 등급 판정은 <strong>산업재해보상보험법 시행규칙 별표 5</strong>(신체부위별 장해등급 판정에 관한 세부기준)의 청력 장해등급 기준을 그대로 적용합니다. 한쪽 귀만 40dB 이상이면 14급, 두 귀가 각각 60dB 이상이면 9급처럼 <strong>좋은 쪽 귀까지 함께</strong> 봅니다.</p>
@@ -298,6 +298,14 @@
   </div>
 
   <div class="calc-result" id="calc-result" aria-live="polite"></div>
+  <div class="family-note">
+    <strong>💌 부모님·가족에게 보내기</strong>
+    <p>부모님·가족이 예전 소음 현장에서 일하셨다면, 이 링크를 보내 청력검사지 숫자를 함께 넣어 본 뒤 1670-5475로 무료 검토를 받아보세요. 산재 인정 여부는 소음 노출 경력과 검사 결과에 따라 개별 검토가 필요합니다.</p>
+  </div>
+  <div class="calc-actions">
+    <button type="button" class="calc-share" id="hlShare"><span aria-hidden="true">📲</span> 가족에게 보내기</button>
+    <button type="button" class="calc-copy" id="hlCopy"><span aria-hidden="true">📋</span> 내 결과 복사하기</button>
+  </div>
   <p class="calc-note">※ 위 결과는 산업재해보상보험법 시행규칙 별표 5의 청력 장해등급 판정기준(순음청력역치 6분법)을 그대로 적용한 예상치입니다. 실제 장해등급은 근로복지공단의 특별진찰(정밀청력검사)·어음명료도 검사 결과와 장해등급 결정에 따라 달라질 수 있습니다.</p>
 </div>
 
@@ -451,9 +459,13 @@
 <p>상담 ☎ <a href="tel:16705475">1670-5475</a> · 블로그 <a href="https://blog.naver.com/pdy86911">blog.naver.com/pdy86911</a></p>
 <p>이 페이지는 산업재해보상보험법령의 기준을 정리한 참고용 계산기이며, 개별 사건의 인정 여부와 장해등급은 근로복지공단의 결정에 따라 달라질 수 있습니다.</p>
 </div></footer>
-<div class="fixed-cta" role="complementary" aria-label="전화 상담">
-<a href="tel:16705475">📞 산재 무료 검토 1670-5475</a>
+<div class="fixed-cta" role="complementary" aria-label="전화 상담과 가족 공유">
+<div class="fc-row">
+<a class="fc-call" href="tel:16705475">📞 1670-5475 <span class="fc-extra">무료 검토</span></a>
+<button type="button" class="fc-share" id="hlShareBar"><span aria-hidden="true">📲</span> 가족 공유</button>
 </div>
+</div>
+<div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
 <script>
 (function(){
   var RULES = [
@@ -543,6 +555,156 @@
     });
   }
   render();
+})();
+</script>
+<script>
+(function(){
+  var shareBtns = [document.getElementById('hlShare'), document.getElementById('hlShareBar')];
+  var copyBtn = document.getElementById('hlCopy');
+  var toastEl = document.getElementById('shareToast');
+  var toastTimer = null, manual = null, manualPrev = null, manualKey = null;
+
+  function shareUrl(){ return location.origin + location.pathname; }
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 3200);
+  }
+  function resultSummary(){
+    var box = document.getElementById('calc-result');
+    if(!box) return '';
+    var all = box.textContent || '';
+    if(/계산 대기/.test(all)) return '';
+    var nodes = box.querySelectorAll('.grade,.amount,.sub,.warn');
+    var lines = [];
+    for(var i=0;i<nodes.length;i++){
+      var t = (nodes[i].textContent || '').replace(/\s+/g,' ').trim();
+      if(t) lines.push('· ' + t);
+    }
+    if(!lines.length) return '';
+    return '[소음성 난청 산재 장해등급 참고 계산]\n' + lines.join('\n') +
+      '\n※ 순음청력역치 기준 참고용 예상치이며, 실제 장해등급은 특별진찰과 근로복지공단 결정에 따라 달라질 수 있습니다.' +
+      '\n문의: 1670-5475 (공인노무사 박도연 · 노무법인 이산)';
+  }
+  function summaryText(){
+    return resultSummary() || '소음성 난청 산재 장해등급 계산기 — 청력검사 결과지의 500·1,000·2,000·4,000Hz 숫자를 넣으면 6분법 평균과 예상 장해등급을 바로 계산할 수 있습니다.\n문의: 1670-5475 (공인노무사 박도연 · 노무법인 이산)';
+  }
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly','');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ ta.setSelectionRange(0, text.length); }catch(e){}
+    var ok = false;
+    try{ ok = document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text){
+    return new Promise(function(resolve){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ resolve(true); }, function(){ resolve(legacyCopy(text)); });
+      } else { resolve(legacyCopy(text)); }
+    });
+  }
+  function closeManual(){
+    if(manualKey){ document.removeEventListener('keydown', manualKey); manualKey = null; }
+    if(manual && manual.parentNode) manual.parentNode.removeChild(manual);
+    manual = null;
+    if(manualPrev && manualPrev.focus){ try{ manualPrev.focus(); }catch(e){} }
+    manualPrev = null;
+  }
+  function openManual(text){
+    closeManual();
+    manualPrev = document.activeElement;
+    var wrap = document.createElement('div');
+    wrap.className = 'share-manual';
+    wrap.setAttribute('role','dialog');
+    wrap.setAttribute('aria-modal','true');
+    wrap.setAttribute('aria-label','직접 복사');
+    wrap.innerHTML = '<div class="share-manual-box"><strong>자동 복사가 되지 않았어요</strong><p>아래 내용을 길게 눌러 전체 선택한 뒤 복사해 주세요. 카카오톡·문자 창에 붙여넣어 보내면 됩니다.</p><textarea readonly aria-label="공유할 내용"></textarea><button type="button">닫기</button></div>';
+    var ta = wrap.querySelector('textarea');
+    ta.value = text;
+    wrap.addEventListener('click', function(e){
+      if(e.target === wrap || e.target.tagName === 'BUTTON') closeManual();
+    });
+    manualKey = function(e){ if(e.key === 'Escape' || e.keyCode === 27) closeManual(); };
+    document.addEventListener('keydown', manualKey);
+    document.body.appendChild(wrap);
+    manual = wrap;
+    ta.focus();
+    try{ ta.setSelectionRange(0, text.length); }catch(e){}
+  }
+  function flash(btn, msg){
+    if(!btn) return;
+    if(!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.innerHTML);
+    btn.textContent = msg;
+    clearTimeout(btn._flashTimer);
+    btn._flashTimer = setTimeout(function(){ btn.innerHTML = btn.getAttribute('data-label'); }, 2200);
+  }
+  function copyAction(text, btn, okMsg){
+    copyText(text).then(function(ok){
+      if(ok){ if(okMsg) showToast(okMsg); flash(btn, '✅ 복사 완료'); }
+      else openManual(text);
+    });
+  }
+  function doShare(btn){
+    if(btn && btn.getAttribute('data-busy')) return;
+    var url = shareUrl();
+    var text = (summaryText() || '').trim() || '소음성 난청 산재 장해등급 계산기 — 청력검사지 숫자를 넣으면 6분법 평균과 예상 장해등급을 참고로 계산해 볼 수 있습니다.\n문의: 1670-5475 (공인노무사 박도연 · 노무법인 이산)';
+    var data = { title: '소음성 난청 산재 장해등급 계산기 | 공인노무사 박도연', text: text, url: url };
+    var both = data.text + '\n\n' + url;
+    var canUse = false;
+    try { canUse = !!navigator.share && (!navigator.canShare || navigator.canShare(data)); } catch(e){ canUse = false; }
+    if(!canUse){
+      copyAction(both, btn, '링크와 결과를 복사했어요. 카카오톡·문자 창에 붙여넣어 보내세요.');
+      return;
+    }
+    if(btn) btn.setAttribute('data-busy','1');
+    var busyTimer = setTimeout(function(){ if(btn) btn.removeAttribute('data-busy'); }, 10000);
+    var settle = function(){ clearTimeout(busyTimer); if(btn) btn.removeAttribute('data-busy'); };
+    var p;
+    try { p = navigator.share(data); }
+    catch(e){
+      settle();
+      if(e && e.name === 'AbortError') return;
+      copyAction(both, btn, null);
+      return;
+    }
+    if(p && typeof p.then === 'function'){
+      p.then(function(){ settle(); }, function(err){
+        settle();
+        if(err && err.name === 'AbortError') return;
+        copyAction(both, btn, null);
+      });
+    } else { settle(); }
+  }
+  for(var i=0;i<shareBtns.length;i++){
+    (function(b){ if(b) b.addEventListener('click', function(){ doShare(b); }); })(shareBtns[i]);
+  }
+  if(copyBtn){
+    copyBtn.setAttribute('data-label', copyBtn.innerHTML);
+    copyBtn.addEventListener('click', function(){
+      copyAction(summaryText() + '\n' + shareUrl(), copyBtn, '결과를 복사했습니다 — 문자·전화로 보내세요');
+    });
+  }
+  if(!navigator.share){
+    for(var j=0;j<shareBtns.length;j++){
+      var b = shareBtns[j];
+      if(!b) continue;
+      b.textContent = b.id === 'hlShareBar' ? '🔗 링크복사' : '🔗 결과·링크 복사';
+      b.setAttribute('data-label', b.innerHTML);
+      b.removeAttribute('aria-label');
+    }
+  } else {
+    for(var k=0;k<shareBtns.length;k++){
+      var sb = shareBtns[k];
+      if(sb) sb.setAttribute('data-label', sb.innerHTML);
+    }
+  }
 })();
 </script>
 </body>

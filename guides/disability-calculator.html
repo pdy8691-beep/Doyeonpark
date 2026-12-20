@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://pdy8691-beep.github.io/Doyeonpark/guides/disability-calculator.html">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="all">
-<link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="guide.css?v=20261220">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="박도연 공인노무사 · 노무법인 이산 산재보상센터">
@@ -36,7 +36,7 @@
       "description": "1일 평균임금과 장해등급(1~14급)만 입력하면 산업재해보상보험법 별표 2의 지급일수로 산재 장해보상금(장해보상일시금·장해보상연금)을 바로 계산합니다.",
       "inLanguage": "ko-KR",
       "datePublished": "2026-12-17T16:49:00+09:00",
-      "dateModified": "2026-12-18T11:10:00+09:00",
+      "dateModified": "2026-12-20T17:20:00+09:00",
       "isPartOf": {
         "@id": "https://pdy8691-beep.github.io/Doyeonpark/#webpage"
       },
@@ -172,7 +172,7 @@
 <article>
 <h1>산재 장해보상금 계산기</h1>
 <p class="lead">1일 평균임금과 장해등급(1~14급)을 넣으면 산업재해보상보험법 별표 2의 지급일수로 장해보상일시금·장해보상연금을 바로 계산합니다.</p>
-<p class="meta">작성 <strong>박도연 공인노무사</strong> · 노무법인 이산 산재보상센터 이사·센터장·암·과로 산재 연구소장 · 최종 업데이트 2026. 12. 17.</p>
+<p class="meta">작성 <strong>박도연 공인노무사</strong> · 노무법인 이산 산재보상센터 이사·센터장·암·과로 산재 연구소장 · 최종 업데이트 2026. 12. 20.</p>
 <div class="summary">
 <p>· 지급일수는 <strong>산업재해보상보험법 별표 2</strong> 그대로입니다. 8급 495일분, 12급 154일분, 14급 55일분처럼 등급마다 법이 정한 일수에 평균임금을 곱합니다.</p>
 <p>· 2026년 <strong>최고 보상기준 1일 268,299원, 최저 보상기준 1일 82,560원</strong>을 자동으로 반영합니다.</p>
@@ -219,6 +219,14 @@
     </div>
   </div>
   <div class="calc-result" id="calc-result" aria-live="polite"></div>
+  <div class="family-note">
+    <strong>💌 부모님·가족에게 보내기</strong>
+    <p>부모님·가족 중 산재로 장해등급 통지를 받은 분이 있다면, 이 링크를 바로 보내 결과를 함께 본 뒤 1670-5475로 무료 검토를 받아보세요. 실제 등급·지급액은 근로복지공단 결정에 따라 달라집니다.</p>
+  </div>
+  <div class="calc-actions">
+    <button type="button" class="calc-share" id="disShare"><span aria-hidden="true">📲</span> 가족에게 보내기</button>
+    <button type="button" class="calc-copy" id="disCopy"><span aria-hidden="true">📋</span> 내 결과 복사하기</button>
+  </div>
   <p class="calc-note">※ 위 금액은 산업재해보상보험법 별표 2의 지급일수와 2026년 최고·최저 보상기준(고용노동부고시 제2025-84호)을 반영한 예상 금액입니다. 실제 지급액은 근로복지공단의 장해등급 결정과 평균임금 산정에 따라 달라질 수 있습니다.</p>
 </div>
 
@@ -322,9 +330,13 @@
 <p>상담 ☎ <a href="tel:16705475">1670-5475</a> · 블로그 <a href="https://blog.naver.com/pdy86911">blog.naver.com/pdy86911</a></p>
 <p>이 페이지는 산업재해보상보험법 별표 2와 고용노동부고시 제2025-84호를 기준으로 만든 참고용 계산기이며, 개별 사건의 지급 여부와 금액은 근로복지공단의 결정에 따라 달라질 수 있습니다.</p>
 </div></footer>
-<div class="fixed-cta" role="complementary" aria-label="전화 상담">
-<a href="tel:16705475">📞 산재 무료 검토 1670-5475</a>
+<div class="fixed-cta" role="complementary" aria-label="전화 상담과 가족 공유">
+<div class="fc-row">
+<a class="fc-call" href="tel:16705475">📞 1670-5475 <span class="fc-extra">무료 검토</span></a>
+<button type="button" class="fc-share" id="disShareBar"><span aria-hidden="true">📲</span> 가족 공유</button>
 </div>
+</div>
+<div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
 <script>
 (function(){
   var GRADES = {1:{p:329,l:1474},2:{p:291,l:1309},3:{p:257,l:1155},4:{p:224,l:1012},5:{p:193,l:869},6:{p:164,l:737},7:{p:138,l:616},8:{p:null,l:495},9:{p:null,l:385},10:{p:null,l:297},11:{p:null,l:220},12:{p:null,l:154},13:{p:null,l:99},14:{p:null,l:55}};
@@ -377,6 +389,156 @@
     btns[i].addEventListener('click', function(){ wage.value = this.getAttribute('data-wage'); render(); });
   }
   render();
+})();
+</script>
+<script>
+(function(){
+  var shareBtns = [document.getElementById('disShare'), document.getElementById('disShareBar')];
+  var copyBtn = document.getElementById('disCopy');
+  var wage = document.getElementById('wage');
+  var toastEl = document.getElementById('shareToast');
+  var toastTimer = null, manual = null, manualPrev = null, manualKey = null;
+
+  function shareUrl(){ return location.origin + location.pathname; }
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 3200);
+  }
+  function resultSummary(){
+    var box = document.getElementById('calc-result');
+    var raw = Number(String(wage && wage.value || '').replace(/,/g,''));
+    if(!box || !isFinite(raw) || raw <= 0) return '';
+    var nodes = box.querySelectorAll('.grade,.amount,.sub,.warn');
+    var lines = [];
+    for(var i=0;i<nodes.length;i++){
+      var t = (nodes[i].textContent || '').replace(/\s+/g,' ').trim();
+      if(t) lines.push('· ' + t);
+    }
+    if(!lines.length) return '';
+    return '[산재 장해보상금 참고 계산]\n' + lines.join('\n') +
+      '\n※ 입력값 기준 참고용 계산이며, 실제 지급액은 근로복지공단 결정과 평균임금 산정에 따라 달라질 수 있습니다.' +
+      '\n문의: 1670-5475 (공인노무사 박도연 · 노무법인 이산)';
+  }
+  function summaryText(){
+    return resultSummary() || '산재 장해보상금 계산기 — 장해등급(1~14급)과 1일 평균임금을 넣으면 산업재해보상보험법 별표 2 기준 장해보상일시금·장해보상연금을 참고로 계산해 볼 수 있습니다.\n문의: 1670-5475 (공인노무사 박도연 · 노무법인 이산)';
+  }
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly','');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ ta.setSelectionRange(0, text.length); }catch(e){}
+    var ok = false;
+    try{ ok = document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text){
+    return new Promise(function(resolve){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ resolve(true); }, function(){ resolve(legacyCopy(text)); });
+      } else { resolve(legacyCopy(text)); }
+    });
+  }
+  function closeManual(){
+    if(manualKey){ document.removeEventListener('keydown', manualKey); manualKey = null; }
+    if(manual && manual.parentNode) manual.parentNode.removeChild(manual);
+    manual = null;
+    if(manualPrev && manualPrev.focus){ try{ manualPrev.focus(); }catch(e){} }
+    manualPrev = null;
+  }
+  function openManual(text){
+    closeManual();
+    manualPrev = document.activeElement;
+    var wrap = document.createElement('div');
+    wrap.className = 'share-manual';
+    wrap.setAttribute('role','dialog');
+    wrap.setAttribute('aria-modal','true');
+    wrap.setAttribute('aria-label','직접 복사');
+    wrap.innerHTML = '<div class="share-manual-box"><strong>자동 복사가 되지 않았어요</strong><p>아래 내용을 길게 눌러 전체 선택한 뒤 복사해 주세요. 카카오톡·문자 창에 붙여넣어 보내면 됩니다.</p><textarea readonly aria-label="공유할 내용"></textarea><button type="button">닫기</button></div>';
+    var ta = wrap.querySelector('textarea');
+    ta.value = text;
+    wrap.addEventListener('click', function(e){
+      if(e.target === wrap || e.target.tagName === 'BUTTON') closeManual();
+    });
+    manualKey = function(e){ if(e.key === 'Escape' || e.keyCode === 27) closeManual(); };
+    document.addEventListener('keydown', manualKey);
+    document.body.appendChild(wrap);
+    manual = wrap;
+    ta.focus();
+    try{ ta.setSelectionRange(0, text.length); }catch(e){}
+  }
+  function flash(btn, msg){
+    if(!btn) return;
+    if(!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.innerHTML);
+    btn.textContent = msg;
+    clearTimeout(btn._flashTimer);
+    btn._flashTimer = setTimeout(function(){ btn.innerHTML = btn.getAttribute('data-label'); }, 2200);
+  }
+  function copyAction(text, btn, okMsg){
+    copyText(text).then(function(ok){
+      if(ok){ if(okMsg) showToast(okMsg); flash(btn, '✅ 복사 완료'); }
+      else openManual(text);
+    });
+  }
+  function doShare(btn){
+    if(btn && btn.getAttribute('data-busy')) return;
+    var url = shareUrl();
+    var text = (summaryText() || '').trim() || '산재 장해보상금 계산기 — 장해등급과 1일 평균임금을 넣으면 예상 장해보상금을 참고로 계산해 볼 수 있습니다.\n문의: 1670-5475 (공인노무사 박도연 · 노무법인 이산)';
+    var data = { title: '산재 장해보상금 계산기 | 공인노무사 박도연', text: text, url: url };
+    var both = data.text + '\n\n' + url;
+    var canUse = false;
+    try { canUse = !!navigator.share && (!navigator.canShare || navigator.canShare(data)); } catch(e){ canUse = false; }
+    if(!canUse){
+      copyAction(both, btn, '링크와 결과를 복사했어요. 카카오톡·문자 창에 붙여넣어 보내세요.');
+      return;
+    }
+    if(btn) btn.setAttribute('data-busy','1');
+    var busyTimer = setTimeout(function(){ if(btn) btn.removeAttribute('data-busy'); }, 10000);
+    var settle = function(){ clearTimeout(busyTimer); if(btn) btn.removeAttribute('data-busy'); };
+    var p;
+    try { p = navigator.share(data); }
+    catch(e){
+      settle();
+      if(e && e.name === 'AbortError') return;
+      copyAction(both, btn, null);
+      return;
+    }
+    if(p && typeof p.then === 'function'){
+      p.then(function(){ settle(); }, function(err){
+        settle();
+        if(err && err.name === 'AbortError') return;
+        copyAction(both, btn, null);
+      });
+    } else { settle(); }
+  }
+  for(var i=0;i<shareBtns.length;i++){
+    (function(b){ if(b) b.addEventListener('click', function(){ doShare(b); }); })(shareBtns[i]);
+  }
+  if(copyBtn){
+    copyBtn.setAttribute('data-label', copyBtn.innerHTML);
+    copyBtn.addEventListener('click', function(){
+      copyAction(summaryText() + '\n' + shareUrl(), copyBtn, '결과를 복사했습니다 — 문자·전화로 보내세요');
+    });
+  }
+  if(!navigator.share){
+    for(var j=0;j<shareBtns.length;j++){
+      var b = shareBtns[j];
+      if(!b) continue;
+      b.textContent = b.id === 'disShareBar' ? '🔗 링크복사' : '🔗 결과·링크 복사';
+      b.setAttribute('data-label', b.innerHTML);
+      b.removeAttribute('aria-label');
+    }
+  } else {
+    for(var k=0;k<shareBtns.length;k++){
+      var sb = shareBtns[k];
+      if(sb) sb.setAttribute('data-label', sb.innerHTML);
+    }
+  }
 })();
 </script>
 </body>
