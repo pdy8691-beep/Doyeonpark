@@ -1,3 +1,30 @@
+# 박도연 공인노무사 공식 프로필 · 암산재연구소 · 과로산재연구소
 User-agent: *
 Allow: /
+
+# AI 검색·인용 크롤러 명시 허용 (ChatGPT · Perplexity · Claude 등)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
 Sitemap: https://pdy8691-beep.github.io/Doyeonpark/sitemap.xml

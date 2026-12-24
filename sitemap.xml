@@ -162,4 +162,14 @@
       <image:title>암산재연구소 박도연 공인노무사</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://pdy8691-beep.github.io/Doyeonpark/overwork/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pdy8691-beep.github.io/Doyeonpark/overwork/parkdoyeon.webp</image:loc>
+      <image:title>과로산재연구소 박도연 공인노무사</image:title>
+    </image:image>
+  </url>
 </urlset>
