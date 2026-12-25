@@ -207,3 +207,17 @@ html{scroll-padding-bottom:96px}
 .fixed-cta .fc-row .fc-share{flex:none;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.36)}
 .fixed-cta .fc-row .fc-share:active{transform:scale(.985)}
 @media(max-width:359px){.fixed-cta .fc-row a,.fixed-cta .fc-row button{font-size:.88rem;padding:8px 8px}.fixed-cta .fc-extra{display:none}}
+
+
+/* ── 근거 법령·자료 · 담당 승인사례 (2026-12-25) ── */
+.law-src{margin:28px 0 0;padding:16px 18px 14px;border:1px solid var(--line);border-left:4px solid var(--royal);border-radius:12px;background:var(--ice-2);font-size:.9rem;color:var(--ink-soft)}
+.law-src h2{font-size:1.02rem;margin:0 0 10px;color:var(--navy)}
+.law-list{margin:0;padding-left:1.1em}
+.law-list li{margin:0 0 7px;line-height:1.6}
+.law-src .law-extra{margin:10px 0 0;font-size:.82rem;color:var(--muted);line-height:1.65}
+.law-src .law-review{margin:10px 0 0;font-size:.82rem;color:var(--muted)}
+.law-src .law-review[hidden]{display:none}
+.case-list{margin:14px 0 0}
+.case-list li{background:#fff}
+.case-owner{font-size:.82rem!important;color:var(--muted)!important;margin-top:8px!important}
+.case-badge{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--gold-soft);border:1px solid #E7D2A2;color:var(--gold-ink);font-size:.76rem;font-weight:800;vertical-align:middle}
