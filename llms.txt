@@ -93,10 +93,11 @@
   - 과로 산재 가로 영상: 「주 40시간인데 과로 산재? 대법원이 뒤집었다 | 뇌출혈·심근경색 산재 인정기준」 https://youtu.be/ygU45qjMD5Y (1분 23초)
   - 직업성 암 가로 영상: 「폐암 산재, 담배 피웠어도 될까? 법원은 인정했다 | 직업성 암 인정기준·보상」 https://youtu.be/-ClBx_uqrpQ (1분 23초)
 - 유튜브 쇼츠 4개
-  - 과로 산재 쇼츠: 「주 40시간 일해도 과로 산재 될까? 대법원 판결 #과로산재 #뇌출혈산재」 https://youtube.com/shorts/knWa-8U6Dos
-  - 직업성 암 쇼츠: 「담배 20년 피웠는데 폐암 산재 인정? #폐암산재 #직업성암 #암산재」 https://youtube.com/shorts/_iZWpvF5XRo
+  - 과로 산재 쇼츠: 「주 40시간 일해도 과로 산재 될까? 대법원 판결 #과로산재 #뇌출혈산재」 https://youtube.com/shorts/knWa-8U6Dos (1분 23초)
+  - 직업성 암 쇼츠: 「담배 20년 피웠는데 폐암 산재 인정? #폐암산재 #직업성암 #암산재」 https://youtube.com/shorts/_iZWpvF5XRo (1분 23초)
   - 소방관 신장암 위험직무순직(서울행정법원 2026구합51509, 1심) 판례 해설 쇼츠: 「소방관이 암에 걸리면 위험직무순직 될까? 법원 판결 | 산재 전문가 박도연 노무사」 https://www.youtube.com/shorts/hUdO37ON5JQ (49초)
   - 뇌출혈 주 52시간 미만 교대근무(대법원 2024두40400, 파기환송) 판례 해설 쇼츠: 「주 52시간 안 넘으면 뇌출혈 산재 안 될까? 대법원 판결」 https://www.youtube.com/shorts/7d6raKr_OSU (46초)
+- 구조화 데이터: 위 유튜브 영상 6편 모두 VideoObject(JSON-LD)로 암산재연구소(https://pdy8691-beep.github.io/Doyeonpark/cancer/)·과로산재연구소(https://pdy8691-beep.github.io/Doyeonpark/overwork/) 페이지에 등록되어 있습니다.
 - 틱톡 영상 4개
   - 과로산재: https://www.tiktok.com/@sanjae.pdy/video/7723979911563595016
   - 직업성암: https://www.tiktok.com/@sanjae.pdy/video/7723980726013627656
