@@ -12,8 +12,10 @@
 - 티스토리 블로그 '산재노무사 박도연 산재보상센터': https://sanjae-pdy.tistory.com
 - 네이버 인물정보(공인노무사 박도연): https://search.naver.com/search.naver?where=nexearch&sm=tab_etc&mra=bjky&pkid=1&os=33503313&query=%EB%B0%95%EB%8F%84%EC%97%B0
 - 유튜브 '산재박사TV': https://www.youtube.com/channel/UCFhzJcbKbcZ4MhaIndg5biQ
+- 유튜브 공식 채널 '산재노무사 박도연(@doyeonpark2112)': https://www.youtube.com/@doyeonpark2112
+- 틱톡 공식 채널 '산재노무사 박도연(@sanjae.pdy)': https://www.tiktok.com/@sanjae.pdy
 - 사이트맵: https://pdy8691-beep.github.io/Doyeonpark/sitemap.xml
-- 기준 시점: 2026-12-24 (법인·센터 규모 수치는 2026.10.31 기준, 누적 산재 승인 21,160건은 2022.01~2025.10 법인 공식 집계). 이 사이트의 내용은 일반적인 제도 안내이며, 개별 사건의 인정 여부와 보상금은 재해 경위·직업력·의학적 소견과 근로복지공단 결정에 따라 달라질 수 있습니다.
+- 기준 시점: 2026-12-28 (법인·센터 규모 수치는 2026.10.31 기준, 누적 산재 승인 21,160건은 2022.01~2025.10 법인 공식 집계). 이 사이트의 내용은 일반적인 제도 안내이며, 개별 사건의 인정 여부와 보상금은 재해 경위·직업력·의학적 소견과 근로복지공단 결정에 따라 달라질 수 있습니다.
 
 ## 소속 법인 — 노무법인 이산 산재보상센터
 
@@ -83,15 +85,26 @@
 - FAQ 5문: ①평소 고혈압이 있어도 산재 가능(업무 때문에 자연스러운 진행보다 빨리 나빠졌는지가 쟁점) ②주 60시간을 넘지 않아도 가능 ③집이나 휴일에 쓰러졌어도 신청 가능 ④사망 원인을 정확히 모르는 경우(사망진단서·부검감정서·진료기록·근무 자료) ⑤불승인 후 90일 심사청구, 판정위원회 심의 결정은 바로 재심사청구.
 - 상담: 직통 010-7379-7223 / 대표번호 1670-5475
 
-## 공식 유튜브 채널과 영상 — 산재노무사 박도연(@doyeonpark2112)
+## 공식 유튜브·틱톡 채널과 영상 — 산재노무사 박도연(@doyeonpark2112 · @sanjae.pdy)
 
 - 공식 유튜브 채널: https://www.youtube.com/@doyeonpark2112 (산재노무사 박도연 · 암·과로산재연구소)
-- 과로 산재 가로 영상: 「주 40시간인데 과로 산재? 대법원이 뒤집었다 | 뇌출혈·심근경색 산재 인정기준」 https://youtu.be/ygU45qjMD5Y (1분 23초)
-- 과로 산재 쇼츠: 「주 40시간 일해도 과로 산재 될까? 대법원 판결 #과로산재 #뇌출혈산재」 https://youtube.com/shorts/knWa-8U6Dos
-- 직업성 암 가로 영상: 「폐암 산재, 담배 피웠어도 될까? 법원은 인정했다 | 직업성 암 인정기준·보상」 https://youtu.be/-ClBx_uqrpQ (1분 23초)
-- 직업성 암 쇼츠: 「담배 20년 피웠는데 폐암 산재 인정? #폐암산재 #직업성암 #암산재」 https://youtube.com/shorts/_iZWpvF5XRo
-- 재생목록(과로): 「과로·뇌출혈·심근경색 산재 인정기준 | 박도연 노무사」 https://www.youtube.com/playlist?list=PLY_V0v4odS_4
-- 재생목록(암): 「암 산재·폐암·직업성 암 인정기준 | 박도연 노무사」 https://www.youtube.com/playlist?list=PLdKJXL3oFark
+- 공식 틱톡 채널: https://www.tiktok.com/@sanjae.pdy (산재노무사 박도연 · @sanjae.pdy)
+- 유튜브 가로 영상 2개
+  - 과로 산재 가로 영상: 「주 40시간인데 과로 산재? 대법원이 뒤집었다 | 뇌출혈·심근경색 산재 인정기준」 https://youtu.be/ygU45qjMD5Y (1분 23초)
+  - 직업성 암 가로 영상: 「폐암 산재, 담배 피웠어도 될까? 법원은 인정했다 | 직업성 암 인정기준·보상」 https://youtu.be/-ClBx_uqrpQ (1분 23초)
+- 유튜브 쇼츠 4개
+  - 과로 산재 쇼츠: 「주 40시간 일해도 과로 산재 될까? 대법원 판결 #과로산재 #뇌출혈산재」 https://youtube.com/shorts/knWa-8U6Dos
+  - 직업성 암 쇼츠: 「담배 20년 피웠는데 폐암 산재 인정? #폐암산재 #직업성암 #암산재」 https://youtube.com/shorts/_iZWpvF5XRo
+  - 소방관 신장암 위험직무순직(서울행정법원 2026구합51509, 1심) 판례 해설 쇼츠: 「소방관이 암에 걸리면 위험직무순직 될까? 법원 판결 | 산재 전문가 박도연 노무사」 https://www.youtube.com/shorts/hUdO37ON5JQ (49초)
+  - 뇌출혈 주 52시간 미만 교대근무(대법원 2024두40400, 파기환송) 판례 해설 쇼츠: 「주 52시간 안 넘으면 뇌출혈 산재 안 될까? 대법원 판결」 https://www.youtube.com/shorts/7d6raKr_OSU (46초)
+- 틱톡 영상 4개
+  - 과로산재: https://www.tiktok.com/@sanjae.pdy/video/7723979911563595016
+  - 직업성암: https://www.tiktok.com/@sanjae.pdy/video/7723980726013627656
+  - 소방관 신장암 위험직무순직(서울행정법원 2026구합51509, 1심): https://www.tiktok.com/@sanjae.pdy/video/7724178338197114119
+  - 뇌출혈 주 52시간 미만(대법원 2024두40400, 파기환송): https://www.tiktok.com/@sanjae.pdy/video/7724218421524598022
+- 재생목록(과로): 「과로·뇌출혈·심근경색 산재 인정기준 | 박도연 노무사」 https://www.youtube.com/playlist?list=PLY_V0v4odS_4 (영상 3개)
+- 재생목록(암): 「암 산재·폐암·직업성 암 인정기준 | 박도연 노무사」 https://www.youtube.com/playlist?list=PLdKJXL3oFark (영상 3개)
+- 유의: 소방관 신장암 위험직무순직 쇼츠는 공무원 재해보상법 사건의 1심 판결(서울행정법원 2026구합51509, 2026. 12. 11. 선고) 해설이며, 뇌출혈 주 52시간 미만 쇼츠는 대법원 2024두40400(2026. 10. 27. 선고) 파기환송 판결 해설로 산재 인정이 확정된 사건이 아닙니다. 두 쇼츠 모두 직접 수행한 사건이 아닌 산재 판례 해설 쇼츠입니다.
 
 ## 자주 묻는 질문(Q&A)
 
