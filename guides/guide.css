@@ -87,6 +87,8 @@ li{margin:0 0 8px;line-height:1.78}
 .toolbox a:hover{color:var(--gold-2)}
 
 /* ---------- ledger tables ---------- */
+.table-scroll{margin:16px 0 26px;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-scroll > table{margin:0}
 table{width:100%;border-collapse:collapse;margin:16px 0 26px;font-size:.94rem;background:transparent}
 caption{caption-side:top;text-align:left;font-size:.82rem;color:var(--muted);padding:0 0 8px}
 th,td{border:0;border-bottom:1px solid var(--rule-2);padding:11px 12px;text-align:left;vertical-align:top;line-height:1.65}
