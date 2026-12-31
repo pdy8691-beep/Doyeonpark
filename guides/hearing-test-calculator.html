@@ -134,27 +134,24 @@
 </script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="all">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
 <style>
   /* 노무법인 이산 공식 팔레트 (2026-12-18 리뉴얼) */
   :root{
-    --bg:#F4F7FC; --card:#FFFFFF; --ink:#0F1C36; --muted:#334155; --line:#DCE4F2;
-    --pine:#0B2D71; --pine-2:#14459E;
-    --jade:#14459E; --jade-soft:#EEF2FA;
-    --persimmon:#B45309; --persimmon-soft:#FDF0E3;
-    --amber:#C9A24B; --amber-soft:#FBF5E6;
-    --blue:#14459E;
-    --chip:#EEF2FA; --chip-on:#0B2D71; --chip-on-ink:#FFFFFF;
-    --shadow:0 1px 2px rgba(11,45,113,.05), 0 10px 28px -14px rgba(11,45,113,.16);
-    --r:18px;
+    --bg:#F8F6F1; --card:#FFFFFF; --ink:#1A1D21; --muted:#3C4248; --line:#DCD4C4;
+    --pine:#0E1A2B; --pine-2:#18293F;
+    --jade:#8A6624; --jade-soft:#F1ECE2;
+    --persimmon:#8C3B2E; --persimmon-soft:#F3E7E2;
+    --amber:#8A6624; --amber-soft:#F1ECE2;
+    --blue:#233F63;
+    --chip:#F1ECE2; --chip-on:#0E1A2B; --chip-on-ink:#F8F6F1;
+    --shadow:none;
+    --r:2px;
     --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
   }
-  @media (prefers-color-scheme: dark){
-    :root{ --bg:#081F4F; --card:#0F2D6B; --ink:#EAF0FA; --muted:#B9C9E8; --line:#26437F;
-      --jade:#3C6ED6; --jade-soft:#17356F; --persimmon:#F0A26B; --persimmon-soft:#3D2A16; --amber:#E7C57A; --amber-soft:#3A2E12;
-      --blue:#8FB4F5;
-      --chip:#17356F; --chip-on:#EAF0FA; --chip-on-ink:#081F4F; --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 28px -14px rgba(0,0,0,.5); }
-  }
-  *{box-sizing:border-box}
+    *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
   button,input{font-family:inherit}
@@ -414,6 +411,151 @@
   .share-manual-box button{display:block;width:100%;margin-top:10px;padding:11px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-family:inherit;font-size:14px;font-weight:800;cursor:pointer}
   footer .who{color:var(--ink);font-weight:700}
   footer .disc{display:block;margin:8px auto 0;max-width:58ch;font-size:11.5px;line-height:1.7}
+
+/* ================================================================
+   guides/hearing-test-calculator.html — 에디토리얼 패밀리 레이어 (2027-01)
+   페이지 자체 스타일 뒤에 덧붙여 토큰·표면·타이포를 패밀리 룩으로 맞춘다.
+   ================================================================ */
+:root{
+  --sans:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Noto Serif KR","Nanum Myeongjo","Apple SD Gothic Neo",serif;
+  --navy:#0E1A2B;--navy-2:#18293F;--paper:#F8F6F1;--paper-2:#F1ECE2;--rule:#DCD4C4;--rule-2:#E9E3D6;
+  --gold:#B88A3B;--gold-2:#8A6624;--gold-3:#E2C27E;--ivory:#F8F6F1;--ink:#1A1D21;--ink-2:#3C4248;--muted:#6E6C64;
+}
+html{background:#F8F6F1;color-scheme:light}
+body{background:var(--paper);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.78;letter-spacing:-.005em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;padding:0 22px 176px}
+.masthead{margin-top:26px;padding:22px 0 16px;border-top:2px solid var(--navy)}
+.brand{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--gold-2)}
+.brand i{width:18px;height:2px;border-radius:0;background:var(--gold)}
+.masthead h1{margin:12px 0 8px;font-family:var(--serif);font-weight:600;font-size:clamp(1.85rem,4vw,2.5rem);line-height:1.26;letter-spacing:-.025em;color:var(--navy)}
+.lede{color:var(--ink-2);font-size:1.04rem;line-height:1.8;max-width:46em}
+.byline{margin-top:12px;color:var(--muted);font-size:.86rem;line-height:1.7}
+.byline b{color:var(--navy)}
+.topcall{margin-top:14px;padding:12px 22px;border-radius:2px;background:var(--navy);color:var(--ivory);font-size:.96rem;font-weight:700;box-shadow:none}
+
+/* form sections → ledger rows */
+.q,.card,.hear-card,.step-card{background:none;border-radius:0;box-shadow:none;border-top:1px solid var(--rule);padding:18px 0 16px}
+.heart-card{background:none}
+.q{position:relative}
+.lg .num{width:26px;height:26px;border-radius:0;background:none;border:1px solid var(--rule);color:var(--gold-2);font-family:var(--serif);font-weight:600;font-size:.82rem}
+.qt{color:var(--navy);font-weight:700;font-size:1.04rem}
+.help{color:var(--muted);font-size:.86rem;line-height:1.6}
+.chips span{border-radius:2px;background:transparent;border:1px solid var(--rule);color:var(--ink);font-weight:500}
+.chips input:checked + span{background:var(--navy);color:var(--ivory);border-color:var(--navy);font-weight:600}
+.chips input:focus-visible + span{outline:2px solid var(--gold);outline-offset:2px}
+.effect{font-size:.88rem}
+.why{color:var(--muted)}
+.tag,.badge{border-radius:2px;background:transparent;border:1px solid var(--rule);color:var(--muted);font-weight:700}
+.tag.up,.badge.ok{color:var(--gold-2);border-color:var(--gold)}
+.tag.down,.badge.bad{color:#8C3B2E;border-color:#C08A7C}
+.badge.warn,.badge.info{color:var(--gold-2)}
+.hc-title{font-family:var(--serif);font-weight:600;font-size:1.16rem;color:var(--navy)}
+.res-box,.grade-box,.manual,.noise-meter,.rel-box{border-radius:0;background:var(--paper-2)}
+.res-box b{font-family:var(--serif);font-weight:600;color:var(--navy)}
+.grade-num{font-family:var(--serif);font-weight:600;color:var(--navy)}
+.manual{padding:14px;border:1px solid var(--rule);background:var(--surface)}
+.manual input[type=number]{border-radius:2px;border:1px solid var(--rule);background:var(--surface)}
+.manual .chips span{background:var(--surface)}
+.btn{border-radius:2px;font-weight:700}
+.btn.primary{background:var(--navy);border-color:var(--navy);color:var(--ivory)}
+.thr-table th,.thr-table td{border-bottom:1px solid var(--rule-2)}
+.thr-table .core{background:var(--paper-2)}
+
+/* main test band */
+.main-test{border-radius:0;box-shadow:none;background:var(--navy);padding:24px 22px 22px}
+.main-test::after{display:none}
+.mt-step{letter-spacing:.12em;font-size:.76rem;color:var(--gold-3);opacity:1;font-weight:700}
+.main-test h2{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;font-size:clamp(1.3rem,2.4vw,1.7rem);margin:8px 0 6px}
+.main-test .mt-desc{color:#C2BDB1;opacity:1;font-size:.96rem;line-height:1.75}
+.mt-btn{border-radius:2px;font-weight:700}
+.main-test .mt-btn.solid{background:var(--ivory);color:var(--navy)}
+.main-test .mt-btn.ghost{background:transparent;border:1px solid rgba(248,246,241,.4);color:var(--ivory)}
+.mt-note{color:#9AA4B2;opacity:1;font-size:.8rem}
+
+/* result panel */
+.hero{border-radius:0;box-shadow:none;background:var(--navy)}
+.hero::after{display:none}
+.hero-label{letter-spacing:.08em;color:var(--gold-3);font-weight:700;opacity:1;font-size:.82rem}
+.big .num-big{font-family:var(--serif);font-weight:600;letter-spacing:-.02em}
+.big .approx,.big .pct{opacity:.8}
+.band{border-radius:2px;background:transparent;border:1px solid rgba(248,246,241,.35)}
+.band i{width:8px;height:2px;border-radius:0;background:var(--gold-3);box-shadow:none}
+.band.mid i{background:var(--gold-3)}.band.low i{background:#D08C7C}
+.gauge{border-radius:0;height:8px;background:rgba(248,246,241,.2);opacity:1;margin-top:10px}
+.gauge .knob{border-radius:0;width:14px;height:22px;background:var(--gold-3);box-shadow:none}
+.gauge .knob::after{display:none}
+.narrative{border-radius:0;border-left:2px solid var(--gold);background:rgba(248,246,241,.07)}
+.section-title{font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--gold-2);text-transform:none}
+.divider{background:var(--rule-2)}
+.req .st{border-radius:0}
+.req .st.ok{background:transparent;border:1px solid var(--gold);color:var(--gold-2)}
+.req .st.no{background:transparent;border:1px solid #C08A7C;color:#8C3B2E}
+.req .st.uk{background:transparent;border:1px solid var(--rule);color:var(--muted)}
+.barwrap{border-radius:0;background:var(--paper-2)}
+.barfill{border-radius:0}
+.barfill.up{background:var(--gold)}
+.barfill.down{background:#B5675A}
+.fx.up{color:var(--gold-2)}
+.fx.down{color:#8C3B2E}
+.toast{border-radius:2px;background:var(--navy);color:var(--ivory);box-shadow:none}
+
+/* 상담 전환 카드 */
+.card.pdy-cta{border-top:0;background:var(--navy);border-radius:0;box-shadow:none;padding:22px 20px}
+.pdy-cta .cta-t{font-family:var(--serif);font-weight:600;font-size:1.24rem;letter-spacing:-.02em;color:var(--ivory)}
+.pdy-cta .cta-d{color:#C2BDB1}
+.pdy-cta .cta-d b{color:var(--ivory)}
+.pdy-cta .cta-call{border-radius:2px;background:var(--ivory);color:var(--navy)}
+.pdy-cta .cta-share{border-radius:2px;background:var(--gold);border-color:var(--gold);color:#14100A}
+.pdy-cta .cta-copy{border-radius:2px;background:transparent;border:1px solid rgba(248,246,241,.38);color:var(--ivory)}
+.pdy-cta .cta-copy-note{color:#9AA4B2}
+.pdy-cta .cta-tier{border-radius:2px}
+.pdy-cta .cta-family{border-radius:0;border:1px solid rgba(184,138,59,.55);background:transparent}
+.pdy-cta .cta-family strong{color:var(--gold-3)}
+.pdy-cta .cta-family p{color:#C2BDB1}
+.pdy-cta .cta-links a{border-radius:2px;background:transparent;border:1px solid rgba(248,246,241,.28)}
+
+/* footer */
+footer{margin-top:46px;padding:24px 0 0;border-top:1px solid var(--rule);font-size:.82rem;color:var(--muted);line-height:1.8}
+footer .who{color:var(--navy);font-weight:700}
+footer .disc{font-size:.78rem;color:var(--muted)}
+
+/* bottom fixed summary bar */
+.bar{left:0;right:0;border-radius:0;background:var(--navy);border-top:2px solid var(--gold);box-shadow:none;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.bar-jump{border-radius:2px}
+.bar-cta .b-call{border-radius:2px;background:var(--gold);color:#14100A}
+.bar-cta .b-share{border-radius:2px;background:transparent;color:var(--ivory);border:1px solid rgba(248,246,241,.4)}
+.bar-cta .b-copy{border-radius:2px;background:transparent;color:var(--ivory);border:1px solid rgba(248,246,241,.4)}
+
+/* 간이 청력 체크 오버레이 */
+.ov{background:var(--paper)}
+.ov-title{font-family:var(--serif);font-weight:600;color:var(--navy)}
+.x{border-radius:0;background:transparent;border:1px solid var(--rule);color:var(--navy)}
+.step-card{background:var(--surface);border:1px solid var(--rule);border-radius:0;box-shadow:none}
+.step-card h3{font-family:var(--serif);font-weight:600;color:var(--navy)}
+.mode-pick span{border-radius:2px;background:transparent;border:1px solid var(--rule)}
+.mode-pick input:checked + span{border-color:var(--navy);background:var(--paper-2)}
+.hearbtn{border-radius:50%;background:var(--navy);box-shadow:none}
+.hearbtn.playing::after{border-color:var(--gold)}
+.t-ear{border-radius:2px;background:var(--paper-2)}
+.t-ear.L{color:var(--link,#233F63)}.t-ear.R{color:#8C3B2E}
+
+/* 공유 안내 모달 */
+.share-manual{background:rgba(14,26,43,.62)}
+.share-manual-box{border-radius:2px;background:var(--paper);border:1px solid var(--rule);box-shadow:none}
+.share-manual-box strong{font-family:var(--serif);font-weight:600;color:var(--navy)}
+.share-manual-box textarea{border-radius:2px;border:1px solid var(--rule)}
+.share-manual-box button{border-radius:2px;border:1px solid var(--rule);background:transparent;color:var(--navy)}
+
+@media (min-width:960px){
+  .wrap{max-width:1120px;padding:0 28px 48px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding-left:18px;padding-right:18px}
+  .masthead{margin-top:18px}
+}
+@media print{.bar{display:none!important}.wrap{padding-bottom:0}}
 </style>
 </head>
 <body>
@@ -423,7 +565,7 @@
     <h1>산재 소음성 난청 승인율 계산기</h1>
     <p class="lede">청력이 얼마나 나빠졌는지가 산재 인정의 출발점입니다. 먼저 간이 청력 체크로 귀 상태를 확인하고, 7가지 질문으로 인정 가능성을 가늠하세요. 간이 체크는 참고용 자가 테스트이며, 정확한 검사는 병원에서 받아야 합니다.</p>
     <p class="byline">노무법인 이산 이사·산재보상센터장·암산재연구소장 <b>박도연 공인노무사</b> (산재전문가과정 강사)</p>
-    <a class="topcall" href="tel:18117582">☎ 1811-7582 무료 사건 검토</a>
+    <a class="topcall" href="tel:1811-7582">☎ 1811-7582 무료 사건 검토</a>
   </header>
 
   <div class="layout">
@@ -582,7 +724,7 @@
         <div class="cta-t">이 결과, 혼자 판단하지 마세요</div>
         <p class="cta-tier" id="r-tier">답변을 고르면 구간에 맞는 안내가 표시됩니다.</p>
         <p class="cta-d">같은 청력 수치라도 소음 노출 직업력·감별 진단·검사 시점에 따라 결론이 갈립니다. <b>노무법인 이산 이사·산재보상센터장·암산재연구소장 박도연 공인노무사</b>가 사건 경위와 검사지를 직접 보고 무료로 검토합니다.</p>
-        <a class="cta-call" href="tel:18117582">☎ 1811-7582 무료 상담</a>
+        <a class="cta-call" href="tel:1811-7582">☎ 1811-7582 무료 상담</a>
         <button type="button" class="cta-share" id="btn-share"><span aria-hidden="true">📲</span> 가족에게 보내기</button>
         <button type="button" class="cta-copy" id="btn-copy"><span aria-hidden="true">📋</span> 내 결과 복사하기</button>
         <p class="cta-copy-note">복사한 결과는 문자(1811-7582)로 보내거나 전화 상담 때 그대로 전달하면 무료 검토를 받을 수 있습니다.</p>
@@ -602,11 +744,11 @@
   </div>
 
   <style>
-.law-src{margin:22px auto 0;max-width:860px;padding:18px 20px;border:1px solid var(--border, var(--line, #DCE4F2));border-left:4px solid var(--jade, #14459E);border-radius:14px;background:var(--card, #fff);font-family:var(--font,inherit);font-size:13.5px;line-height:1.75;color:var(--text-dim, var(--muted, #334155));text-align:left}
-.law-src h2{font-size:17px;margin:0 0 10px;color:var(--text, var(--ink, #0F1C36))}
+.law-src{margin:44px auto 0;max-width:860px;padding:18px 0 0;border:0;border-top:1.5px solid #0E1A2B;border-radius:0;background:none;font-family:var(--font,inherit);font-size:.9rem;line-height:1.75;color:#3C4248;text-align:left}
+.law-src h2{font-family:var(--serif);font-weight:600;font-size:1.22rem;line-height:1.4;margin:0 0 10px;color:#0E1A2B}
 .law-list{margin:0;padding-left:1.2em}
 .law-list li{margin:0 0 7px}
-.law-src a{color:var(--jade, #14459E)}
+.law-src a{color:#233F63}
 .law-extra,.law-review{margin:10px 0 0;font-size:12px;color:var(--text-muted, var(--muted, #5B6B84));line-height:1.65}
 .law-review[hidden]{display:none}
 </style>
@@ -623,7 +765,7 @@
 
   <footer>
     <span class="who">노무법인 이산 산재보상센터</span> · 이사·센터장·암산재연구소장 박도연 공인노무사<br>
-    상담 ☎ <a href="tel:18117582" style="color:inherit;font-weight:700">1811-7582</a> · <a href="hearing-loss.html" style="color:inherit">소음성 난청 인정 기준</a> · <a href="index.html" style="color:inherit">가이드 전체</a><br>
+    상담 ☎ <a href="tel:1811-7582" style="color:inherit;font-weight:700">1811-7582</a> · <a href="hearing-loss.html" style="color:inherit">소음성 난청 인정 기준</a> · <a href="index.html" style="color:inherit">가이드 전체</a><br>
     전국 45개 지사 · 공인노무사 75명 · 전체 임직원 396명 · 산재보상센터 공인노무사 66명·구성원 343명 (2026.10.31 기준)<br>
     ★ 고용노동부 선정 2026 대한민국 일자리 으뜸기업 — 노무법인 이산 (법인 수상) · 암산재연구소(소장 박도연) 운영<br>
     통계 기준 2024~2025년 · 최종 업데이트 2026. 12. 25.
@@ -638,7 +780,7 @@
   </div>
   <div class="bar-sub" id="bar-sub"></div>
   <div class="bar-cta">
-    <a class="b-call" href="tel:18117582" aria-label="1811-7582 무료 전화상담">☎ 1811-7582</a>
+    <a class="b-call" href="tel:1811-7582" aria-label="1811-7582 무료 전화상담">☎ 1811-7582</a>
     <button class="b-share" id="btn-share-bar" type="button" aria-label="가족에게 결과 공유"><span aria-hidden="true">📲</span> 공유</button>
     <button class="b-copy" id="btn-copy-bar" type="button" aria-label="결과 복사"><span aria-hidden="true">📋</span> 복사</button>
   </div>

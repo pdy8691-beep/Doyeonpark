@@ -14,6 +14,9 @@
     <link rel="canonical" href="https://pdy8691-beep.github.io/Doyeonpark/guides/musculoskeletal-calculator.html">
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="all">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:site_name" content="박도연 공인노무사 · 노무법인 이산 산재보상센터">
@@ -139,27 +142,27 @@
     <style>
         /* 노무법인 이산 공식 팔레트 — 2026-12-18 리뉴얼 */
         :root {
-            --bg: #F4F7FC;
+            --bg: #F8F6F1;
             --surface: #FFFFFF;
-            --surface-raised: #EEF2FA;
-            --border: #DCE4F2;
-            --border-active: #14459E;
-            --text: #0F1C36;
-            --text-dim: #334155;
-            --text-muted: #5B6B84;
-            --accent: #14459E;
-            --accent-soft: #EEF2FA;
-            --navy: #0B2D71;
-            --green: #1B7F4F;
-            --green-bg: #E8F6EE;
-            --yellow: #9A6B00;
-            --yellow-bg: #FBF3DC;
-            --orange: #B45309;
-            --orange-bg: #FDF0E3;
-            --red: #C0392B;
-            --red-bg: #FDECEA;
-            --radius: 14px;
-            --radius-sm: 10px;
+            --surface-raised: #F1ECE2;
+            --border: #DCD4C4;
+            --border-active: #0E1A2B;
+            --text: #1A1D21;
+            --text-dim: #3C4248;
+            --text-muted: #6E6C64;
+            --accent: #0E1A2B;
+            --accent-soft: #F1ECE2;
+            --navy: #0E1A2B;
+            --green: #8A6624;
+            --green-bg: #F1ECE2;
+            --yellow: #8A6624;
+            --yellow-bg: #F1ECE2;
+            --orange: #8C3B2E;
+            --orange-bg: #F3E7E2;
+            --red: #8C3B2E;
+            --red-bg: #F3E7E2;
+            --radius: 2px;
+            --radius-sm: 2px;
             --safe-top: env(safe-area-inset-top, 0px);
             --safe-bottom: env(safe-area-inset-bottom, 0px);
             --font: "Pretendard Variable", Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
@@ -387,7 +390,100 @@
         .share-manual-box textarea { width:100%; min-height:190px; border:1.5px solid #DCE4F2; border-radius:10px; padding:10px 11px; font-family:inherit; font-size:16px; line-height:1.5; color:#0F1C36; background:#F4F7FC; resize:vertical; }
         .share-manual-box button { display:block; width:100%; margin-top:10px; padding:11px 14px; border-radius:10px; border:1.5px solid #C7D3E8; background:#fff; color:#0B2D71; font-family:inherit; font-size:14px; font-weight:800; cursor:pointer; }
         @media(max-width:860px){ .pdy-fixed{display:flex} body{padding-bottom:calc(72px + env(safe-area-inset-bottom))} }
-    </style>
+    
+/* ================================================================
+   guides/musculoskeletal-calculator.html — 에디토리얼 패밀리 레이어 (2027-01)
+   페이지 자체 스타일 뒤에 덧붙여 토큰·표면·타이포를 패밀리 룩으로 맞춘다.
+   ================================================================ */
+:root{
+  --sans:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Noto Serif KR","Nanum Myeongjo","Apple SD Gothic Neo",serif;
+  --paper:#F8F6F1;--paper-2:#F1ECE2;--rule:#DCD4C4;--rule-2:#E9E3D6;
+  --gold:#B88A3B;--gold-2:#8A6624;--gold-3:#E2C27E;--ivory:#F8F6F1;--ink:#1A1D21;--ink-2:#3C4248;--muted:#6E6C64;
+}
+html{background:#F8F6F1;color-scheme:light}
+body{background:var(--paper);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.78;letter-spacing:-.005em;word-break:keep-all;padding:calc(24px + var(--safe-top)) 20px calc(44px + var(--safe-bottom));-webkit-font-smoothing:antialiased}
+body::before{display:none}
+.app{max-width:600px}
+
+/* header */
+.hdr{text-align:left;margin:0 0 20px;padding:22px 0 0;border-top:2px solid var(--navy);animation:none}
+.pdy-brand{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--gold-2);margin-bottom:10px}
+.pdy-brand i{width:18px;height:2px;border-radius:0;background:var(--gold)}
+.hdr .badge{border-radius:2px;background:none;border:1px solid var(--gold);color:var(--gold-2);font-size:.74rem;font-weight:700;letter-spacing:.08em;padding:4px 10px;margin-bottom:10px}
+.hdr h1{font-family:var(--serif);font-weight:600;font-size:clamp(1.85rem,4vw,2.4rem);line-height:1.26;letter-spacing:-.025em;color:var(--navy);margin-bottom:8px}
+.hdr .sub{font-size:.94rem;color:var(--ink-2);line-height:1.7}
+.pdy-byline{font-size:.84rem;color:var(--muted);line-height:1.7;margin-top:10px}
+.pdy-byline b{color:var(--navy)}
+.pdy-topcall{margin-top:14px;padding:12px 22px;border-radius:2px;background:var(--navy);border:1px solid var(--navy);color:var(--ivory);font-size:.94rem;font-weight:700}
+
+/* ledger sections instead of cards */
+.card{background:none;border:0;border-top:1px solid var(--rule);border-radius:0;padding:18px 0 16px;margin-bottom:0;animation:none}
+.ct{font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--gold-2);text-transform:none;margin-bottom:12px}
+.ct i{width:18px;height:2px;border-radius:0;background:var(--gold)}
+.f label{font-size:.86rem;color:var(--navy);font-weight:700}
+select{border-radius:2px;border:1px solid var(--rule);background:#fff;color:var(--ink);font-size:1rem}
+select:focus{border-color:var(--navy);box-shadow:0 0 0 2px rgba(184,138,59,.4)}
+.sw:focus-within::after{border-top-color:var(--navy)}
+.info-box{border-radius:0;background:var(--surface-raised);border:1px solid var(--rule);font-size:.84rem;color:var(--ink-2);line-height:1.7}
+.info-box strong{color:var(--navy)}
+.btn{border-radius:2px;background:var(--navy);font-weight:700;font-size:1.02rem;letter-spacing:-.01em;animation:none}
+
+/* result */
+.rp{border-radius:0;border:1px solid var(--rule);background:var(--surface)}
+.grade-area{padding:26px 20px 8px}
+.grade-badge{border-radius:2px;letter-spacing:.06em}
+.rl{font-size:.76rem;letter-spacing:.1em;color:var(--gold-2);text-transform:none;font-weight:700}
+.rs{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;font-size:clamp(2.6rem,9vw,3.2rem);line-height:1.1;color:var(--navy)}
+.rst{font-size:.92rem}
+.bar-markers{font-size:.72rem;color:var(--muted)}
+.bt{height:8px;border-radius:0;background:var(--paper-2)}
+.bt::before{background:var(--rule)}
+.bf{border-radius:0}
+.bd,.method{border-top:1px solid var(--rule-2);padding:16px 20px}
+.bdt,.method-title{font-size:.76rem;letter-spacing:.1em;color:var(--gold-2);text-transform:none;font-weight:700}
+.br:not(:last-child){border-bottom:1px solid var(--rule-2)}
+.br .bar-wrap{border-radius:0;background:var(--paper-2)}
+.br .bar-inner{border-radius:0}
+.method-text{font-size:.82rem;color:var(--ink-2)}
+.method-text span{color:var(--navy)}
+.disc{font-size:.8rem;color:var(--muted)}
+
+/* 상담 전환 */
+.pdy-cta{background:var(--navy);border-top:0;padding:22px 20px}
+.pdy-cta-t{font-family:var(--serif);font-weight:600;font-size:1.24rem;letter-spacing:-.02em;color:var(--ivory)}
+.pdy-cta-d{color:#C2BDB1;font-size:.88rem;line-height:1.75}
+.pdy-cta-d b{color:var(--ivory)}
+.pdy-tier{border-radius:2px}
+.pdy-call{border-radius:2px;background:var(--ivory);color:var(--navy);box-shadow:none;font-weight:700}
+.pdy-share{border-radius:2px;background:var(--gold);border:1px solid var(--gold);color:#14100A;font-weight:700}
+.pdy-copy{border-radius:2px;background:transparent;border:1px solid rgba(248,246,241,.38);color:var(--ivory)}
+.pdy-copy-note{color:#9AA4B2}
+.pdy-family{border-radius:0;border:1px solid rgba(184,138,59,.55);background:transparent}
+.pdy-family strong{color:var(--gold-3)}
+.pdy-family p{color:#C2BDB1}
+.pdy-sub-t{color:var(--gold-3);letter-spacing:.1em;text-transform:none;font-weight:700;font-size:.78rem}
+.pdy-links a{border-radius:2px;background:transparent;border:1px solid rgba(248,246,241,.3);color:#C2BDB1}
+.pdy-foot{color:#8E98A8}
+.pdy-foot b,.pdy-foot a{color:#C2BDB1}
+.pdy-foot a{border-bottom:1px solid rgba(248,246,241,.25)}
+
+/* 하단 고정 바 · 공유 모달 */
+.pdy-fixed{background:var(--navy);border-top:2px solid var(--gold);box-shadow:none}
+.pdy-fixed .fb-call{border-radius:2px;background:var(--gold);color:#14100A}
+.pdy-fixed .fb-share{border-radius:2px;background:transparent;color:var(--ivory);border:1px solid rgba(248,246,241,.4)}
+.pdy-fixed .fb-copy{border-radius:2px;background:transparent;color:var(--ivory);border:1px solid rgba(248,246,241,.4)}
+.share-manual{background:rgba(14,26,43,.62)}
+.share-manual-box{border-radius:2px;background:var(--paper);border:1px solid var(--rule);box-shadow:none}
+.share-manual-box strong{font-family:var(--serif);font-weight:600;color:var(--navy)}
+.share-manual-box textarea{border-radius:2px;border:1px solid var(--rule);background:var(--surface)}
+.share-manual-box button{border-radius:2px;border:1px solid var(--rule);background:transparent;color:var(--navy)}
+
+@media(max-width:640px){
+  body{font-size:16px;padding-left:18px;padding-right:18px}
+}
+@media print{.pdy-fixed{display:none!important}}
+</style>
 </head>
 <body>
 <div class="app">
@@ -401,7 +497,7 @@
         <h1>산재 근골격계 승인율 계산기</h1>
         <div class="sub">2024년 산업재해 현황 및 판정위원회 데이터 기반 산정</div>
         <p class="pdy-byline">노무법인 이산 이사·산재보상센터장·암산재연구소장 <b>박도연 공인노무사</b> (산재전문가과정 강사)</p>
-        <a class="pdy-topcall" href="tel:18117582">☎ 1811-7582 무료 사건 검토</a>
+        <a class="pdy-topcall" href="tel:1811-7582">☎ 1811-7582 무료 사건 검토</a>
     </div>
 
     <!-- 기본 정보 -->
@@ -542,7 +638,7 @@
                 같은 상병이라도 근무 이력·작업 내용·판정위원회에 따라 결론이 갈립니다.
                 <b>노무법인 이산 이사·산재보상센터장·암산재연구소장 박도연 공인노무사</b>가 사건 경위와 진단서를 직접 보고 무료로 검토합니다.
             </p>
-            <a class="pdy-call" href="tel:18117582">☎ 1811-7582 무료 상담</a>
+            <a class="pdy-call" href="tel:1811-7582">☎ 1811-7582 무료 상담</a>
             <button class="pdy-share" id="pdyShare" type="button"><span aria-hidden="true">📲</span> 가족에게 보내기</button>
             <button class="pdy-copy" id="pdyCopy" type="button"><span aria-hidden="true">📋</span> 내 결과 복사하기</button>
             <p class="pdy-copy-note">복사한 결과는 문자(1811-7582)로 보내거나 전화 상담 때 그대로 전달하면 무료 검토를 받을 수 있습니다.</p>
@@ -566,11 +662,11 @@
     </div>
 
     <style>
-.law-src{margin:22px auto 0;max-width:860px;padding:18px 20px;border:1px solid var(--border, var(--line, #DCE4F2));border-left:4px solid var(--jade, #14459E);border-radius:14px;background:var(--card, #fff);font-family:var(--font,inherit);font-size:13.5px;line-height:1.75;color:var(--text-dim, var(--muted, #334155));text-align:left}
-.law-src h2{font-size:17px;margin:0 0 10px;color:var(--text, var(--ink, #0F1C36))}
+.law-src{margin:44px auto 0;max-width:860px;padding:18px 0 0;border:0;border-top:1.5px solid #0E1A2B;border-radius:0;background:none;font-family:var(--font,inherit);font-size:.9rem;line-height:1.75;color:#3C4248;text-align:left}
+.law-src h2{font-family:var(--serif);font-weight:600;font-size:1.22rem;line-height:1.4;margin:0 0 10px;color:#0E1A2B}
 .law-list{margin:0;padding-left:1.2em}
 .law-list li{margin:0 0 7px}
-.law-src a{color:var(--jade, #14459E)}
+.law-src a{color:#233F63}
 .law-extra,.law-review{margin:10px 0 0;font-size:12px;color:var(--text-muted, var(--muted, #5B6B84));line-height:1.65}
 .law-review[hidden]{display:none}
 </style>
@@ -587,7 +683,7 @@
 
     <div class="pdy-foot">
         <b>노무법인 이산 산재보상센터</b> · 이사·센터장·암산재연구소장 박도연 공인노무사<br>
-        상담 <a href="tel:18117582">1811-7582</a> · <a href="index.html">산재 인정 기준 가이드 전체 보기</a><br>
+        상담 <a href="tel:1811-7582">1811-7582</a> · <a href="index.html">산재 인정 기준 가이드 전체 보기</a><br>
         전국 45개 지사 · 공인노무사 75명 · 전체 임직원 396명 · 산재보상센터 공인노무사 66명·구성원 343명 (2026.10.31 기준)<br>
         ★ 고용노동부 선정 2026 대한민국 일자리 으뜸기업 — 노무법인 이산 (법인 수상) · 암산재연구소(소장 박도연) 운영<br>
         2024년 통계 기준 · 최종 업데이트 2026. 12. 25.
@@ -599,7 +695,7 @@
 </div>
 
 <div class="pdy-fixed" role="complementary" aria-label="무료 상담과 가족 공유">
-    <a class="fb-call" href="tel:18117582" aria-label="1811-7582 무료 전화상담">☎ 1811-7582</a>
+    <a class="fb-call" href="tel:1811-7582" aria-label="1811-7582 무료 전화상담">☎ 1811-7582</a>
     <button class="fb-share" id="pdyShareBar" type="button" aria-label="가족에게 결과 공유"><span aria-hidden="true">📲</span> 공유</button>
     <button class="fb-copy" id="pdyCopyBar" type="button" aria-label="결과 복사"><span aria-hidden="true">📋</span> 복사</button>
 </div>
