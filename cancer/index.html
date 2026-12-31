@@ -24,70 +24,327 @@
 <meta name="twitter:description" content="일하다 얻은 암, 퇴직한 뒤에도 산재를 신청할 수 있습니다. 상담 1811-7582">
 <meta name="twitter:image" content="https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-main.jpg">
 <meta name="twitter:image:alt" content="암산재연구소 박도연 공인노무사">
-<meta name="theme-color" content="#0d4a57"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<meta name="theme-color" content="#0E1A2B"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1c21);--ink:light-dark(#10262c,#e8f0f1);--soft:light-dark(#e6f1f2,#11303a);--line:light-dark(#c3d7da,#2a4a53);--teal:light-dark(#0d4a57,#7cc7d3);--deep:#0d4a57;--mid:#1d7386;--hot:#ff7a2f;--sub:light-dark(#466067,#a9bfc3)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:76px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
-a{color:var(--teal);text-underline-offset:4px}h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
-a,button,summary{touch-action:manipulation}p,dd,li{text-wrap:pretty}
-.skip{position:absolute;left:-999px;top:0;z-index:20;background:#fff;color:#10262c;padding:12px 18px}.skip:focus{left:12px}
-:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
-img{height:auto}.in{max-width:1160px;margin:auto}.band{padding:clamp(48px,7vw,88px) max(5vw,18px)}.soft{background:var(--soft)}
-h2{font-size:clamp(27px,4vw,40px);line-height:1.25;letter-spacing:-.025em;font-weight:700;max-width:22em;text-wrap:balance}
-h3{font-size:20px;line-height:1.4;font-weight:700}
-.lead{margin-top:14px;max-width:40em;color:var(--sub)}.src{margin-top:18px;font-size:14px;color:var(--sub)}
-.call{display:inline-flex;align-items:center;min-height:56px;padding:8px 26px;background:var(--hot);color:#1b0d04;font-weight:700;font-size:21px;text-decoration:none;border-radius:6px;white-space:nowrap}
-.call:hover{background:#ff9152}
+/* ================================================================
+   박도연 공인노무사 · 산재보상센터·연구소 — Editorial system (2027-01)
+   deep navy #0E1A2B · warm paper #F8F6F1 · bronze #B88A3B · ink #1A1D21
+   ================================================================ */
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  color-scheme:light;
+  --navy:#0E1A2B;--navy-2:#18293F;--navy-3:#24384F;
+  --paper:#F8F6F1;--paper-2:#F1ECE2;--surface:#FFFFFF;
+  --ink:#1A1D21;--ink-2:#3C4248;--muted:#6E6C64;
+  --rule:#DCD4C4;--rule-2:#E9E3D6;
+  --gold:#B88A3B;--gold-2:#8A6624;--gold-3:#E2C27E;
+  --ivory:#F8F6F1;--ivory-2:#C9C5BA;
+  --lab:#0E1A2B;--lab-deep:#0A141F;--lab-tint:#F1ECE2;
+  --link:#233F63;
+  --sans:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Noto Serif KR","Nanum Myeongjo","Apple SD Gothic Neo",serif;
+  --gutter:clamp(20px,5vw,56px);
+  --wrap:1180px;
+  --sec:clamp(60px,7.6vw,112px);
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.72;letter-spacing:-.005em;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--gold-2);text-decoration-color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+img{max-width:100%;height:auto}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.3;letter-spacing:-.02em;font-weight:700}
+p,dd,li{text-wrap:pretty}
+a,button,summary{touch-action:manipulation}
+[hidden]{display:none!important}
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--navy);color:#fff;padding:12px 18px}
+.skip:focus{left:12px;top:12px}
+
+/* shared buttons (dark bands) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 24px;border:1px solid transparent;border-radius:2px;font:700 1rem/1.25 var(--sans);letter-spacing:-.01em;text-decoration:none;transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+.btn:hover{text-decoration:none}
+.btn-primary{background:var(--ivory);color:var(--navy);border-color:var(--ivory)}
+.btn-primary:hover{background:var(--gold-3);border-color:var(--gold-3);color:var(--navy)}
+.btn-ghost{background:transparent;color:var(--ivory);border-color:rgba(248,246,241,.42)}
+.btn-ghost:hover{border-color:var(--gold-3);color:#fff}
+
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ================================================================
+   연구소 공통 (cancer/ · overwork/) — 패밀리 룩 위에 연구소 고유 악센트
+   ================================================================ */
+body.lab{--link:var(--lab)}
+
+/* ---------- header ---------- */
+body.lab header{position:sticky;top:0;z-index:90;background:var(--navy);border-bottom:2px solid var(--lab);color:var(--ivory);padding:0 var(--gutter)}
+body.lab header .in{display:flex;align-items:center;gap:26px;min-height:62px;max-width:var(--wrap);margin:0 auto}
+body.lab header a{color:var(--ivory);text-decoration:none}
+body.lab header .nm{font-family:var(--serif);font-weight:600;font-size:1.18rem;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}
+body.lab header .nm:hover{color:var(--gold-3)}
+body.lab header nav{display:flex;gap:26px;font-size:.94rem}
+body.lab header nav a{padding:10px 0;color:#C9CFD9;white-space:nowrap}
+body.lab header nav a:hover{color:var(--gold-3)}
+body.lab header .t{font-weight:800;color:var(--gold-3);white-space:nowrap;padding:10px 0;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+body.lab header .t:hover{color:#fff}
+
+/* ---------- hero ---------- */
+body.lab .hero{background:var(--navy);color:var(--ivory);overflow:hidden;padding:0 var(--gutter)}
+body.lab .hero .in{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,.72fr);gap:clamp(20px,3.6vw,56px);align-items:end;max-width:var(--wrap);margin:0 auto}
+body.lab .hero .tx{padding:clamp(38px,5vw,76px) 0 clamp(30px,4.2vw,60px);align-self:center}
+body.lab .hero .who{margin:0 0 14px;color:var(--gold-3);font-weight:600;letter-spacing:.07em;font-size:.9rem}
+body.lab .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(1.95rem,3.8vw,3.05rem);line-height:1.28;letter-spacing:-.025em;color:var(--ivory);text-wrap:balance}
+body.lab .hero h1 .h1who{display:block;margin-bottom:14px;font-family:var(--sans);font-size:clamp(.84rem,1.1vw,.98rem);font-weight:600;letter-spacing:.07em;line-height:1.55;color:var(--gold-3)}
+body.lab .hero p{margin-top:18px;max-width:34em;color:#C2BDB1;font-size:1.03rem;line-height:1.8}
+body.lab .hero p strong{color:#EFE9DB;font-weight:700}
+body.lab .hero .go{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:26px}
+body.lab .call{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;background:var(--ivory);color:var(--navy);font-weight:800;font-size:1.22rem;letter-spacing:.02em;text-decoration:none;border-radius:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
+body.lab .call::before{content:"☎";margin-right:9px;font-size:.92em}
+body.lab .call:hover{background:var(--gold-3);color:var(--navy)}
+body.lab .hero .go a:not(.call){color:var(--ivory);font-weight:600;font-size:.97rem;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px;padding:10px 0}
+body.lab .hero .go a:not(.call):hover{color:var(--gold-3)}
+body.lab .hero img{display:block;width:100%;max-width:350px;height:auto;margin:0 auto;align-self:end;filter:drop-shadow(0 14px 24px rgba(0,0,0,.3))}
+.lab-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:30px;border-top:1px solid rgba(184,138,59,.42);max-width:36em}
+.lab-stats > div{padding:16px 0 2px;display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:1px;min-width:0}
+.lab-stats > div + div{padding-left:clamp(12px,1.8vw,22px);border-left:1px solid rgba(248,246,241,.13)}
+.lab-stats dd{font-family:var(--serif);font-weight:600;font-size:clamp(1.3rem,2.3vw,1.8rem);line-height:1.18;color:var(--gold-3);letter-spacing:-.01em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lab-stats dt{font-size:.8rem;color:#9AA4B2;line-height:1.5;font-weight:500}
+
+/* ---------- band ---------- */
+.band{padding:var(--sec) var(--gutter)}
+.band > .in{max-width:var(--wrap);margin:0 auto}
+.band.soft{background:var(--lab-tint)}
+.band h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,2.85vw,2.3rem);line-height:1.34;letter-spacing:-.025em;color:var(--navy);max-width:24em;text-wrap:balance}
+.band h3{font-size:clamp(1.06rem,1.6vw,1.2rem);font-weight:700;color:var(--navy);letter-spacing:-.015em}
+.lead{margin-top:14px;max-width:48em;color:var(--ink-2);font-size:1.02rem;line-height:1.82}
+.src{margin-top:16px;font-size:.83rem;color:var(--muted);line-height:1.72}
+.src a{text-decoration:underline;text-decoration-color:var(--rule)}
+
+/* ---------- steps / deadline band / doc list ---------- */
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,2.4vw,32px);margin-top:34px}
+.st li{border-top:2px solid var(--lab);padding-top:16px}
+.st p{margin-top:8px;font-size:.95rem;color:var(--ink-2);line-height:1.76}
+.dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:44px;background:var(--navy);color:var(--ivory)}
+.dl > div{padding:clamp(20px,2.6vw,30px) clamp(16px,2.4vw,30px);border-left:1px solid rgba(248,246,241,.13)}
+.dl > div:first-child{border-left:0}
+.dl b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(2rem,3.6vw,2.8rem);line-height:1.1;color:var(--gold-3);letter-spacing:-.02em}
+.dl span{display:block;margin-top:8px;font-size:.92rem;line-height:1.68;color:#C2BDB1}
+.doc{margin-top:46px;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2fr);gap:12px clamp(24px,4vw,56px);border-top:1px solid var(--rule);padding-top:22px}
+.doc h3{font-family:var(--serif);font-weight:600;font-size:1.3rem}
+.doc ul{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(18px,3vw,40px);align-content:start}
+.doc li{padding:9px 0;border-top:1px solid var(--rule-2);font-size:.95rem;color:var(--ink-2);line-height:1.62}
+.doc li:first-child{border-top:0}
+.doc li a{font-weight:600;color:var(--ink);text-decoration:none}
+.doc li a:hover{color:var(--gold-2);text-decoration:underline;text-decoration-color:var(--gold)}
+
+/* ---------- profile + credentials + videos ---------- */
+.pf{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(24px,4.4vw,64px);align-items:start}
+.pf > div:first-child img{display:block;width:100%;border:1px solid rgba(184,138,59,.55);padding:8px;background:var(--surface)}
+.pf p{margin-top:16px;max-width:42em;color:var(--ink);line-height:1.84}
+.cv{margin-top:26px;border-top:1px solid var(--navy)}
+.cv > div{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:8px 18px;padding:13px 0;border-top:1px solid var(--rule-2)}
+.cv > div:first-child{border-top:0}
+.cv dt{font-weight:700;font-size:.86rem;color:var(--lab);letter-spacing:.02em;padding-top:3px}
+.cv dd{font-size:.95rem;line-height:1.72;color:var(--ink)}
+.cv li + li{margin-top:3px}
+.cv a{text-decoration:underline;text-decoration-color:var(--rule)}
+.vd{margin-top:52px}
+.vd .fr{position:relative;aspect-ratio:16/9;background:#0A1320;overflow:hidden;border:1px solid rgba(184,138,59,.45)}
+.vd iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vd .tx{margin-top:16px;max-width:48em}
+.vd .tx p{color:var(--ink-2);font-size:.96rem;line-height:1.78}
+.vd .tx a{font-weight:700}
+.vd .note{font-size:.84rem;color:var(--muted);margin-top:6px}
+.vshort{margin-top:22px;border:1px solid var(--rule);background:var(--surface);padding:clamp(16px,2.6vw,26px);display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:18px 28px;align-items:start}
+.vshort .fr{position:relative;aspect-ratio:9/16;background:#0A1320;overflow:hidden}
+.vshort iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vshort .tag,.shorts .tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.04em;color:var(--lab);border:1px solid var(--lab);padding:2px 9px;line-height:1.5}
+.vshort h3,.shorts h3{margin-top:12px;font-size:1.1rem;line-height:1.5}
+.vshort p,.shorts p{margin-top:8px;max-width:48em;color:var(--ink-2);font-size:.95rem;line-height:1.76}
+.vshort .note,.shorts .note{font-size:.84rem;color:var(--muted);margin-top:8px}
+.shorts{margin-top:22px;border:1px solid var(--rule);background:var(--surface);padding:clamp(16px,2.6vw,26px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:center}
+.shorts .go{display:flex;flex-direction:column;gap:10px}
+.shorts .go a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 22px;background:var(--navy);color:var(--ivory);font-weight:700;font-size:.95rem;text-decoration:none;white-space:nowrap;border-radius:2px}
+.shorts .go a:hover{background:var(--lab);color:#fff}
+.shorts + h3{margin-top:52px}
+.firm{margin-top:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(16px,2.4vw,28px)}
+.firm > div{padding-top:14px;border-top:2px solid var(--lab);font-size:.9rem;color:var(--ink-2);line-height:1.5}
+.firm b{display:block;margin-bottom:2px;font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;letter-spacing:-.02em;color:var(--lab)}
+
+/* ---------- FAQ ---------- */
+.fq{margin-top:28px;border-top:1px solid var(--navy)}
+.fq details{border-bottom:1px solid var(--rule)}
+.fq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-weight:700;font-size:1.05rem;line-height:1.55;color:var(--navy);padding:18px 0}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";font-family:var(--serif);font-weight:500;font-size:1.4rem;line-height:1;color:var(--gold-2);flex:none}
+.fq details[open] summary::after{content:"–"}
+.fq p{padding:0 0 22px;max-width:48em;font-size:.97rem;line-height:1.84;color:var(--ink-2)}
+
+/* ---------- footer ---------- */
+footer#contact{background:var(--navy);color:var(--ivory);padding:clamp(46px,6vw,84px) var(--gutter) 36px}
+footer#contact .in{max-width:var(--wrap);margin:0 auto}
+footer#contact .g{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px clamp(28px,4vw,64px)}
+footer#contact h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,2.8vw,2.2rem);line-height:1.36;letter-spacing:-.02em;color:var(--ivory);max-width:18em}
+footer#contact .n{display:inline-block;margin-top:14px;font-family:var(--serif);font-weight:600;font-size:clamp(2.5rem,6.2vw,4.8rem);letter-spacing:-.02em;line-height:1.1;text-decoration:none;color:var(--gold-3);white-space:nowrap;font-variant-numeric:tabular-nums}
+footer#contact .n:hover{color:#fff}
+footer#contact button{font-family:inherit;font-weight:600;font-size:.9rem;margin-top:14px;min-height:44px;padding:8px 20px;background:none;color:var(--ivory);border:1px solid rgba(248,246,241,.4);border-radius:2px;cursor:pointer}
+footer#contact button:hover{border-color:var(--gold-3);color:var(--gold-3)}
+footer#contact .g > div > button{display:block}
+footer#contact ul{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;align-content:start}
+footer#contact li{padding:9px 0;border-top:1px solid rgba(248,246,241,.15);font-size:.92rem;color:#C2BDB1;line-height:1.55}
+footer#contact li a{color:var(--ivory);text-decoration:none}
+footer#contact li a:hover{color:var(--gold-3);text-decoration:underline}
+footer#contact small{display:block;margin-top:40px;padding-top:20px;border-top:1px solid rgba(248,246,241,.16);font-size:.8rem;line-height:1.8;color:#8E98A8}
+
+/* ---------- sticky mobile call bar ---------- */
+.bar{display:none}
+@media (max-width:700px){
+  .bar{display:flex;position:sticky;bottom:0;z-index:80;background:var(--gold);color:#14100A;justify-content:center;align-items:center;min-height:56px;font-weight:800;font-size:1.08rem;letter-spacing:-.01em;text-decoration:none;padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -6px 18px rgba(14,26,43,.28)}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .st{grid-template-columns:1fr 1fr;row-gap:28px}
+}
+@media (max-width:860px){
+  body.lab header nav{display:none}
+  html{scroll-padding-top:70px}
+}
+@media (max-width:760px){
+  body.lab .hero .in{grid-template-columns:minmax(0,1fr);gap:0}
+  body.lab .hero .tx{padding:26px 0 6px}
+  body.lab .hero h1{font-size:clamp(1.72rem,7.5vw,2.1rem)}
+  body.lab .hero h1 .h1who{font-size:.8rem;letter-spacing:.05em;margin-bottom:10px}
+  body.lab .hero .who{font-size:.82rem;margin-bottom:10px}
+  body.lab .hero p{margin-top:14px;font-size:.98rem}
+  body.lab .hero .go{margin-top:20px;gap:10px 18px}
+  body.lab .call{min-height:50px;padding:8px 20px;font-size:1.08rem}
+  body.lab .hero img{max-width:212px;margin:6px auto 0}
+  .lab-stats{margin-top:24px}
+  .lab-stats dt{font-size:.74rem}
+  .lab-stats dd{font-size:clamp(1.18rem,5vw,1.5rem)}
+  .pf{grid-template-columns:minmax(0,1fr)}
+  .pf > div:first-child img{max-width:230px}
+  .vshort{grid-template-columns:minmax(0,1fr)}
+  .vshort .fr{max-width:260px;margin:0 auto}
+  .shorts{grid-template-columns:minmax(0,1fr)}
+  .shorts .go{flex-direction:row;flex-wrap:wrap}
+  .doc{grid-template-columns:minmax(0,1fr)}
+  .firm{grid-template-columns:1fr 1fr;row-gap:18px}
+  footer#contact .g{grid-template-columns:minmax(0,1fr)}
+  footer#contact ul{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body.lab{font-size:16px}
+  .band{padding:52px var(--gutter)}
+  .st{grid-template-columns:minmax(0,1fr)}
+  .dl{grid-template-columns:minmax(0,1fr)}
+  .dl > div{border-left:0;border-top:1px solid rgba(248,246,241,.13)}
+  .dl > div:first-child{border-top:0}
+  .doc ul{grid-template-columns:minmax(0,1fr)}
+  .doc li:first-child{border-top:1px solid var(--rule-2)}
+}
+@media print{
+  body.lab header{position:static}
+  .bar{display:none!important}
+  footer#contact{background:#fff;color:#000}
+}
+
+/* ================================================================
+   암산재연구소 (cancer/) — 딥 틸·슬레이트 서브 악센트
+   ================================================================ */
+body.lab-cancer{--lab:#1E4A54;--lab-deep:#12333B;--lab-tint:#ECEFEA}
+
+/* ---------- 암종 선택 + 인정기준 ---------- */
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 22px}
+.pick button{font-family:inherit;font-weight:600;font-size:1rem;line-height:1.3;min-height:46px;padding:8px 18px;border:1px solid var(--rule);border-radius:2px;background:var(--paper);color:var(--ink);cursor:pointer;transition:border-color .12s,background-color .12s,color .12s}
+.pick button:hover{border-color:var(--lab);color:var(--lab)}
+.pick button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--ivory)}
+.res{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);border:1px solid var(--rule);background:var(--surface)}
+.res > div:first-child{padding:clamp(20px,2.8vw,34px)}
+.res .set h3{font-family:var(--serif);font-weight:600;font-size:1.32rem;line-height:1.45;color:var(--navy)}
+.res dl{margin-top:10px}
+.res dl div{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr);gap:16px;padding:12px 0;border-top:1px solid var(--rule-2)}
+.res dt{font-weight:700;font-size:.95rem;color:var(--navy);line-height:1.6}
+.res dd{font-size:.95rem;color:var(--ink-2);line-height:1.72}
+.res > div:last-child{background:var(--lab-deep);color:var(--ivory);padding:clamp(20px,2.8vw,34px);display:flex;flex-direction:column}
+.res > div:last-child h3{font-family:var(--serif);font-weight:600;font-size:1.12rem;color:var(--gold-3)}
+.res > div:last-child ul{margin-top:8px}
+.res > div:last-child li{padding:8px 0;border-top:1px solid rgba(248,246,241,.15);font-size:.95rem;line-height:1.58}
+.res > div:last-child li a{color:var(--ivory);text-decoration:none}
+.res > div:last-child li a:hover{color:var(--gold-3);text-decoration:underline}
+.res .x{margin-top:16px;color:#C2BDB1;font-size:.92rem;line-height:1.72}
+.res .ask{margin-top:auto;padding-top:26px;font-size:.86rem;color:#C2BDB1}
+.res .ask a{display:block;margin-top:4px;font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,2.4vw,2rem);line-height:1.2;color:var(--gold-3);text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.res .set{animation:setin .22s ease-out}
+@keyframes setin{from{opacity:.3}}
+
+/* ---------- 잠복기 막대 ---------- */
+.lat{margin-top:36px;display:grid;gap:20px}
+.lat > div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 20px;align-items:center}
+.lat b{font-size:1rem;font-weight:700;color:var(--navy)}
+.lat span{display:block;position:relative;height:40px;background:rgba(14,26,43,.09)}
+.lat i{position:absolute;top:0;bottom:0;background:var(--lab);min-width:8px}
+.lat .m i{background:var(--gold)}
+.lat em{grid-column:2;font-style:normal;font-size:.92rem;color:var(--ink-2)}
+.ax{display:flex;justify-content:space-between;margin:2px 0 0 210px;font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+#steps .dl{background:var(--navy)}
+
+/* ---------- 승인사례 ---------- */
+.cases{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,3.6vw,48px);border-top:1px solid var(--navy)}
+.cases article{padding:20px 0 22px;border-top:1px solid var(--rule-2)}
+.cases article:nth-child(1),.cases article:nth-child(2){border-top:0}
+.cases h3{font-size:1.04rem;line-height:1.55;font-weight:700}
+.cases h3 a{color:var(--navy);text-decoration:none}
+.cases h3 a:hover{color:var(--gold-2);text-decoration:underline;text-decoration-color:var(--gold)}
+.cases p{margin-top:8px;font-size:.93rem;line-height:1.76;color:var(--ink-2)}
+.cases .who{margin-top:10px;font-size:.82rem;color:var(--gold-2);font-weight:600}
+
+/* ---------- 칼럼 목록 ---------- */
+.cl{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(28px,4.4vw,56px)}
+.cl li{border-top:1px solid var(--rule);padding:16px 0 15px}
+.cl time{display:block;font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.cl a{display:inline-block;margin-top:3px;font-weight:700;font-size:1.03rem;line-height:1.5;color:var(--ink);text-decoration:none}
+.cl a:hover{color:var(--gold-2);text-decoration:underline;text-decoration-color:var(--gold)}
+.cl p{font-size:.9rem;color:var(--ink-2);line-height:1.7;margin-top:4px}
+.more{font-family:inherit;font-weight:700;font-size:.96rem;margin-top:24px;min-height:50px;padding:10px 26px;border:1px solid var(--lab);background:none;color:var(--lab);border-radius:2px;cursor:pointer}
+.more:hover{background:var(--lab);color:var(--ivory)}
+
+@media (max-width:760px){
+  .res{grid-template-columns:minmax(0,1fr)}
+  .res dl div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .cases{grid-template-columns:minmax(0,1fr)}
+  .cases article:nth-child(2){border-top:1px solid var(--rule-2)}
+  .cl{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .lat > div{grid-template-columns:minmax(0,1fr)}
+  .lat em{grid-column:1}
+  .ax{margin-left:0}
+}
 </style>
 </head>
-<body>
+<body class="lab lab-cancer">
 <a class="skip" href="#top">본문으로 바로가기</a>
 
-<style>
-header{position:sticky;top:0;z-index:9;background:var(--deep);color:#fff;padding:0 max(5vw,18px)}
-header .in{display:flex;align-items:center;gap:26px;min-height:62px}
-header a{color:#fff;text-decoration:none}header .nm{font-weight:700;font-size:18px;margin-right:auto;white-space:nowrap}
-header nav{display:flex;gap:24px;font-size:16px}header nav a{padding:10px 0}header nav a:hover{text-decoration:underline}
-header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
-@media(max-width:860px){header nav{display:none}}
-.hero{background:linear-gradient(100deg,var(--deep) 58%,var(--mid) 58%);color:#fff;padding:0 max(5vw,18px);overflow:hidden}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:30px;align-items:end}
-.hero .tx{padding:clamp(44px,7vw,96px) 0;align-self:center}
-.hero h1{font-size:clamp(33px,5vw,56px);line-height:1.2;letter-spacing:-.035em;font-weight:700;text-wrap:balance}
-.hero p{margin-top:20px;max-width:33em;color:#d8e9ec}
-.hero .who{color:#fff;font-weight:600;margin:0 0 16px}
-.hero h1 .h1who{display:block;font-size:clamp(16px,1.7vw,20px);line-height:1.4;letter-spacing:0;font-weight:600;color:#ffd0b5;margin-bottom:10px}
-.hero .go{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:30px}.hero .go a:last-child{color:#fff;padding:10px 0}
-.hero img{display:block;width:100%;max-width:410px;margin:36px auto 0}
-@media(max-width:700px){.hero{background:linear-gradient(178deg,var(--deep) 66%,var(--mid) 66.2%)}.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .tx{padding:26px 0 0}.hero .who{font-size:16px;margin-bottom:10px}.hero h1 .h1who{font-size:15px;margin-bottom:6px}.hero p{margin-top:14px}.hero .go{margin-top:20px;gap:6px 24px}.hero .go .call{display:none}.hero .go a:last-child{font-weight:600}.hero img{max-width:290px;margin-top:10px}}
-</style>
 <header><div class="in"><a class="nm" href="#top">암산재연구소</a>
 <nav aria-label="주요 메뉴"><a href="#criteria">인정기준</a><a href="#steps">신청 절차</a><a href="#profile">약력</a><a href="#columns">칼럼</a><a href="#faq">질문</a></nav>
-<a class="t" href="tel:18117582">1811-7582</a></div></header>
+<a class="t" href="tel:1811-7582">1811-7582</a></div></header>
 <main id="top">
 <section class="hero"><div class="in"><div class="tx">
 <h1><span class="h1who">암산재연구소장 박도연 공인노무사 · 노무법인 이산 산재보상센터</span>일하다 얻은 암, 퇴직한 뒤에도 산재를 신청할 수 있습니다</h1>
 <p><strong>암산재연구소장 박도연 공인노무사</strong>가 직접 검토합니다. 직업성 암은 발암물질에 노출되고 10년, 20년이 지나 진단되는 일이 많습니다. 어디서 무슨 일을 하셨는지부터 듣고, 산재로 다툴 수 있는지 살펴보겠습니다.</p>
-<div class="go"><a class="call" href="tel:18117582">1811-7582</a><a href="#criteria">암 종류별 인정기준 보기</a></div>
+<div class="go"><a class="call" href="tel:1811-7582">1811-7582</a><a href="#criteria">암 종류별 인정기준 보기</a></div>
+<dl class="lab-stats">
+  <div><dt>매일노동뉴스 직업성 암 칼럼</dt><dd>28편</dd></div>
+  <div><dt>담당 승인사례</dt><dd>7건</dd></div>
+  <div><dt>석면 악성중피종 잠복기</dt><dd>10~50년</dd></div>
+</dl>
 </div><img src="parkdoyeon.webp" width="405" height="675" fetchpriority="high" alt="박도연 공인노무사"></div></section>
 
-<style>
-.pick{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 24px}
-.pick button{font-family:inherit;font-weight:600;font-size:17px;line-height:1.3;min-height:46px;padding:8px 18px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
-.pick button:hover{border-color:var(--teal)}.pick button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
-.res{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);background:var(--soft)}
-.res>div{padding:clamp(20px,3vw,34px)}.res>div:last-child{background:var(--deep);color:#fff}.res>div:last-child a{color:#fff}
-.res dl{margin-top:12px}.res dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px;padding:13px 0;border-top:1px solid var(--line)}
-.res dt{font-weight:700}.res>div:last-child{display:flex;flex-direction:column}.res .ask{margin-top:auto;padding-top:28px;font-size:16px}.res .ask a{display:block;font-size:26px;font-weight:700;line-height:1.3;color:#ff9a61!important;text-decoration:none;white-space:nowrap}
-@keyframes in{from{opacity:.25}}.res .set{animation:in .25s ease-out}
-.res li{margin-top:14px;line-height:1.5}.res .x{margin-top:18px;color:#d8e9ec;font-size:16px}
-@media(max-width:760px){.res{grid-template-columns:minmax(0,1fr)}.res dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
-</style>
 <section class="band" id="criteria"><div class="in">
 <h2>진단받은 암을 누르면 법에 적힌 인정기준이 나옵니다</h2>
 <p class="lead">산재보험법 시행령 별표 3은 어떤 물질에 노출되어 생긴 어떤 암을 직업성 암으로 보는지 정해 두었습니다.</p>
@@ -118,18 +375,10 @@ header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
 <ul data-k="위·대장·식도암" hidden><li><a href="https://www.labortoday.co.kr/news/articleView.html?idxno=229577">위암의 이유, 식습관보다 무서운 유해물질</a></li><li><a href="https://www.labortoday.co.kr/news/articleView.html?idxno=229309">젊어지는 대장암, 생활습관 탓 아니다</a></li></ul>
 <ul data-k="유방·갑상선·신장암" hidden><li><a href="https://www.labortoday.co.kr/news/articleView.html?idxno=235633">항공승무원과 우주방사선</a></li><li><a href="https://www.labortoday.co.kr/news/articleView.html?idxno=232622">비파괴검사원을 위협하는 보이지 않는 위험</a></li><li><a href="https://www.labortoday.co.kr/news/articleView.html?idxno=230969">용접흄과 신장암 관계를 밝혀낸 역사</a></li></ul>
 <ul data-k="목록에 없는 암" hidden><li><a href="https://www.labortoday.co.kr/news/articleView.html?idxno=230723">전립선암도? … 현실이 된 ‘야간근무 암’</a></li></ul>
-<p class="x">목록이나 기간 요건에 맞지 않아도 끝이 아닙니다. 업무와의 상당인과관계가 인정되면 업무상 질병이 됩니다(별표 3 제13호).</p><p class="ask">내 경우가 해당하는지 물어보기<a href="tel:18117582">1811-7582</a></p></div></div>
+<p class="x">목록이나 기간 요건에 맞지 않아도 끝이 아닙니다. 업무와의 상당인과관계가 인정되면 업무상 질병이 됩니다(별표 3 제13호).</p><p class="ask">내 경우가 해당하는지 물어보기<a href="tel:1811-7582">1811-7582</a></p></div></div>
 <p class="src">근거: <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%B0%EC%97%85%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EB%B3%B4%ED%97%98%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9" target="_blank" rel="noopener">산업재해보상보험법 시행령 별표 3</a> 제10호·제13호를 요약했습니다. 정확한 요건은 원문과 현행 법령을 확인하세요.</p>
 </div></section>
 
-<style>
-.lat{margin-top:34px;display:grid;gap:22px}.lat div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 20px;align-items:center}
-.lat b{font-size:18px}.lat span{display:block;position:relative;height:44px;background:var(--bg)}
-.lat i{position:absolute;top:0;bottom:0;background:var(--mid);min-width:8px}.lat .m i{background:var(--hot)}
-.lat em{grid-column:2;font-style:normal;font-size:16px;color:var(--sub)}
-.ax{display:flex;justify-content:space-between;margin:4px 0 0 210px;font-size:14px;color:var(--sub)}
-@media(max-width:640px){.lat div{grid-template-columns:minmax(0,1fr)}.lat em{grid-column:1}.ax{margin-left:0}}
-</style>
 <section class="band soft"><div class="in">
 <h2>오래전에 그만둔 일이 지금의 암과 이어질 수 있습니다</h2>
 <p class="lead">발암물질에 노출된 때부터 암이 생길 때까지 걸리는 기간입니다. 지금 직장이 아니라 20년, 30년 전 직장까지 거슬러 살펴야 하는 까닭입니다.</p>
@@ -141,14 +390,6 @@ header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
 <p class="src">출처: <a href="https://www.cancer.go.kr/lay1/S1T257C258/contents.do">국가암정보센터</a>(혈액암·고형암), <a href="https://www.labortoday.co.kr/news/articleView.html?idxno=230060">매일노동뉴스 2025. 9. 5. 박도연 칼럼</a>(악성중피종)</p>
 </div></section>
 
-<style>
-.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:34px}.st li{border-top:5px solid var(--mid);padding-top:16px}.st p{margin-top:8px;font-size:16px}
-.dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:52px;background:var(--deep);color:#fff}.dl div{padding:26px clamp(18px,2.6vw,32px)}.dl div:last-child{background:var(--hot);color:#1b0d04}
-.dl b{display:block;font-size:clamp(34px,4.6vw,50px);line-height:1.15;letter-spacing:-.03em}.dl span{display:block;margin-top:6px;font-size:16px;line-height:1.55}
-.doc{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px}.doc ul{columns:2;column-gap:32px}.doc li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line)}
-@media(max-width:900px){.st{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.st,.dl,.doc{grid-template-columns:minmax(0,1fr)}.doc ul{columns:1}}
-</style>
 <section class="band" id="steps"><div class="in">
 <h2>상담부터 결정 이후까지 이렇게 진행합니다</h2>
 <ol class="st">
@@ -162,15 +403,6 @@ header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
 <div class="doc"><h3>상담 전에 있으면 좋은 자료</h3><ul><li>진단서, 조직검사 결과지</li><li>건강보험 자격득실확인서</li><li>국민연금 가입 이력</li><li>경력증명서, 근로계약서</li><li>특수건강진단 기록</li><li>현장 사진, 함께 일한 동료 연락처</li></ul></div>
 </div></section>
 
-<style>
-.cases{margin-top:28px;display:grid;gap:14px}
-.cases article{border:1px solid var(--line);border-radius:10px;padding:18px 20px;background:var(--bg)}
-.cases h3{font-size:19px;line-height:1.45}
-.cases h3 a{color:var(--ink);text-decoration:none}
-.cases h3 a:hover{text-decoration:underline}
-.cases p{margin-top:8px;font-size:16px;line-height:1.65;color:var(--sub)}
-.cases .who{margin-top:8px;font-size:14px;color:var(--sub)}
-</style>
 <section class="band" id="cases"><div class="in">
 <h2>박도연 공인노무사가 담당한 승인사례</h2>
 <p class="lead">노무법인 이산 산재보상센터 공식 홈페이지에 공개된 사례 가운데 박도연 공인노무사가 담당 노무사로 이름을 올린 직업성 암·진폐 사건입니다. 각 사례는 개별 사실관계에 따른 결과이며 승인을 보장하지 않습니다.</p>
@@ -214,12 +446,6 @@ header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
 <p class="src">출처: <a href="https://isansanjae.com/sub_approved/" target="_blank" rel="noopener">노무법인 이산 산재보상센터 승인사례</a></p>
 </div></section>
 
-<style>
-.pf{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(28px,5vw,72px)}.pf img{width:100%;display:block}
-.pf p{margin-top:16px;max-width:38em}.cv{margin-top:28px}.cv div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}.cv dt{font-weight:700;color:var(--teal)}.cv li+li{margin-top:5px}
-.firm{margin-top:48px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.firm b{display:block;font-size:clamp(28px,4vw,44px);line-height:1.2;letter-spacing:-.03em;color:var(--teal)}
-@media(max-width:760px){.pf{grid-template-columns:minmax(0,1fr)}.pf img{max-width:240px}.firm{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
 <section class="band soft" id="profile"><div class="in">
 <div class="pf"><div><img src="../assets/parkdoyeon-column.jpg" width="600" height="900" alt="정장 차림의 박도연 공인노무사"></div><div>
 <h2>박도연 공인노무사</h2>
@@ -232,23 +458,11 @@ header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
 <div><dt>집필</dt><dd>매일노동뉴스 〈직업성암 프로파일러〉 28편(2025. 7.~2026. 9.)</dd></div>
 <div><dt>수상</dt><dd><a href="https://www.gosiweek.com/article/1065596621627497">2025 대한민국 국가사회산업공헌/베스트브랜드 대상 노무법인 부문</a></dd></div>
 </dl></div></div>
-<style>
-.vd{margin-top:56px}.vd .fr{position:relative;aspect-ratio:16/9;background:#0b1128;overflow:hidden;border-radius:6px}.vd iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.vd .tx{margin-top:16px;max-width:46em}.vd .tx p{color:var(--sub)}.vd .tx a{font-weight:600}.vd .note{font-size:14px}
-</style>
 <div class="vd" id="video">
 <div class="fr"><iframe src="https://www.youtube.com/embed/-ClBx_uqrpQ" title="폐암 산재, 담배 피웠어도 될까? 법원은 인정했다 | 직업성 암 인정기준·보상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <div class="tx"><p>2026년 서울행정법원 판결(2025구합55327)과 급식실 폐암 사례로 직업성 암 산재 인정기준과 보상을 1분 23초로 정리했습니다. 짧게 요약한 <a href="https://youtube.com/shorts/_iZWpvF5XRo">유튜브 쇼츠</a>도 함께 볼 수 있습니다.</p><p class="note">소개한 판결은 1심 기준입니다.</p></div>
 </div>
 
-<style>
-.vshort{margin-top:24px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:18px 28px;align-items:start}
-.vshort .fr{position:relative;aspect-ratio:9/16;background:#0b1128;overflow:hidden;border-radius:6px}
-.vshort iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.vshort .tag{display:inline-block;font-size:14px;font-weight:700;line-height:1.5;color:var(--teal);border:1px solid var(--teal);border-radius:4px;padding:1px 8px}
-.vshort h3{margin-top:10px}.vshort p{margin-top:8px;max-width:44em;color:var(--sub)}.vshort .note{font-size:14px}
-@media(max-width:640px){.vshort{grid-template-columns:minmax(0,1fr)}.vshort .fr{max-width:280px;margin:0 auto}}
-</style>
 <div class="vshort" id="video-shorts-lung-cancer">
 <div class="fr"><iframe src="https://www.youtube.com/embed/_iZWpvF5XRo" title="담배 20년 피웠는데 폐암 산재 인정? #폐암산재 #직업성암 #암산재" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <div><span class="tag">산재 판례 해설 쇼츠 · YouTube Shorts</span>
@@ -257,13 +471,6 @@ header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
 <p class="note">위 영상의 판례 해설 쇼츠입니다. 직접 수행한 사건이 아닙니다.</p>
 </div>
 </div>
-<style>
-.shorts{margin-top:40px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:center}
-.shorts .tag{display:inline-block;font-size:14px;font-weight:700;line-height:1.5;color:var(--teal);border:1px solid var(--teal);border-radius:4px;padding:1px 8px}
-.shorts h3{margin-top:10px}.shorts p{margin-top:8px;max-width:44em;color:var(--sub)}.shorts .note{font-size:14px}
-.shorts .go{display:flex;flex-direction:column;gap:10px}.shorts .go a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border-radius:6px;background:var(--deep);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}.shorts .go a:hover{background:var(--mid)}
-@media(max-width:640px){.shorts{grid-template-columns:minmax(0,1fr)}.shorts .go{flex-direction:row;flex-wrap:wrap}}
-</style>
 <div class="shorts" id="video-firefighter">
 <div><span class="tag">산재 판례 해설 쇼츠 · YouTube Shorts · TikTok</span>
 <h3>소방관이 암에 걸리면? 위험직무순직 인정 판결 — 서울행정법원 2026구합51509 (1심)</h3>
@@ -271,17 +478,11 @@ header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
 <p class="note">서울행정법원 2026. 12. 11. 선고 2026구합51509 · 1심 판결 기준 · 공무원 재해보상법 사건 · 판례 해설이며 직접 수행한 사건이 아닙니다.</p></div>
 <div class="go"><a href="https://www.youtube.com/shorts/hUdO37ON5JQ">유튜브 쇼츠 보기</a><a href="https://www.tiktok.com/@sanjae.pdy/video/7724178338197114119">틱톡에서 보기</a></div>
 </div>
-<h3 style="margin-top:52px">함께 일하는 노무법인 이산</h3>
-<div class="firm" style="margin-top:14px"><div><b>75명</b>공인노무사</div><div><b>45개</b>전국 지사</div><div><b>66명</b>산재보상센터 노무사</div><div><b>21,160건</b>법인 누적 산재 승인</div></div>
+<h3>함께 일하는 노무법인 이산</h3>
+<div class="firm"><div><b>75명</b>공인노무사</div><div><b>45개</b>전국 지사</div><div><b>66명</b>산재보상센터 노무사</div><div><b>21,160건</b>법인 누적 산재 승인</div></div>
 <p class="src">2026. 10. 31. 기준이며, 누적 승인은 2022. 1.~2025. 10. 법인 집계입니다. 개인이 아닌 법인 전체의 수치입니다. 출처: <a href="https://pdy8691-beep.github.io/Doyeonpark/about.html">박도연 공인노무사 공식 프로필</a></p>
 </div></section>
 
-<style>
-.cl{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}.cl li{border-top:1px solid var(--line);padding:17px 0}
-.cl a{font-weight:700;font-size:18px;line-height:1.45;color:var(--ink);text-decoration:none}.cl a:hover{text-decoration:underline}.cl p{font-size:16px;color:var(--sub);line-height:1.55;margin-top:4px}.cl time{font-variant-numeric:tabular-nums;font-size:14px;color:var(--sub);display:block}
-.more{font-family:inherit;font-weight:600;font-size:17px;line-height:1.3;margin-top:20px;min-height:50px;padding:10px 24px;border:2px solid var(--teal);background:none;color:var(--teal);border-radius:6px;cursor:pointer}
-@media(max-width:760px){.cl{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band" id="columns"><div class="in">
 <h2>매일노동뉴스에 쓴 직업성 암 칼럼</h2>
 <p class="lead">어떤 일을 하던 분이 어떤 암을 얻었고, 산재로 인정됐는지를 직종별로 썼습니다.</p>
@@ -316,10 +517,6 @@ header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
 </ul><button class="more" id="more" type="button">나머지 20편 모두 보기</button>
 </div></section>
 
-<style>
-.fq{margin-top:26px;border-bottom:1px solid var(--line)}.fq details{border-top:1px solid var(--line)}.fq summary{cursor:pointer;font-weight:700;font-size:19px;padding:18px 0;line-height:1.45}.fq summary{list-style:none;display:flex;justify-content:space-between;gap:20px}.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"";flex:none;width:12px;height:12px;margin:6px 6px 0;border:solid var(--teal);border-width:0 3px 3px 0;transform:rotate(45deg)}.fq details[open] summary::after{transform:rotate(225deg);margin-top:12px}
-.fq p{padding:0 0 22px;max-width:44em}
-</style>
 <section class="band soft" id="faq"><div class="in">
 <h2>많이 물어보시는 것들</h2>
 <div class="fq">
@@ -334,20 +531,12 @@ header .t{font-weight:700;color:#ffb68c;white-space:nowrap;padding:10px 0}
 </div></div></section>
 </main>
 
-<style>
-footer{background:var(--deep);color:#fff;padding:clamp(52px,7vw,92px) max(5vw,18px) 40px}footer a{color:#fff}
-footer .g{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px}footer .n{display:block;font-size:clamp(38px,7.4vw,84px);font-weight:700;letter-spacing:-.04em;line-height:1.15;margin-top:18px;text-decoration:none;color:#ff9a61;white-space:nowrap}
-footer button{font-family:inherit;font-weight:600;font-size:16px;line-height:1;margin-top:16px;min-height:46px;padding:8px 20px;background:none;color:#fff;border:2px solid #7fb0bb;border-radius:6px;cursor:pointer}
-footer li{padding:7px 0}footer small{display:block;margin-top:44px;padding-top:20px;border-top:1px solid #3b7380;font-size:14px;line-height:1.7;color:#c4dade}
-@media(max-width:760px){footer .g{grid-template-columns:minmax(0,1fr)}}
-.bar{display:none}@media(max-width:700px){.bar{display:flex;position:sticky;bottom:0;z-index:8;background:var(--hot);color:#1b0d04;justify-content:center;align-items:center;min-height:58px;font-weight:700;font-size:20px;text-decoration:none;padding-bottom:env(safe-area-inset-bottom,0px)}}
-</style>
 <footer id="contact"><div class="in"><div class="g"><div>
 <h2>진단명과 하셨던 일을 알려 주세요</h2>
-<a class="n" href="tel:18117582">1811-7582</a><button id="cp" type="button">번호 복사</button></div>
-<ul><li>대표번호 <a href="tel:18117582">1811-7582</a></li><li>서울 송파구 송파대로 395 이산빌딩</li><li><a href="https://blog.naver.com/pdy86911">네이버 블로그</a></li><li><a href="https://www.youtube.com/@doyeonpark2112">유튜브 산재노무사 박도연</a></li><li><a href="https://www.tiktok.com/@sanjae.pdy">틱톡 산재노무사 박도연</a></li><li><a href="https://www.youtube.com/channel/UCFhzJcbKbcZ4MhaIndg5biQ">유튜브 산재박사TV</a></li><li><a href="../guides/case-school-cook-lung-cancer.html">급식실 조리원 폐암 승인 사례</a></li><li><a href="https://pdy8691-beep.github.io/Doyeonpark/guides/">질환별 산재 가이드와 계산기</a></li><li><a href="../overwork/">과로산재연구소</a></li></ul></div>
+<a class="n" href="tel:1811-7582">1811-7582</a><button id="cp" type="button">번호 복사</button></div>
+<ul><li>대표번호 <a href="tel:1811-7582">1811-7582</a></li><li>서울 송파구 송파대로 395 이산빌딩</li><li><a href="https://blog.naver.com/pdy86911">네이버 블로그</a></li><li><a href="https://www.youtube.com/@doyeonpark2112">유튜브 산재노무사 박도연</a></li><li><a href="https://www.tiktok.com/@sanjae.pdy">틱톡 산재노무사 박도연</a></li><li><a href="https://www.youtube.com/channel/UCFhzJcbKbcZ4MhaIndg5biQ">유튜브 산재박사TV</a></li><li><a href="../guides/case-school-cook-lung-cancer.html">급식실 조리원 폐암 승인 사례</a></li><li><a href="https://pdy8691-beep.github.io/Doyeonpark/guides/">질환별 산재 가이드와 계산기</a></li><li><a href="../overwork/">과로산재연구소</a></li></ul></div>
 <small>암산재연구소, 박도연 공인노무사(노무법인 이산 산재보상센터)<br>이 홈페이지의 내용은 일반적인 제도 안내입니다. 산재 인정 여부는 재해 경위, 직업력, 의학적 소견에 따라 달라지며 결과를 보장하지 않습니다.</small></div></footer>
-<a class="bar" href="tel:18117582">전화 상담 1811-7582</a>
+<a class="bar" href="tel:1811-7582">전화 상담 1811-7582</a>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#organization","name":"암산재연구소","url":"https://pdy8691-beep.github.io/Doyeonpark/cancer/","contactPoint":[{"@type":"ContactPoint","telephone":"+82-1811-7582","contactType":"customer service","areaServed":"KR","availableLanguage":"Korean"},{"@type":"ContactPoint","telephone":"+82-1811-7582","contactType":"consultation","areaServed":"KR","availableLanguage":"Korean"}],"description":"암산재연구소는 노무법인 이산 산재보상센터가 운영하는 직업성 암 산재 연구소로, 소장은 박도연 공인노무사입니다.","member":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"},"parentOrganization":{"@type":"Organization","name":"노무법인 이산 산재보상센터","url":"https://isansanjae.com"}},{"@type":"Person","@id":"https://pdy8691-beep.github.io/Doyeonpark/#person","name":"박도연","alternateName":["박도연 노무사","박도연 공인노무사"],"jobTitle":"공인노무사, 노무법인 이산 이사 · 산재보상센터장 · 과로산재연구소장 · 암산재연구소장 · 산재전문가과정 강사","telephone":"+82-1811-7582","contactPoint":[{"@type":"ContactPoint","telephone":"+82-1811-7582","contactType":"customer service","areaServed":"KR","availableLanguage":"Korean"},{"@type":"ContactPoint","telephone":"+82-1811-7582","contactType":"consultation","areaServed":"KR","availableLanguage":"Korean"}],"image":"https://pdy8691-beep.github.io/Doyeonpark/assets/parkdoyeon-main.jpg","url":"https://pdy8691-beep.github.io/Doyeonpark/cancer/","worksFor":{"@type":"Organization","name":"노무법인 이산 산재보상센터","url":"https://isansanjae.com","telephone":"+82-1811-7582"},"alumniOf":["연세대학교 보건대학원","상명대학교"],"knowsAbout":["직업성 암","폐암 산재","백혈병 산재","악성중피종 산재","방광암 산재","직업성 후두암","발암물질 노출","산업재해보상보험","급식실 조리원 폐암 산재","석면 악성중피종 산재","석재 가공 위암 산재","다발성골수종 산재","석면폐증 산재","소방관 직업성 암","위험직무순직"],"sameAs":["https://pdy8691-beep.github.io/Doyeonpark/","https://pdy8691-beep.github.io/Doyeonpark/about.html","https://blog.naver.com/pdy86911","https://sanjae-pdy.tistory.com","https://www.youtube.com/channel/UCFhzJcbKbcZ4MhaIndg5biQ","https://www.youtube.com/@doyeonpark2112","https://www.tiktok.com/@sanjae.pdy"],"description":"박도연 공인노무사는 노무법인 이산 이사·산재보상센터장·암산재연구소장·과로산재연구소장·산재전문가과정 강사로, 업무상 질병과 직업성 암 산재를 전문으로 합니다."},{"@type":"WebPage","@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/","url":"https://pdy8691-beep.github.io/Doyeonpark/cancer/","name":"암산재연구소 | 암산재연구소장 박도연 공인노무사 — 직업성 암 산재","description":"암산재연구소장 박도연 공인노무사(노무법인 이산 산재보상센터)의 직업성 암 산재 안내. 폐암·악성중피종·위암·백혈병·다발성골수종·석면폐증 등 암 종류별 산재 인정기준, 승인사례와 신청 기한을 확인하고 상담하세요. 1811-7582","inLanguage":"ko-KR","datePublished":"2026-12-24","dateModified":"2026-12-28","about":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"},"author":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"},"breadcrumb":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#breadcrumb"},"hasPart":[{"@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#faq"},{"@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#video"},{"@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#video-firefighter"},{"@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#video-shorts-lung-cancer"}],"publisher":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#organization"}},{"@type":"FAQPage","@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#faq","isPartOf":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/"},"mainEntity":[{"@type":"Question","name":"급식실 조리원이 폐암에 걸리면 산재인가요?","acceptedAnswer":{"@type":"Answer","text":"인정될 수 있습니다. 학교 급식실 조리원의 폐암은 고온 조리 과정에서 나오는 조리흄 노출과의 상당인과관계가 쟁점입니다. 산업재해보상보험법 시행령 별표 3 제10호에 폐암 발암물질이 열거되어 있고, 조리흄처럼 그 목록에 없는 원인도 같은 표 제13호에 따라 업무와 상당인과관계가 인정되면 업무상 질병으로 승인됩니다. 박도연 공인노무사가 공동 담당한 승인사례 1732에서는 1998년부터 약 20년 이상 여러 초등학교 급식실에서 삶기·볶기·튀김·구이 등 고온 조리업무를 반복하며 조리흄에 지속적으로 노출된 점이 인정됐습니다. 자세한 기준은 폐암 산재 인정 기준 가이드에서 확인할 수 있습니다."}},{"@type":"Question","name":"악성중피종 산재는 어떻게 신청하나요?","acceptedAnswer":{"@type":"Answer","text":"악성중피종은 산업재해보상보험법 시행령 별표 3 제10호 다목이 석면에 노출된 후 10년 이상 경과하여 발생한 경우 업무상 질병으로 정해 둔 직업성 암입니다. 근로복지공단에 최초요양신청서와 진단서·조직검사 결과지를 제출하고, 경력증명서·동료 진술·당시 작업환경 자료로 석면 노출 이력을 입증합니다. 직접 석면을 다루지 않았어도 보온·용접 등 인접 작업과 좁고 밀폐된 공간에서의 간접 노출을 다툴 수 있습니다. 박도연 공인노무사가 공동 담당한 승인사례 1699에서는 조선소 배관공으로 약 29년 이상 근무하며 간접 노출 가능성이 인정되어 승인됐습니다. 산재 신청은 사업주 동의 없이 근로자 본인이 근로복지공단에 직접 할 수 있습니다."}},{"@type":"Question","name":"석재 가공을 했는데 위암도 산재가 되나요?","acceptedAnswer":{"@type":"Answer","text":"될 수 있습니다. 직업성 위암은 폐암·백혈병처럼 별표 3 제10호에 정해진 발암물질만으로 판단하지 않고, 같은 표 제13호에 따라 장기간 유해인자 노출과 위암의 상당인과관계가 인정되면 업무상 질병으로 승인됩니다. 박도연 공인노무사가 공동 담당한 승인사례 1708에서는 1969년부터 약 54년간 건설현장에서 대리석 등 석재를 절단·연마·시공하며 결정형 유리규산 분진에 지속적으로 노출된 점이 인정됐습니다. 이미 인정받은 진폐 장해등급 이력이 결정형 유리규산 노출의 객관적 근거로 쓰였고, 조기위암이 업무상 질병으로 승인됐습니다. 야외 작업이라 노출 수준이 낮게 평가될 수 있으므로 작업 내용과 진폐 이력, 동료 진술을 함께 정리하세요."}},{"@type":"Question","name":"담배를 피웠으면 폐암 산재가 안 되나요?","acceptedAnswer":{"@type":"Answer","text":"흡연력만으로 불승인되는 것은 아닙니다. 석면, 용접 흄, 결정형 유리규산, 디젤배출물질 같은 업무상 노출이 폐암에 얼마나 기여했는지를 함께 봅니다. 금연 시기와 흡연량을 솔직하게 정리해 두면 도움이 됩니다."}},{"@type":"Question","name":"다니던 회사가 없어졌는데 신청할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"신청할 수 있습니다. 국민연금 가입 이력, 건강보험 자격득실확인서, 건강진단 기록, 동료 진술로 일한 이력을 되살립니다."}},{"@type":"Question","name":"회사가 동의해 주지 않으면요?","acceptedAnswer":{"@type":"Answer","text":"산재는 근로자 본인이 근로복지공단에 직접 신청하는 것이어서 사업주의 동의나 날인이 필요하지 않습니다. 산재 신청을 이유로 한 해고나 불이익은 산업재해보상보험법 제111조의2가 금지합니다."}},{"@type":"Question","name":"환자가 이미 돌아가셨다면 가족이 신청할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"유족이 유족급여와 장례비를 청구할 수 있습니다. 청구 기간은 5년이므로 돌아가신 날짜를 먼저 확인해 주세요."}},{"@type":"Question","name":"이미 불승인을 받았습니다. 방법이 있나요?","acceptedAnswer":{"@type":"Answer","text":"결정을 안 날부터 90일 안에 심사청구를 할 수 있습니다. 업무상질병판정위원회 심의를 거친 결정이라면 바로 재심사청구를 할 수도 있습니다. 통지서를 받은 날짜부터 알려 주세요."}}]},{"@type":"VideoObject","@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#video","name":"폐암 산재, 담배 피웠어도 될까? 법원은 인정했다 | 직업성 암 인정기준·보상","description":"폐암 산재, 담배를 피웠으면 포기해야 할까요? 2026년 서울행정법원 판결(2025구합55327)과 급식실 폐암 사례로 직업성 암 산재 인정기준, 보상, 청구 기한을 정리했습니다.","thumbnailUrl":["https://pdy8691-beep.github.io/Doyeonpark/cancer/video-cancer-2026.jpg","https://i.ytimg.com/vi/-ClBx_uqrpQ/hqdefault.jpg"],"uploadDate":"2026-12-26T16:27:34+09:00","duration":"PT1M23S","embedUrl":"https://www.youtube.com/embed/-ClBx_uqrpQ","about":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"},"author":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"},"publisher":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"}},{"@type":"VideoObject","@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#video-firefighter","name":"소방관이 암에 걸리면 위험직무순직 될까? 법원 판결 | 산재 전문가 박도연 노무사","description":"14년간 화재진압을 맡아 1,457회 출동한 소방관이 신장암으로 숨진 사건에서 서울행정법원(2026구합51509, 2026. 12. 11. 선고, 1심)이 위험직무순직을 인정한 판결을 49초로 정리했습니다. 공무원 재해보상법 사건의 판례 해설 영상이며 직접 수행한 사건이 아닙니다.","thumbnailUrl":["https://i.ytimg.com/vi/hUdO37ON5JQ/oardefault.jpg","https://i.ytimg.com/vi/hUdO37ON5JQ/hqdefault.jpg"],"uploadDate":"2026-12-28T02:30:00+00:00","duration":"PT49S","embedUrl":"https://www.youtube.com/embed/hUdO37ON5JQ","about":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"},"author":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"},"publisher":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"}},{"@type":"VideoObject","@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#video-shorts-lung-cancer","name":"담배 20년 피웠는데 폐암 산재 인정? #폐암산재 #직업성암 #암산재","description":"담배를 20년 피운 금속가공 노동자의 폐암과 급식실 조리실무사의 폐암이 2026년 법원에서 산재로 인정된 사례, 직업성 암 인정기준(백혈병·방광암·악성중피종, 퇴직 후 발병), 2026년 상반기 직업성 암 승인율 36.1%, 산재 보상(요양·휴업·장해·유족급여)과 청구 기한(3년·5년)을 1분 23초로 정리했습니다. 유튜브 쇼츠 영상이며 판례 해설로 직접 수행한 사건이 아닙니다.","thumbnailUrl":["https://i.ytimg.com/vi/_iZWpvF5XRo/oardefault.jpg","https://i.ytimg.com/vi/_iZWpvF5XRo/hqdefault.jpg"],"uploadDate":"2026-12-26T07:28:42+00:00","duration":"PT1M23S","embedUrl":"https://www.youtube.com/embed/_iZWpvF5XRo","about":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"},"author":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"},"publisher":{"@id":"https://pdy8691-beep.github.io/Doyeonpark/#person"}},{"@type":"BreadcrumbList","@id":"https://pdy8691-beep.github.io/Doyeonpark/cancer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"박도연 공인노무사","item":"https://pdy8691-beep.github.io/Doyeonpark/"},{"@type":"ListItem","position":2,"name":"암산재연구소","item":"https://pdy8691-beep.github.io/Doyeonpark/cancer/"}]}]}</script>
 <script>
